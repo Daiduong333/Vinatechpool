@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <rect width="800" height="480" fill="#0f172a"/>
+  <rect x="24" y="24" width="752" height="432" rx="22" fill="#ffffff"/>
+  <rect x="24" y="24" width="752" height="68" rx="22" fill="#0f766e"/>
+  <rect x="24" y="68" width="752" height="24" fill="#0f766e"/>
+  <text x="44" y="62" fill="#ffffff" font-family="Arial, sans-serif" font-size="18.5" font-weight="bold">HƯỚNG DẪN TRA CỨU ĐƯỜNG ĐẶC TÍNH H–Q &amp; VAN ĐA CỔNG 6 CHIỀU</text>
+
+  <!-- Left Panel: H-Q Curve Lookup -->
+  <g transform="translate(46, 114)">
+    <rect x="0" y="0" width="345" height="316" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="172" y="26" text-anchor="middle" fill="#0c4a6e" font-family="Arial, sans-serif" font-size="14" font-weight="bold">1. Cách Đọc Đường Cong Cột Áp – Lưu Lượng (H–Q)</text>
+    <!-- Axes -->
+    <line x1="48" y1="242" x2="316" y2="242" stroke="#334155" stroke-width="2.5"/>
+    <line x1="48" y1="54" x2="48" y2="242" stroke="#334155" stroke-width="2.5"/>
+    <text x="24" y="66" fill="#0f172a" font-family="Arial, sans-serif" font-size="12" font-weight="bold">H(m)</text>
+    <text x="292" y="262" fill="#0f172a" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Q(m³/h)</text>
+    <!-- Curves -->
+    <path d="M48 76 Q175 88 292 214" fill="none" stroke="#0284c7" stroke-width="3.5"/>
+    <path d="M48 118 Q155 130 248 228" fill="none" stroke="#14b8a6" stroke-width="3"/>
+    <text x="260" y="160" fill="#0284c7" font-family="Arial, sans-serif" font-size="11" font-weight="bold">MXB200</text>
+    <text x="218" y="190" fill="#0f766e" font-family="Arial, sans-serif" font-size="11" font-weight="bold">MXB150</text>
+    <!-- Working Point Guide (H=10m -> Q) -->
+    <line x1="48" y1="146" x2="186" y2="146" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,4"/>
+    <line x1="186" y1="146" x2="186" y2="242" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,4"/>
+    <circle cx="186" cy="146" r="6" fill="#ef4444"/>
+    <text x="16" y="150" fill="#ef4444" font-family="Arial, sans-serif" font-size="11" font-weight="bold">10m</text>
+    <text x="172" y="260" fill="#ef4444" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Q thực</text>
+    <!-- Formula Box -->
+    <rect x="20" y="268" width="305" height="36" rx="8" fill="#e0f2fe"/>
+    <text x="172" y="290" text-anchor="middle" fill="#0c4a6e" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold">Nguyên tắc: Q bơm @ H (10–12m) ≤ Q tối đa Bình lọc</text>
+  </g>
+
+  <!-- Right Panel: 6-Way MPV Valve -->
+  <g transform="translate(410, 114)">
+    <rect x="0" y="0" width="344" height="316" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+    <text x="172" y="26" text-anchor="middle" fill="#0f766e" font-family="Arial, sans-serif" font-size="14" font-weight="bold">2. 6 Chế Độ Van Đa Cổng (MPV) Chuẩn MINDER</text>
+
+    <rect x="16" y="42" width="150" height="62" rx="10" fill="#e0f2fe" stroke="#bae6fd"/>
+    <text x="26" y="64" fill="#0369a1" font-family="Arial, sans-serif" font-size="13" font-weight="bold">1. FILTER (Lọc)</text>
+    <text x="26" y="84" fill="#334155" font-family="Arial, sans-serif" font-size="11.5">Lọc tuần hoàn hằng ngày</text>
+
+    <rect x="178" y="42" width="150" height="62" rx="10" fill="#fef3c7" stroke="#fcd34d"/>
+    <text x="188" y="64" fill="#b45309" font-family="Arial, sans-serif" font-size="13" font-weight="bold">2. BACKWASH</text>
+    <text x="188" y="84" fill="#334155" font-family="Arial, sans-serif" font-size="11.5">Rửa ngược cát (2–3 phút)</text>
+
+    <rect x="16" y="114" width="150" height="62" rx="10" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="26" y="136" fill="#0f766e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">3. RINSE (Xả nén)</text>
+    <text x="26" y="156" fill="#334155" font-family="Arial, sans-serif" font-size="11.5">Rửa xuôi ổn định cát (30s)</text>
+
+    <rect x="178" y="114" width="150" height="62" rx="10" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="188" y="136" fill="#334155" font-family="Arial, sans-serif" font-size="13" font-weight="bold">4. WASTE (Xả bỏ)</text>
+    <text x="188" y="156" fill="#475569" font-family="Arial, sans-serif" font-size="11.5">Hút cặn đáy xả thẳng cống</text>
+
+    <rect x="16" y="186" width="150" height="62" rx="10" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="26" y="208" fill="#1d4ed8" font-family="Arial, sans-serif" font-size="13" font-weight="bold">5. RECIRCULATE</text>
+    <text x="26" y="228" fill="#334155" font-family="Arial, sans-serif" font-size="11.5">Tuần hoàn không qua cát</text>
+
+    <rect x="178" y="186" width="150" height="62" rx="10" fill="#fef2f2" stroke="#fecaca"/>
+    <text x="188" y="208" fill="#b91c1c" font-family="Arial, sans-serif" font-size="13" font-weight="bold">6. CLOSED (Đóng)</text>
+    <text x="188" y="228" fill="#7f1d1d" font-family="Arial, sans-serif" font-size="11.5">Khóa van khi vệ sinh giỏ bơm</text>
+
+    <rect x="16" y="260" width="312" height="44" rx="10" fill="#ef4444"/>
+    <text x="172" y="287" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold">BẮT BUỘC TẮT MÁY BƠM TRƯỚC KHI XOAY TAY VAN!</text>
+  </g>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="bgM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="tankM" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bgM)"/>
+  <rect x="24" y="24" width="752" height="432" rx="22" fill="#f8fafc"/>
+  <rect x="24" y="24" width="752" height="68" rx="22" fill="#0c4a6e"/>
+  <rect x="24" y="68" width="752" height="24" fill="#0c4a6e"/>
+  <text x="44" y="62" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold">MINDER CLASSIC™ DÒNG M — BỘ LỌC CÁT VAN ĐỈNH</text>
+  <rect x="598" y="42" width="152" height="28" rx="14" fill="#f59e0b"/>
+  <text x="674" y="61" text-anchor="middle" fill="#0f172a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">M14 – M56B • 2.5 BAR</text>
+
+  <!-- Filter Tank Cross-section -->
+  <g transform="translate(80, 112)">
+    <!-- 6-Way Top Valve -->
+    <rect x="115" y="10" width="60" height="46" rx="8" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+    <rect x="100" y="0" width="90" height="14" rx="6" fill="#0f172a"/>
+    <path d="M180 28 L225 28" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+    <path d="M70 28 L115 28" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+    <!-- Pressure gauge -->
+    <circle cx="95" cy="48" r="14" fill="#ffffff" stroke="#0284c7" stroke-width="3"/>
+    <line x1="95" y1="48" x2="103" y2="41" stroke="#ef4444" stroke-width="2.5"/>
+    <!-- Tank Body -->
+    <rect x="45" y="56" width="200" height="225" rx="68" fill="url(#tankM)" stroke="#0284c7" stroke-width="4"/>
+    <!-- Sand Layer -->
+    <path d="M53 185 Q145 178 237 185 L237 228 Q237 273 175 273 L115 273 Q53 273 53 228 Z" fill="#fde68a" opacity="0.92"/>
+    <!-- Center Pipe & Windmill Laterals -->
+    <rect x="139" y="56" width="12" height="196" fill="#e2e8f0"/>
+    <rect x="128" y="242" width="34" height="22" rx="6" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect x="74" y="248" width="54" height="10" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+    <rect x="162" y="248" width="54" height="10" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+    <line x1="88" y1="248" x2="88" y2="258" stroke="#0284c7" stroke-width="1"/>
+    <line x1="100" y1="248" x2="100" y2="258" stroke="#0284c7" stroke-width="1"/>
+    <line x1="112" y1="248" x2="112" y2="258" stroke="#0284c7" stroke-width="1"/>
+    <line x1="178" y1="248" x2="178" y2="258" stroke="#0284c7" stroke-width="1"/>
+    <line x1="190" y1="248" x2="190" y2="258" stroke="#0284c7" stroke-width="1"/>
+    <line x1="202" y1="248" x2="202" y2="258" stroke="#0284c7" stroke-width="1"/>
+    <!-- Base -->
+    <rect x="75" y="278" width="140" height="24" rx="6" fill="#0f172a"/>
+    <!-- Labels -->
+    <text x="145" y="145" text-anchor="middle" fill="#38bdf8" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Sợi thủy tinh 2 lớp</text>
+    <text x="145" y="163" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="11">Quấn chéo bobbin chống UV</text>
+    <text x="145" y="218" text-anchor="middle" fill="#92400e" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Cát Silica 1–2mm / AFM</text>
+    <text x="145" y="234" text-anchor="middle" fill="#b45309" font-family="Arial, sans-serif" font-size="11">Ống nhánh Windmill 0.3mm</text>
+  </g>
+
+  <!-- Spec Highlights Right Panel -->
+  <g transform="translate(385, 118)">
+    <rect x="0" y="0" width="365" height="66" rx="12" fill="#e0f2fe" stroke="#bae6fd"/>
+    <text x="18" y="26" fill="#0369a1" font-family="Arial, sans-serif" font-size="15" font-weight="bold">19 Model — 3 Chuẩn Van Đa Cổng (6 Chiều)</text>
+    <text x="18" y="48" fill="#334155" font-family="Arial, sans-serif" font-size="13">V1.5 (1.5"/50mm) • V2.0 (2.0"/63mm) • V2.5 (2.5"/75mm)</text>
+
+    <rect x="0" y="80" width="365" height="66" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="18" y="106" fill="#0f766e" font-family="Arial, sans-serif" font-size="15" font-weight="bold">Dải Đường Kính Ø350 – Ø1400 mm</text>
+    <text x="18" y="128" fill="#334155" font-family="Arial, sans-serif" font-size="13">Lưu lượng tối đa: 5 – 62 m³/h • Tốc độ thiết kế: 48 m³/h/m²</text>
+
+    <rect x="0" y="160" width="365" height="66" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="18" y="186" fill="#b45309" font-family="Arial, sans-serif" font-size="15" font-weight="bold">Giới Hạn Vận Hành &amp; Tuổi Thọ 5–10 Năm</text>
+    <text x="18" y="208" fill="#334155" font-family="Arial, sans-serif" font-size="13">Áp làm việc 2.5 bar • Áp tối đa 4.0 bar • Nhiệt độ max 43°C</text>
+
+    <rect x="0" y="240" width="365" height="72" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="18" y="266" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Tính Năng Chuẩn Hãng MINDER:</text>
+    <text x="18" y="286" fill="#475569" font-family="Arial, sans-serif" font-size="12.5">• Kính quan sát rửa ngược &amp; đồng hồ áp suất inox chứa dầu kép</text>
+    <text x="18" y="303" fill="#475569" font-family="Arial, sans-serif" font-size="12.5">• Tùy chọn Filter Clean™ khử trùng lớp lọc &amp; lớp phủ vinyl-ester</text>
+  </g>
+</svg>

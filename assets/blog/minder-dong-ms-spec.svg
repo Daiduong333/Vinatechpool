@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+    <linearGradient id="bgMS" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="tankMS" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="50%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bgMS)"/>
+  <rect x="24" y="24" width="752" height="432" rx="22" fill="#f8fafc"/>
+  <rect x="24" y="24" width="752" height="68" rx="22" fill="#0369a1"/>
+  <rect x="24" y="68" width="752" height="24" fill="#0369a1"/>
+  <text x="44" y="62" fill="#ffffff" font-family="Arial, sans-serif" font-size="18" font-weight="bold">MINDER CLASSIC™ DÒNG MS — BỘ LỌC CÁT VAN HÔNG</text>
+  <rect x="596" y="42" width="156" height="28" rx="14" fill="#14b8a6"/>
+  <text x="674" y="61" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MS18 – MS56B • Ø450–1400</text>
+
+  <!-- Side-Mount Tank Diagram -->
+  <g transform="translate(68, 114)">
+    <!-- Top Manhole & Auto Air Bleed -->
+    <rect x="128" y="18" width="74" height="16" rx="5" fill="#0f172a"/>
+    <circle cx="165" cy="10" r="10" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+    <text x="165" y="13" text-anchor="middle" fill="#0284c7" font-family="Arial, sans-serif" font-size="8" font-weight="bold">AIR</text>
+    <!-- Body -->
+    <rect x="65" y="34" width="200" height="244" rx="68" fill="url(#tankMS)" stroke="#0284c7" stroke-width="4"/>
+    <!-- Internal Manifolds -->
+    <path d="M65 110 L165 110 L165 78" fill="none" stroke="#e2e8f0" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M65 210 L165 210 L165 250" fill="none" stroke="#e2e8f0" stroke-width="10" stroke-linejoin="round"/>
+    <!-- Sand Bed -->
+    <path d="M73 175 Q165 168 257 175 L257 232 Q257 270 195 270 L135 270 Q73 270 73 232 Z" fill="#fde68a" opacity="0.9"/>
+    <!-- Nozzle / Windmill collector -->
+    <rect x="98" y="246" width="134" height="10" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+    <!-- Side 6-way Valve -->
+    <rect x="20" y="102" width="44" height="118" rx="8" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+    <rect x="6" y="132" width="22" height="54" rx="6" fill="#0f172a"/>
+    <line x1="42" y1="102" x2="42" y2="80" stroke="#64748b" stroke-width="8"/>
+    <line x1="42" y1="220" x2="42" y2="246" stroke="#64748b" stroke-width="8"/>
+    <!-- Base -->
+    <rect x="95" y="276" width="140" height="24" rx="6" fill="#0f172a"/>
+    <text x="165" y="148" text-anchor="middle" fill="#38bdf8" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Van gắn hông tiết kiệm</text>
+    <text x="165" y="164" text-anchor="middle" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="11">chiều cao trần phòng máy</text>
+    <text x="165" y="218" text-anchor="middle" fill="#92400e" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Cát Silica 1–2mm (40–1800kg)</text>
+  </g>
+
+  <!-- Right Key Info -->
+  <g transform="translate(380, 118)">
+    <rect x="0" y="0" width="372" height="68" rx="12" fill="#f0fdfa" stroke="#99f6e4"/>
+    <text x="18" y="25" fill="#0f766e" font-family="Arial, sans-serif" font-size="15" font-weight="bold">Van Xả Khí Tự Động Trên Đỉnh Bình</text>
+    <text x="18" y="46" fill="#334155" font-family="Arial, sans-serif" font-size="12.5">Tự động xả khí kẹt khi lọc &amp; chống áp suất âm khi xả cạn bình</text>
+
+    <rect x="0" y="82" width="372" height="68" rx="12" fill="#e0f2fe" stroke="#bae6fd"/>
+    <text x="18" y="107" fill="#0369a1" font-family="Arial, sans-serif" font-size="15" font-weight="bold">Tùy Chọn Đầu Thu Gom Dạng Đầu Phun (Nozzle)</text>
+    <text x="18" y="128" fill="#334155" font-family="Arial, sans-serif" font-size="12.5">Nâng cấp từ ống nhánh Windmill 0.3mm cho hồ bơi thương mại</text>
+
+    <rect x="0" y="164" width="372" height="68" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="18" y="189" fill="#b45309" font-family="Arial, sans-serif" font-size="15" font-weight="bold">Dải Thông Số Chuẩn Catalogue MS18 – MS56B</text>
+    <text x="18" y="210" fill="#334155" font-family="Arial, sans-serif" font-size="12.5">Van VS1.5 (50mm) • VS2.0 (63mm) • VS2.5 (75mm) • 8–62 m³/h</text>
+
+    <rect x="0" y="246" width="372" height="68" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="18" y="271" fill="#0f172a" font-family="Arial, sans-serif" font-size="14" font-weight="bold">So Nhanh M vs MS:</text>
+    <text x="18" y="293" fill="#475569" font-family="Arial, sans-serif" font-size="12.5">Dòng MS dễ mở nắp trên thay cát không cần tháo đường ống van</text>
+  </g>
+</svg>
