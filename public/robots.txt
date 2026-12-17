@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Thay https://vinateco.vn bằng tên miền thật của website trước khi đưa lên host
-Sitemap: https://vinateco.vn/sitemap.xml
+Sitemap: https://vinatechpool.com/sitemap.xml
