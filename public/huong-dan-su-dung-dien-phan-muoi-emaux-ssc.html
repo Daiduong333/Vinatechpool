@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hướng Dẫn Lắp Đặt &amp; Vận Hành Máy Điện Phân Muối Emaux SSC Chi Tiết (EMSW16030450) | VINATECH POOL</title>
+    <meta name="description" content="Hướng dẫn sử dụng chi tiết máy điện phân muối Emaux SSC15, SSC25, SSC50 (SSC-E, SSC-T, SSC-TLT): sơ đồ lắp đặt, mẫu khoan 90×16mm, đấu dây cảm biến Vàng/Đen, cài hẹn giờ 24h, giải mã đèn LED, sửa lỗi Bảng 12.1 và tra mã phụ tùng.">
+    <meta name="keywords" content="hướng dẫn sử dụng điện phân muối Emaux SSC, lắp đặt Emaux SSC, cài đặt hẹn giờ SSC-T, lỗi no flow Emaux SSC, phụ tùng Emaux SSC, EMSW16030450">
+    <link rel="canonical" href="https://vinateco.vn/huong-dan-su-dung-dien-phan-muoi-emaux-ssc.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:site_name" content="VINATECH POOL">
+    <meta property="og:title" content="Hướng Dẫn Lắp Đặt &amp; Vận Hành Máy Điện Phân Muối Emaux SSC (Chi Tiết Từ A–Z)">
+    <meta property="og:description" content="Quy trình lắp đặt đường ống 24h, đấu dây Vàng/Đen, pha muối 4000 ppm, chỉnh System Control &amp; Winter Mode 85%, xử lý sự cố Bảng 12.1 và mã phụ tùng thay thế Emaux chính hãng.">
+    <meta property="og:image" content="./assets/blog/emaux-ssc-bang-dieu-khien.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "./index.html" },
+            { "@type": "ListItem", "position": 2, "name": "Cẩm nang kỹ thuật", "item": "./index.html#tin-tuc" },
+            { "@type": "ListItem", "position": 3, "name": "Hướng dẫn sử dụng Emaux SSC" }
+          ]
+        },
+        {
+          "@type": "HowTo",
+          "name": "Hướng dẫn lắp đặt và vận hành máy điện phân muối Emaux SSC Series",
+          "description": "Quy trình lắp đặt cơ khí, đấu dây cảm biến, cài đặt bộ hẹn giờ 24h và bảo trì máy điện phân muối Emaux SSC15, SSC25, SSC50.",
+          "step": [
+            { "@type": "HowToStep", "name": "Treo hộp điều khiển", "text": "Khoan 2 lỗ mũi 8mm theo khoảng cách tâm ngang 90mm, độ lệch dọc 16mm. Treo hộp điều khiển cách bộ lọc trong phạm vi 1m, cao hơn mặt đất 1.5m và cách mép nước hồ tối thiểu 3m." },
+            { "@type": "HowToStep", "name": "Lắp buồng điện phân nằm ngang", "text": "Đặt buồng điện phân nằm ngang ở cuối hệ thống lọc theo đúng chiều mũi tên dòng chảy, dán keo PVC và chờ khô cứng 24 giờ." },
+            { "@type": "HowToStep", "name": "Đấu nối dây điện cực và cảm biến khí", "text": "Nối dây màu vàng vào cảm biến khí (gas sensor) của buồng điện phân và các dây màu đen vào điện cực titan." },
+            { "@type": "HowToStep", "name": "Châm muối và cài đặt vận hành", "text": "Vặn nút System Control về 0 trước khi châm muối đạt mức 4000 ppm (tối thiểu 40 kg/10.000 lít), chờ muối tan hết rồi cài mức % sản lượng và đồng hồ hẹn giờ." }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Dây màu vàng và dây màu đen trên cáp buồng điện phân Emaux SSC nối vào đâu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Theo tài liệu kỹ thuật EMSW16030450, dây màu vàng (Yellow) nối vào cảm biến khí (gas sensor) của buồng điện phân; các dây màu đen (Black) nối vào các điện cực và có thể lắp theo chiều nào cũng được."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Vì sao máy điện phân Emaux SSC báo đèn No Flow?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Đèn No Flow sáng khi không có dòng nước chảy qua buồng điện phân do máy bơm gặp trục trặc, van đang để ở chế độ rửa ngược bình lọc (Filter Backwashing) hoặc dây cảm biến khí chưa được kết nối."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Chế độ Winter Mode và đảo cực Cell Polarity trên Emaux SSC hoạt động thế nào?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Khi bật Winter Mode, máy giảm mức sản sinh Clo về 85% để phù hợp nước lạnh mùa đông. Tính năng Cell Polarity tự động đảo chiều cực tính điện cực sau mỗi 8 giờ hoạt động nhằm làm sạch cặn bám."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <link rel="icon" type="image/webp" href="./assets/brand/favicon.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284C7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                            950: '#082f49',
+                        },
+                        charcoal: '#1E293B',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-charcoal antialiased selection:bg-ocean-600 selection:text-white">
+
+    <!-- HEADER -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="bg-ocean-900 text-white text-xs py-2 hidden md:block">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+                <div class="flex items-center space-x-6">
+                    <span><i class="fa-solid fa-certificate text-sky-400 mr-1.5"></i>Chuyên gia Thiết kế, Thi công &amp; Thiết bị Hồ bơi</span>
+                    <span><i class="fa-solid fa-shield-halved text-sky-400 mr-1.5"></i>Thiết bị nhập khẩu chính hãng CO/CQ</span>
+                </div>
+                <div class="flex items-center space-x-5">
+                    <a href="mailto:info@vinateco.vn" class="hover:text-sky-300 transition"><i class="fa-regular fa-envelope mr-1.5"></i>info@vinateco.vn</a>
+                    <span class="text-slate-400">|</span>
+                    <a href="tel:0934238218" class="font-semibold text-sky-300 hover:text-white transition"><i class="fa-solid fa-phone-volume mr-1.5"></i>Hotline: 0934.238.218</a>
+                    <span class="text-slate-500">/</span>
+                    <a href="tel:0983065874" class="font-semibold text-sky-300 hover:text-white transition">0983.065.874</a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+            <a href="./index.html" class="flex items-center space-x-2.5 sm:space-x-3 shrink-0 group">
+                <img src="./assets/brand/logo-vinatech.png" alt="Logo VINATECH POOL" class="h-9 sm:h-11 w-auto object-contain group-hover:scale-105 transition">
+                <div>
+                    <span class="font-heading font-extrabold text-lg sm:text-2xl tracking-tight text-[#0066B3] block leading-none">VINATECH</span>
+                    <span class="text-[10px] sm:text-[11px] font-medium tracking-wide text-[#F59E0B] block mt-0.5">Nâng cao giá trị cuộc sống</span>
+                </div>
+            </a>
+            <nav class="hidden lg:flex items-center space-x-4 text-xs font-semibold text-slate-700">
+                <a href="#lap-dat" class="hover:text-ocean-600 transition">1. Lắp đặt &amp; Đấu dây</a>
+                <a href="#van-hanh" class="hover:text-ocean-600 transition">2. Vận hành &amp; Hẹn giờ</a>
+                <a href="#su-co" class="hover:text-ocean-600 transition">3. Xử lý sự cố</a>
+                <a href="#phu-tung" class="hover:text-ocean-600 transition">4. Mã phụ tùng</a>
+                <a href="./gioi-thieu-dien-phan-muoi-emaux-ssc.html" class="px-2.5 py-1 rounded-lg bg-ocean-50 text-ocean-700 hover:bg-ocean-100 transition">← Giới thiệu &amp; Thông số SSC</a>
+            </nav>
+            <a href="tel:0934238218" class="bg-ocean-600 hover:bg-ocean-700 text-white font-semibold text-xs sm:text-sm px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl shadow transition shrink-0">
+                <i class="fa-solid fa-phone mr-1.5"></i>0934.238.218
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section id="top" class="bg-gradient-to-br from-ocean-950 via-ocean-900 to-ocean-800 text-white py-10 sm:py-16">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white/10 border border-sky-300/30 text-sky-300 text-xs font-bold uppercase tracking-wider mb-4">
+                <i class="fa-solid fa-wrench mr-2 text-sky-400"></i> Hướng Dẫn Kỹ Thuật Chi Tiết • Mã Tài Liệu EMSW16030450
+            </div>
+            <h1 class="font-heading text-2xl sm:text-4xl lg:text-[2.5rem] font-extrabold leading-[1.35] mb-4">
+                Hướng Dẫn Lắp Đặt, Vận Hành &amp; Xử Lý Lỗi <span class="text-sky-300 block sm:inline">Máy Điện Phân Muối EMAUX SSC</span>
+            </h1>
+            <p class="text-slate-200 text-sm sm:text-lg max-w-3xl mx-auto leading-relaxed">
+                Cẩm nang thực hành cho kỹ thuật viên &amp; chủ hồ bơi sử dụng <strong>SSC15 / SSC25 / SSC50 (-E, -T, -TLT)</strong>: sơ đồ đường ống, mẫu khoan <strong>90×16mm</strong>, quy chuẩn đấu dây, cài đặt hẹn giờ <strong>24h</strong>, đọc đèn báo và tra cứu mã phụ tùng thay thế.
+            </p>
+        </div>
+    </section>
+
+    <!-- MỤC LỤC NHANH -->
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-10">
+        <div class="bg-white rounded-2xl shadow-lg border border-slate-200/80 p-5 sm:p-6">
+            <h2 class="font-heading text-xs sm:text-sm font-bold uppercase tracking-wider text-ocean-700 mb-3">
+                <i class="fa-solid fa-list-ul mr-2"></i>Mục lục 4 phần hướng dẫn sử dụng Emaux SSC
+            </h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs sm:text-sm font-semibold">
+                <a href="#lap-dat" class="flex items-center p-2.5 rounded-xl bg-ocean-50 text-ocean-900 hover:bg-ocean-100 transition">
+                    <span class="w-6 h-6 rounded-lg bg-ocean-600 text-white flex items-center justify-center text-xs mr-2.5 shrink-0">1</span>
+                    An toàn, Lắp đặt &amp; Đấu dây
+                </a>
+                <a href="#van-hanh" class="flex items-center p-2.5 rounded-xl bg-ocean-50 text-ocean-900 hover:bg-ocean-100 transition">
+                    <span class="w-6 h-6 rounded-lg bg-ocean-600 text-white flex items-center justify-center text-xs mr-2.5 shrink-0">2</span>
+                    Pha muối, Bảng LED &amp; Hẹn giờ
+                </a>
+                <a href="#su-co" class="flex items-center p-2.5 rounded-xl bg-ocean-50 text-ocean-900 hover:bg-ocean-100 transition">
+                    <span class="w-6 h-6 rounded-lg bg-ocean-600 text-white flex items-center justify-center text-xs mr-2.5 shrink-0">3</span>
+                    Bảo trì &amp; Xử lý sự cố (12.1)
+                </a>
+                <a href="#phu-tung" class="flex items-center p-2.5 rounded-xl bg-ocean-50 text-ocean-900 hover:bg-ocean-100 transition">
+                    <span class="w-6 h-6 rounded-lg bg-ocean-600 text-white flex items-center justify-center text-xs mr-2.5 shrink-0">4</span>
+                    Bảng mã phụ tùng thay thế
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10 sm:space-y-12">
+
+        <!-- SECTION 1: AN TOÀN & LẮP ĐẶT -->
+        <article id="lap-dat" class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-6 sm:p-10 scroll-mt-24">
+            <h2 class="font-heading text-xl sm:text-3xl font-extrabold text-ocean-900 mb-4">
+                1. An Toàn Điện &amp; Quy Trình Lắp Đặt Chuẩn Hãng Emaux
+            </h2>
+
+            <!-- Khối cảnh báo an toàn -->
+            <div class="bg-amber-50 border-l-4 border-amber-500 rounded-r-2xl p-4 sm:p-5 mb-6 text-xs sm:text-sm text-amber-950">
+                <h3 class="font-heading font-bold text-sm sm:text-base text-amber-900 mb-2">
+                    <i class="fa-solid fa-triangle-exclamation mr-2 text-amber-600"></i>Cảnh báo an toàn quan trọng trước khi lắp đặt
+                </h3>
+                <ul class="space-y-1.5 leading-relaxed">
+                    <li>&bull; <strong>Giới hạn tải dòng SSC-TLT:</strong> Bộ điều khiển chỉ được kết nối tối đa <strong>1 máy bơm + 1 đèn dưới nước</strong>; dòng tải máy bơm kết nối <strong>không vượt quá 8 Amp</strong>.</li>
+                    <li>&bull; <strong>Dây nguồn &amp; bảo trì:</strong> Nếu dây nguồn bị hỏng, phải do nhà sản xuất, đại lý dịch vụ hoặc người có chuyên môn thay thế.</li>
+                    <li>&bull; <strong>Cảnh báo bỏng nhiệt:</strong> Vỏ nhôm mặt sau Hộp điều khiển đóng vai trò bộ tản nhiệt — <strong>tuyệt đối không chạm tay trần vào</strong> khi máy đang chạy.</li>
+                    <li>&bull; <strong>An toàn trẻ em:</strong> Trẻ từ 8 tuổi trở lên chỉ sử dụng dưới sự giám sát và hiểu rõ mối nguy hiểm; không giao trẻ em tự vệ sinh bảo trì không giám sát.</li>
+                </ul>
+            </div>
+
+            <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white mb-6">
+                <img src="./assets/blog/emaux-ssc-so-do-lap-dat.svg" alt="Sơ đồ lắp đặt đường ống và đấu dây điện phân muối Emaux SSC" class="w-full h-auto block">
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-6">
+                <div class="bg-ocean-50/70 border border-ocean-200 rounded-2xl p-5">
+                    <h3 class="font-heading font-bold text-base text-ocean-900 mb-3">
+                        <i class="fa-solid fa-plug-circle-bolt mr-2 text-ocean-600"></i>Bước A: Treo Hộp điều khiển (Control Unit)
+                    </h3>
+                    <ul class="text-xs sm:text-sm text-slate-700 space-y-2 leading-relaxed">
+                        <li><strong>1. Vị trí đặt máy:</strong> Thông thoáng, cách bình lọc trong phạm vi <strong>1 mét</strong>, cách xa khu vực trữ axit/hóa chất (tránh hơi ăn mòn linh kiện) và tránh xa nguồn nhiệt.</li>
+                        <li><strong>2. Độ cao &amp; khoảng cách an toàn:</strong> Lắp thẳng đứng lên tường hoặc trụ, cao hơn mặt đất <strong>1.5 mét</strong> (Tiêu chuẩn Úc yêu cầu đặt ngoài phạm vi <strong>3 mét</strong> tính từ mép nước hồ bơi).</li>
+                        <li><strong>3. Khoan tường theo mẫu 1:1:</strong> Dùng mũi khoan bê tông/gạch <strong>8 mm</strong>, lấy dấu theo kích thước khoảng cách tâm ngang <strong>90 mm</strong>, độ lệch dọc <strong>16 mm</strong>, bắt 2 vít tự tarô &amp; tắc kê kèm theo.</li>
+                        <li><strong>4. Cắm nguồn chống thời tiết:</strong> Dùng ổ cắm chống ẩm; với dòng <strong>SSC-TLT</strong>, cắm phích máy bơm vào ổ cắm ngay trên bộ cấp nguồn.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5">
+                    <h3 class="font-heading font-bold text-base text-ocean-900 mb-3">
+                        <i class="fa-solid fa-water mr-2 text-ocean-600"></i>Bước B: Lắp Buồng điện phân &amp; Đấu dây
+                    </h3>
+                    <ul class="text-xs sm:text-sm text-slate-700 space-y-2 leading-relaxed">
+                        <li><strong>1. Phương &amp; vị trí lắp:</strong> Buồng điện phân <strong>bắt buộc lắp theo phương ngang</strong>, nằm ở <strong>cuối hệ thống lọc</strong> ngay trước đường cấp trả nước về hồ bơi để hạn chế thất thoát Clo.</li>
+                        <li><strong>2. Đúng chiều dòng chảy:</strong> Căn chỉnh chuẩn theo <strong>mũi tên chỉ chiều nước</strong> đúc nổi trên thân buồng điện phân.</li>
+                        <li><strong>3. Dán keo &amp; chờ 24 giờ:</strong> Nối qua rắc co <code>1.5" / 2"</code>, dán keo PVC cố định và <strong>chờ keo khô cứng tối thiểu 24 giờ</strong> trước khi chạy bơm thử áp.</li>
+                        <li><strong>4. Đấu cáp điều khiển – buồng điện phân:</strong>
+                            <ul class="pl-4 mt-1.5 space-y-1 text-xs">
+                                <li>• Phích đơn màu đen → Cắm vào hộp điều khiển.</li>
+                                <li>• <strong>Dây màu vàng (Yellow)</strong> → Nối vào <strong>cảm biến khí (gas sensor)</strong> của buồng điện phân.</li>
+                                <li>• <strong>Các dây màu đen (Black)</strong> → Nối vào <strong>các điện cực</strong> (lắp chiều nào cũng được).</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </article>
+
+        <!-- SECTION 2: VẬN HÀNH & HẸN GIỜ -->
+        <article id="van-hanh" class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-6 sm:p-10 scroll-mt-24">
+            <h2 class="font-heading text-xl sm:text-3xl font-extrabold text-ocean-900 mb-4">
+                2. Vận Hành Hệ Thống, Bảng Điều Khiển &amp; Bộ Hẹn Giờ 24 Giờ
+            </h2>
+
+            <!-- Quy chuẩn pha muối -->
+            <div class="bg-ocean-50 border border-ocean-200 rounded-2xl p-5 mb-6">
+                <h3 class="font-heading font-bold text-base text-ocean-900 mb-2">
+                    <i class="fa-solid fa-droplet mr-2 text-ocean-600"></i>Quy chuẩn cấp nguồn (220–240VAC) &amp; châm muối (4000 PPM)
+                </h3>
+                <ul class="text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                    <li>&bull; <strong>Lượng muối tiêu chuẩn:</strong> Duy trì từ <strong>4000 ppm trở lên</strong> (không ít hơn <strong>40 kg muối tinh khiết / 10.000 lít nước</strong>). Vận hành ở mức muối thấp làm đèn chuyển <strong>ĐỎ</strong>, gây hỏng buồng điện phân và <strong>mất quyền bảo hành</strong>.</li>
+                    <li>&bull; <strong>Thao tác trước khi thêm muối:</strong> <strong>Luôn vặn nút System Control về mức 0 (zero)</strong> trước khi đổ muối vào hồ; chỉ vặn trở lại mức cài đặt sau khi muối đã hòa tan hoàn toàn.</li>
+                    <li>&bull; <strong>Khi nắng nóng gắt hoặc đông người bơi:</strong> Tăng thời gian chạy máy điện phân hoặc sốc Clo (super-chlorinated) bằng Clo hạt/lỏng.</li>
+                </ul>
+            </div>
+
+            <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white p-2 sm:p-4 mb-6">
+                <img src="./assets/blog/emaux-ssc-bang-dieu-khien.jpg" alt="Bảng điều khiển mặt trước và đèn LED báo trạng thái Emaux SSC" class="w-full max-w-4xl mx-auto h-auto block">
+            </div>
+
+            <!-- Bảng giải mã 11 bộ phận điều khiển -->
+            <h3 class="font-heading font-bold text-base sm:text-lg text-ocean-900 mb-3">
+                Bảng tra cứu chức năng các nút &amp; đèn chỉ báo trên hộp điều khiển Emaux SSC
+            </h3>
+            <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm mb-6">
+                <table class="w-full text-xs sm:text-sm text-left">
+                    <thead class="bg-ocean-900 text-white">
+                        <tr>
+                            <th class="p-3 whitespace-nowrap sticky left-0 bg-ocean-900 z-10">Bộ phận / Chỉ báo</th>
+                            <th class="p-3">Chức năng &amp; Nguyên lý hoạt động</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                        <tr class="bg-white">
+                            <td class="p-3 font-bold text-ocean-900 whitespace-nowrap sticky left-0 bg-white">Cầu chì (Fuse)</td>
+                            <td class="p-3 text-slate-700">Bảo vệ linh kiện điện tử bên trong hộp điều khiển (bộ điện phân dùng <code>FUSE-250V F2.5A</code>; dòng <code>SSC-TLT</code> có thêm cầu chì riêng cho đèn).</td>
+                        </tr>
+                        <tr class="bg-slate-50">
+                            <td class="p-3 font-bold text-ocean-900 whitespace-nowrap sticky left-0 bg-slate-50">Đèn Operation LED (1 &amp; 2)</td>
+                            <td class="p-3 text-slate-700 space-y-1">
+                                <div>&bull; <strong>Trạng thái 1 (Xanh lá + Xanh lá):</strong> Hoạt động bình thường.</div>
+                                <div>&bull; <strong>Trạng thái 2 (Xanh lá + Đỏ):</strong> Muối thấp / cặn bám trên điện cực / nhiệt độ nước thấp.</div>
+                                <div>&bull; <strong>Trạng thái 3 (Đỏ + Đỏ):</strong> Muối cực thấp / cặn bám nghiêm trọng / nước cực lạnh.</div>
+                            </td>
+                        </tr>
+                        <tr class="bg-white">
+                            <td class="p-3 font-bold text-ocean-900 whitespace-nowrap sticky left-0 bg-white">Công tắc ON / OFF / AUTO</td>
+                            <td class="p-3 text-slate-700">Bật / Tắt hoặc chạy <strong>Auto</strong> tự động theo chương trình cài đặt của bộ hẹn giờ.</td>
+                        </tr>
+                        <tr class="bg-slate-50">
+                            <td class="p-3 font-bold text-ocean-900 whitespace-nowrap sticky left-0 bg-slate-50">Công tắc đèn (Light ON/OFF)</td>
+                            <td class="p-3 text-slate-700">Điều khiển đèn âm nước kết nối với bộ điều khiển (trên model hỗ trợ đèn như <code>SSC-TLT</code>).</td>
+                        </tr>
+                        <tr class="bg-white">
+                            <td class="p-3 font-bold text-ocean-900 whitespace-nowrap sticky left-0 bg-white">Núm System Control &amp; Màn hình %</td>
+                            <td class="p-3 text-slate-700">Điều chỉnh tỷ lệ % thời gian sinh Clo thực tế trong chu kỳ bật. Ví dụ bật bộ điều khiển 8 giờ: đặt <strong>100%</strong> chạy 8 giờ; <strong>50%</strong> chạy 4 giờ; <strong>25%</strong> chạy 2 giờ.</td>
+                        </tr>
+                        <tr class="bg-slate-50">
+                            <td class="p-3 font-bold text-ocean-900 whitespace-nowrap sticky left-0 bg-slate-50">Winter Mode Switch &amp; LED</td>
+                            <td class="p-3 text-slate-700">Khi bật chế độ mùa đông, sản lượng sinh Clo chuyển về mức <strong>85%</strong> phù hợp nước mát.</td>
+                        </tr>
+                        <tr class="bg-white">
+                            <td class="p-3 font-bold text-ocean-900 whitespace-nowrap sticky left-0 bg-white">Cell Polarity LED (Đảo cực)</td>
+                            <td class="p-3 text-slate-700">Hiển thị cực tính điện cực; máy tự động đảo cực sau mỗi <strong>8 giờ</strong> hoạt động để làm sạch cặn bám.</td>
+                        </tr>
+                        <tr class="bg-slate-50">
+                            <td class="p-3 font-bold text-ocean-900 whitespace-nowrap sticky left-0 bg-slate-50">Stand-By LED (Đèn chờ)</td>
+                            <td class="p-3 text-slate-700">Sáng khi thiết bị ở chế độ chờ. Sau khi bật máy điện phân, đèn Stand-By tự tắt sau <strong>35 giây</strong>.</td>
+                        </tr>
+                        <tr class="bg-white">
+                            <td class="p-3 font-bold text-ocean-900 whitespace-nowrap sticky left-0 bg-white">No Flow LED (Mất lưu lượng)</td>
+                            <td class="p-3 text-slate-700">Sáng khi không có dòng chảy qua buồng điện phân → <strong>máy bơm và máy điện phân sẽ tự động dừng</strong> để bảo vệ an toàn.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Hướng dẫn cài đặt bộ hẹn giờ 24h -->
+            <div class="bg-gradient-to-r from-ocean-900 to-ocean-800 text-white rounded-2xl p-5 sm:p-6">
+                <h3 class="font-heading font-bold text-base sm:text-lg mb-3">
+                    <i class="fa-regular fa-clock mr-2 text-sky-300"></i>3 Bước cài đặt Bộ hẹn giờ cơ 24h (Chỉ dòng SSC-T &amp; SSC-TLT)
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs sm:text-sm">
+                    <div class="bg-white/10 rounded-xl p-4 border border-white/15">
+                        <span class="font-bold text-sky-300 block mb-1">Bước 1: Chỉnh giờ thực tế</span>
+                        Xoay mặt đồng hồ vòng ngoài cho đến khi <strong>giờ hiện tại trong ngày khớp đúng với kim đồng hồ</strong> tại tâm bộ hẹn giờ.
+                    </div>
+                    <div class="bg-white/10 rounded-xl p-4 border border-white/15">
+                        <span class="font-bold text-sky-300 block mb-1">Bước 2: Chọn khung giờ BẬT</span>
+                        Mặt số 24 giờ chia vạch nhỏ nhất <strong>15 phút</strong>. Gạt các <strong>chốt gài (captive trippers)</strong> ra vị trí vòng ngoài cho toàn bộ thời gian muốn cấp điện chạy máy.
+                    </div>
+                    <div class="bg-white/10 rounded-xl p-4 border border-white/15">
+                        <span class="font-bold text-sky-300 block mb-1">Bước 3: Chạy tự động (AUTO)</span>
+                        Gạt công tắc chính sang <strong>AUTO</strong>; đồng hồ quay theo thời gian thực và tự bật thiết bị tại các khung giờ có chốt đã gạt ra ngoài.
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- SECTION 3: BẢO TRÌ & XỬ LÝ SỰ CỐ -->
+        <article id="su-co" class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-6 sm:p-10 scroll-mt-24">
+            <h2 class="font-heading text-xl sm:text-3xl font-extrabold text-ocean-900 mb-3">
+                3. Bảo Trì Định Kỳ &amp; Bảng Chẩn Đoán Xử Lý Sự Cố (Bảng 12.1)
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-6 text-xs sm:text-sm">
+                <div class="p-4 rounded-2xl bg-ocean-50 border border-ocean-200">
+                    <strong class="text-ocean-900 block mb-1"><i class="fa-solid fa-vial mr-1.5 text-ocean-600"></i>Cân bằng pH 7.0 – 7.6</strong>
+                    <span class="text-slate-700">pH quá cao làm giảm hiệu quả tạo Clo và khiến cặn canxi trắng đóng dày nhanh hơn.</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <strong class="text-ocean-900 block mb-1"><i class="fa-solid fa-magnifying-glass mr-1.5 text-ocean-600"></i>Quan sát bản cực Titan</strong>
+                    <span class="text-slate-700">Kiểm tra định kỳ qua vỏ nhựa trong suốt; khi cặn canxi bám quá mức, liên hệ kỹ thuật viên chuyên nghiệp vệ sinh.</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <strong class="text-ocean-900 block mb-1"><i class="fa-solid fa-bug-slash mr-1.5 text-ocean-600"></i>Chống côn trùng &amp; ẩm</strong>
+                    <span class="text-slate-700">Giữ phòng máy thông thoáng (độ ẩm ≤ 85%), ngăn kiến/côn trùng chui vào bo mạch hộp điều khiển.</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                <h3 class="font-heading font-bold text-base sm:text-lg text-ocean-900">Tra nhanh triệu chứng &amp; cách khắc phục chuẩn hãng</h3>
+                <div class="flex flex-wrap gap-1.5" data-filter-group="emauxFaultTable">
+                    <button type="button" data-filter="all" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-ocean-600 text-white transition">Tất cả (15)</button>
+                    <button type="button" data-filter="low" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-ocean-50 transition">Ít / Không Clo (11)</button>
+                    <button type="button" data-filter="noflow" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-ocean-50 transition">No Flow (3)</button>
+                    <button type="button" data-filter="nodisp" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-ocean-50 transition">No Display (1)</button>
+                </div>
+            </div>
+
+            <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
+                <table id="emauxFaultTable" class="w-full text-xs sm:text-sm text-left">
+                    <thead class="bg-ocean-900 text-white">
+                        <tr>
+                            <th class="p-3 whitespace-nowrap sticky left-0 bg-ocean-900 z-10">Nhóm lỗi / Nguyên nhân</th>
+                            <th class="p-3">Cách xử lý chuẩn kỹ thuật</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200">
+                        <tr data-series="low" class="bg-white"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-white">1. Kiểm tra phích cắm / hộp điều khiển / nguồn bơm</td><td class="p-3 text-slate-700">Kết nối nguồn điện đúng cách.</td></tr>
+                        <tr data-series="low" class="bg-slate-50"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-slate-50">2. Mức cài đặt hệ thống quá thấp</td><td class="p-3 text-slate-700">Vặn nút điều khiển hệ thống lên mức tối đa.</td></tr>
+                        <tr data-series="low" class="bg-white"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-white">3. Tự động dừng do cài đặt bộ hẹn giờ</td><td class="p-3 text-slate-700">Điều chỉnh lại khung giờ BẬT trên đồng hồ hẹn giờ.</td></tr>
+                        <tr data-series="low" class="bg-slate-50"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-slate-50">4. Đứt cầu chì</td><td class="p-3 text-slate-700">Ngắt nguồn điện hoàn toàn và thay cầu chì đúng chuẩn (<code>250V F2.5A</code>).</td></tr>
+                        <tr data-series="low" class="bg-white"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-white">5. Cặn bám quá mức trên buồng điện phân</td><td class="p-3 text-slate-700">Tắt máy điện phân muối và để thợ kỹ thuật chuyên nghiệp vệ sinh buồng điện phân.</td></tr>
+                        <tr data-series="low" class="bg-slate-50"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-slate-50">6. Đang rửa ngược bình lọc (Filter Backwashing)</td><td class="p-3 text-slate-700">Sau khi rửa ngược hoàn tất, gạt van bình lọc về lại chế độ lọc bình thường (Filter).</td></tr>
+                        <tr data-series="low" class="bg-white"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-white">7. Cảm biến khí chưa được kết nối</td><td class="p-3 text-slate-700">Kiểm tra lại dây màu vàng (Yellow) nối đúng chân cảm biến khí trên buồng điện phân.</td></tr>
+                        <tr data-series="low" class="bg-slate-50"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-slate-50">8. Máy bơm gặp trục trặc</td><td class="p-3 text-slate-700">Dừng hệ thống lọc và kiểm tra sửa chữa máy bơm.</td></tr>
+                        <tr data-series="low" class="bg-white"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-white">9. Nhiệt độ nước quá thấp</td><td class="p-3 text-slate-700">Bật công tắc chế độ mùa đông (Winter Switch).</td></tr>
+                        <tr data-series="low" class="bg-slate-50"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-slate-50">10. Nồng độ muối quá thấp</td><td class="p-3 text-slate-700">Vặn nút điều khiển về 0, châm thêm muối tinh khiết vào hồ cho đạt ≥ 4000 ppm.</td></tr>
+                        <tr data-series="low" class="bg-white"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-white">11. Giá trị pH quá cao</td><td class="p-3 text-slate-700">Đo lại pH và cân bằng duy trì trong khoảng <strong>7.0 – 7.6</strong>.</td></tr>
+
+                        <tr data-series="noflow" class="bg-ocean-50/40"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-ocean-50">[No Flow] Máy bơm gặp trục trặc</td><td class="p-3 text-slate-700">Dừng hệ thống lọc và kiểm tra sửa chữa máy bơm.</td></tr>
+                        <tr data-series="noflow" class="bg-white"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-white">[No Flow] Đang rửa ngược bình lọc</td><td class="p-3 text-slate-700">Hoàn tất Backwash rồi chuyển van về chế độ lọc (Filter).</td></tr>
+                        <tr data-series="noflow" class="bg-ocean-50/40"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-ocean-50">[No Flow] Cảm biến khí chưa kết nối</td><td class="p-3 text-slate-700">Kết nối lại dây cảm biến khí đúng chuẩn hướng dẫn.</td></tr>
+
+                        <tr data-series="nodisp" class="bg-slate-50"><td class="p-3 font-semibold text-ocean-900 sticky left-0 bg-slate-50">[No Display] Mức cài đặt quá thấp</td><td class="p-3 text-slate-700">Vặn nút điều khiển hệ thống lên mức tối đa để kiểm tra màn hình hiển thị %.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </article>
+
+        <!-- SECTION 4: PHỤ TÙNG THAY THẾ -->
+        <article id="phu-tung" class="bg-white rounded-3xl shadow-sm border border-slate-200/80 p-6 sm:p-10 scroll-mt-24">
+            <h2 class="font-heading text-xl sm:text-3xl font-extrabold text-ocean-900 mb-3">
+                4. Danh Mục Mã Phụ Tùng Thay Thế Chính Hãng Emaux SSC
+            </h2>
+            <p class="text-slate-600 text-xs sm:text-sm mb-5">
+                Bấm mở rộng từng bảng bên dưới để tra mã phụ tùng chính hãng (bo PCB, biến áp, cụm thyristor, tấm điện cực Titan, rắc co 1.5"/2", gioăng chữ O...) theo tài liệu <code>EMSW16030450</code> khi cần đặt linh kiện thay thế tại VINATECH POOL.
+            </p>
+
+            <div class="space-y-4">
+                <details class="group rounded-2xl border border-slate-200 bg-slate-50 open:bg-white transition" open>
+                    <summary class="cursor-pointer list-none p-4 sm:p-5 flex items-center justify-between font-heading font-bold text-sm sm:text-base text-ocean-900">
+                        <span><i class="fa-solid fa-gears mr-2 text-ocean-600"></i>Bảng 13.1: Phụ tùng Model SSC15-E / SSC25-E (25 mục đầy đủ)</span>
+                        <i class="fa-solid fa-chevron-down text-ocean-600 group-open:rotate-180 transition"></i>
+                    </summary>
+                    <div class="px-4 pb-5 sm:px-5 overflow-x-auto">
+                        <table class="w-full text-xs text-left whitespace-nowrap border border-slate-200 rounded-xl overflow-hidden">
+                            <thead class="bg-ocean-900 text-white">
+                                <tr><th class="p-2.5">Mục</th><th class="p-2.5">Mã phụ tùng</th><th class="p-2.5">Mô tả chi tiết (Tiếng Việt / Tiếng Anh gốc)</th><th class="p-2.5">SL</th></tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr class="bg-white"><td class="p-2.5">1</td><td class="p-2.5 font-mono font-bold">01041040</td><td class="p-2.5">Nắp cửa / Khung cửa (Door Model)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">2</td><td class="p-2.5 font-mono font-bold">89380201</td><td class="p-2.5">Đế cầu chì (Fuse Seat)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">3</td><td class="p-2.5 font-mono font-bold">89380207</td><td class="p-2.5">Nắp SSC15-E kèm nhãn (SSC15-E Lid with Label)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">3</td><td class="p-2.5 font-mono font-bold">89380208</td><td class="p-2.5">Nắp SSC25-E kèm nhãn (SSC25-E Lid with Label)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">4</td><td class="p-2.5 font-mono font-bold">01360002</td><td class="p-2.5">Nắp trên máy điện phân (Chlorinator Top Cover)</td><td class="p-2.5">1</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">5</td><td class="p-2.5 font-mono font-bold">03011169</td><td class="p-2.5">Vít M4 × 10 (M4 × 10 Screw)</td><td class="p-2.5">28</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">5</td><td class="p-2.5 font-mono font-bold">02020003</td><td class="p-2.5">Nắp nhựa cho nắp trên máy điện phân (Plastic Caps for Chlorinator Top Cover)</td><td class="p-2.5">4</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">6</td><td class="p-2.5 font-mono font-bold">03031031</td><td class="p-2.5">Thanh định hình B (Profile B)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">7</td><td class="p-2.5 font-mono font-bold">03031024</td><td class="p-2.5">Giá treo (Hanging Bracket)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">8</td><td class="p-2.5 font-mono font-bold">04012005</td><td class="p-2.5">Biến áp cho SSC15 (Transformer for SSC15)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">8</td><td class="p-2.5 font-mono font-bold">04012006</td><td class="p-2.5">Biến áp cho SSC25 (Transformer for SSC25)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">9</td><td class="p-2.5 font-mono font-bold">89380202</td><td class="p-2.5">Bộ bo mạch điều khiển PCB hoàn chỉnh SSC15 (SSC15 PCB Control Complete)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">9</td><td class="p-2.5 font-mono font-bold">89380203</td><td class="p-2.5">Bộ bo mạch điều khiển PCB hoàn chỉnh SSC25 (SSC25 PCB Control Complete)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">10</td><td class="p-2.5 font-mono font-bold">03014016</td><td class="p-2.5">Lò xo (Spring)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">11</td><td class="p-2.5 font-mono font-bold">01360008</td><td class="p-2.5">Cụm tấm đáy (Bottom Panel Comp)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">12</td><td class="p-2.5 font-mono font-bold">04010018</td><td class="p-2.5">Ổ cắm nguồn SP (SP Power Point)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">13</td><td class="p-2.5 font-mono font-bold">03031022</td><td class="p-2.5">Thanh định hình A (Profile A)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">14</td><td class="p-2.5 font-mono font-bold">01360004</td><td class="p-2.5">Nắp che / Tấm chắn (Fense Cover)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">15</td><td class="p-2.5 font-mono font-bold">04013082</td><td class="p-2.5">Dây cáp và phích cắm chuẩn Châu Âu (Cable and Euro Plug)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">15</td><td class="p-2.5 font-mono font-bold">04013101</td><td class="p-2.5">Dây cáp và phích cắm chuẩn Úc (Cable and Australian Plug)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">16</td><td class="p-2.5 font-mono font-bold">04010007</td><td class="p-2.5">Công tắc IO 250VAC/6A (Switch IO 250VAC/6A)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">17</td><td class="p-2.5 font-mono font-bold">01201025</td><td class="p-2.5">Vỏ buồng điện phân (Cell Housing)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">18</td><td class="p-2.5 font-mono font-bold">02021044</td><td class="p-2.5">Gioăng chữ O cho vỏ buồng (O-Ring for Housing)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-ocean-50/40"><td class="p-2.5">19</td><td class="p-2.5 font-mono font-bold text-ocean-800">08050018</td><td class="p-2.5 font-semibold">Tấm điện cực thay thế cho SSC15 (Replacement Cells for SSC15)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-ocean-50/40"><td class="p-2.5">19</td><td class="p-2.5 font-mono font-bold text-ocean-800">08050019</td><td class="p-2.5 font-semibold">Tấm điện cực thay thế cho SSC25 &amp; SSC50 (Replacement Cells for SSC25 &amp; SSC50)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">20</td><td class="p-2.5 font-mono font-bold">01171155</td><td class="p-2.5">Rắc co 1.5" (1.5" Union)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">21</td><td class="p-2.5 font-mono font-bold">02020016</td><td class="p-2.5">Gioăng chữ O cho rắc co (O-Ring for Union)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">22</td><td class="p-2.5 font-mono font-bold">01171154</td><td class="p-2.5">Rắc co 2.0" (A/E) (2.0" Union (A/E))</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">23</td><td class="p-2.5 font-mono font-bold">01013032</td><td class="p-2.5">Đai ốc rắc co 2.0" (2.0" Union Nut)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">24</td><td class="p-2.5 font-mono font-bold">89380206</td><td class="p-2.5">Cáp máy điện phân muối SSC15\SSC25 (Salt Chlorinator Cable)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">25</td><td class="p-2.5 font-mono font-bold">04010029</td><td class="p-2.5">Cụm điều khiển thyristor SSC15 (SSC15 Silicon controlled combination)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">25</td><td class="p-2.5 font-mono font-bold">04010028</td><td class="p-2.5">Cụm điều khiển thyristor SSC25 (SSC25 Silicon controlled combination)</td><td class="p-2.5">—</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </details>
+
+                <details class="group rounded-2xl border border-slate-200 bg-slate-50 open:bg-white transition">
+                    <summary class="cursor-pointer list-none p-4 sm:p-5 flex items-center justify-between font-heading font-bold text-sm sm:text-base text-ocean-900">
+                        <span><i class="fa-solid fa-microchip mr-2 text-ocean-600"></i>Bảng 13.2: Phụ tùng riêng cho Model SSC50E (Mục 1–20 theo bản in EMSW16030450)</span>
+                        <i class="fa-solid fa-chevron-down text-ocean-600 group-open:rotate-180 transition"></i>
+                    </summary>
+                    <div class="px-4 pb-5 sm:px-5 overflow-x-auto">
+                        <table class="w-full text-xs text-left whitespace-nowrap border border-slate-200 rounded-xl overflow-hidden">
+                            <thead class="bg-ocean-900 text-white">
+                                <tr><th class="p-2.5">Mục</th><th class="p-2.5">Mã phụ tùng</th><th class="p-2.5">Mô tả chi tiết</th><th class="p-2.5">SL</th></tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-200">
+                                <tr class="bg-white"><td class="p-2.5">1</td><td class="p-2.5 font-mono font-bold">01041040</td><td class="p-2.5">Nắp cửa / Khung cửa (Door Model)</td><td class="p-2.5">1</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">2</td><td class="p-2.5 font-mono font-bold text-ocean-800">89380218</td><td class="p-2.5">Đế cầu chì (Fuse Seat)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">3</td><td class="p-2.5 font-mono font-bold">89380207</td><td class="p-2.5">Nắp kèm nhãn (ghi nhận trên bản in: 89380207)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">4</td><td class="p-2.5 font-mono font-bold">01360002</td><td class="p-2.5">Nắp trên máy điện phân (Chlorinator Top Cover)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">5</td><td class="p-2.5 font-mono font-bold">03011169 / 02020003</td><td class="p-2.5">Vít M4 × 10 (28 cái) &amp; Nắp nhựa nắp trên (4 cái)</td><td class="p-2.5">28 / 4</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">6–7</td><td class="p-2.5 font-mono font-bold">03031031 / 03031024</td><td class="p-2.5">Thanh định hình B &amp; Giá treo (Hanging Bracket)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-ocean-50/40"><td class="p-2.5">8</td><td class="p-2.5 font-mono font-bold text-ocean-800">04012007</td><td class="p-2.5 font-semibold">Biến áp cho SSC50 (Transformer for SSC50)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-ocean-50/40"><td class="p-2.5">9</td><td class="p-2.5 font-mono font-bold text-ocean-800">89380216</td><td class="p-2.5 font-semibold">Bộ bo mạch điều khiển PCB hoàn chỉnh SSC50</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-slate-50"><td class="p-2.5">10–16</td><td class="p-2.5 font-mono font-bold">03014016 .. 04010007</td><td class="p-2.5">Lò xo, cụm đáy, ổ cắm SP, thanh A, nắp che, dây phích EU/AU, công tắc IO</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-ocean-50/40"><td class="p-2.5">17</td><td class="p-2.5 font-mono font-bold text-ocean-800">04010027</td><td class="p-2.5 font-semibold">Cụm điều khiển thyristor SSC50 (SSC50 Silicon controlled combination)</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-white"><td class="p-2.5">18–19</td><td class="p-2.5 font-mono font-bold">01201025 / 02021044</td><td class="p-2.5">Vỏ buồng điện phân &amp; Gioăng chữ O cho vỏ buồng</td><td class="p-2.5">—</td></tr>
+                                <tr class="bg-ocean-50/40"><td class="p-2.5">20</td><td class="p-2.5 font-mono font-bold text-ocean-800">08050019</td><td class="p-2.5 font-semibold">Tấm điện cực thay thế cho SSC25 &amp; SSC50 (Replacement Cells)</td><td class="p-2.5">—</td></tr>
+                            </tbody>
+                        </table>
+                        <p class="text-[11px] text-slate-500 mt-2">Lưu ý: Tài liệu bản in gốc ngắt trang từ mục 21 trở đi (mã rắc co/cáp tương tự Bảng 13.1).</p>
+                    </div>
+                </details>
+            </div>
+
+            <!-- CTA Footer Card -->
+            <div class="mt-6 bg-gradient-to-r from-ocean-900 to-ocean-700 text-white rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-sky-300 block mb-1">Hỗ trợ kỹ thuật tận công trình • Bảo hành chính hãng</span>
+                    <h3 class="font-heading font-bold text-base sm:text-lg">Cần hỗ trợ lắp đặt, thay điện cực Titan hay báo giá Emaux SSC?</h3>
+                    <p class="text-xs text-slate-200 mt-1">Gọi kỹ sư VINATECH POOL tư vấn chọn công suất &amp; kiểm tra thông số miễn phí.</p>
+                </div>
+                <div class="flex flex-wrap gap-2.5 shrink-0">
+                    <a href="tel:0934238218" class="bg-white text-ocean-900 hover:bg-sky-50 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow transition">
+                        <i class="fa-solid fa-phone mr-1.5"></i>0934.238.218
+                    </a>
+                    <a href="./gioi-thieu-dien-phan-muoi-emaux-ssc.html" class="bg-sky-400/20 border border-sky-300/40 text-white hover:bg-sky-400/30 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition">
+                        ← Xem Thông Số SSC
+                    </a>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- FOOTER ĐỒNG BỘ VINATECH POOL -->
+    <footer class="bg-slate-900 text-slate-300 pt-12 pb-10 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <div class="inline-flex items-center space-x-2.5 bg-white px-4 py-2 rounded-2xl shadow mb-4">
+                        <img src="./assets/brand/logo-vinatech.png" alt="Logo VINATECH POOL" class="h-9 w-auto object-contain">
+                        <div>
+                            <span class="font-heading font-extrabold text-lg tracking-tight text-[#0066B3] block leading-none">VINATECH</span>
+                            <span class="text-[10px] font-medium text-[#F59E0B] block mt-0.5">Nâng cao giá trị cuộc sống</span>
+                        </div>
+                    </div>
+                    <div class="font-heading font-bold text-white text-sm leading-snug mb-1.5">
+                        CÔNG TY CỔ PHẦN THƯƠNG MẠI KỸ THUẬT VÀ XÂY DỰNG VINATECH
+                    </div>
+                    <div class="inline-flex items-center px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-sky-300 text-xs font-semibold mb-3">
+                        <i class="fa-solid fa-file-invoice mr-1.5 text-sky-400"></i>MST: 0316534061
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-4">
+                        Chuyên tư vấn thiết kế, thi công hồ bơi trọn gói và phân phối thiết bị công nghệ hồ bơi chính hãng Emaux, Minder, Kripsol, Pentair, AstralPool.
+                    </p>
+                    <div class="flex flex-wrap gap-2.5">
+                        <a href="https://www.facebook.com/vinateco.vn" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-ocean-600 text-white text-xs font-semibold transition"><i class="fa-brands fa-facebook-f mr-1.5"></i>Facebook</a>
+                        <a href="https://www.tiktok.com/@daiduongpool" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-ocean-600 text-white text-xs font-semibold transition"><i class="fa-brands fa-tiktok mr-1.5"></i>TikTok</a>
+                        <a href="https://zalo.me/0934238218" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition"><i class="fa-solid fa-comments mr-1.5"></i>Zalo 24/7</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-heading font-bold text-white text-base mb-4">Liên Hệ Tư Vấn Kỹ Thuật &amp; Báo Giá</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-start"><i class="fa-solid fa-location-dot text-sky-400 mt-1 mr-2.5 shrink-0"></i><span>Trụ sở: 403/52/36/15 Trần Thị Năm, phường Trung Mỹ Tây, TP. Hồ Chí Minh</span></li>
+                        <li class="flex items-start"><i class="fa-solid fa-phone text-sky-400 mt-1 mr-2.5 shrink-0"></i><span>Hotline: <a href="tel:0934238218" class="font-bold text-white hover:text-sky-400">0934.238.218</a> &bull; <a href="tel:0983065874" class="font-bold text-white hover:text-sky-400">0983.065.874</a></span></li>
+                        <li class="flex items-center"><i class="fa-solid fa-envelope text-sky-400 mr-2.5 shrink-0"></i><span><a href="mailto:info@vinateco.vn" class="hover:text-sky-400">info@vinateco.vn</a> | <a href="mailto:daiduong333@gmail.com" class="hover:text-sky-400">daiduong333@gmail.com</a></span></li>
+                        <li class="flex items-center"><i class="fa-solid fa-clock text-sky-400 mr-2.5 shrink-0"></i><span>Thứ 2 - Chủ Nhật: 08:00 - 20:00</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-6 text-center sm:flex sm:justify-between text-xs text-slate-500">
+                <p>© 2026 CÔNG TY CỔ PHẦN THƯƠNG MẠI KỸ THUẬT VÀ XÂY DỰNG VINATECH (MST: 0316534061). Bảo lưu mọi quyền.</p>
+                <p class="mt-1 sm:mt-0"><a href="./index.html" class="hover:text-sky-400">← Quay lại trang chủ VINATECH POOL</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('[data-filter-group]').forEach(groupEl => {
+            const tableId = groupEl.dataset.filterGroup;
+            const table = document.getElementById(tableId);
+            const buttons = groupEl.querySelectorAll('button[data-filter]');
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const target = btn.dataset.filter;
+                    buttons.forEach(b => {
+                        b.classList.remove('bg-ocean-600', 'text-white');
+                        b.classList.add('bg-slate-100', 'text-slate-700');
+                    });
+                    btn.classList.remove('bg-slate-100', 'text-slate-700');
+                    btn.classList.add('bg-ocean-600', 'text-white');
+                    table.querySelectorAll('tbody tr').forEach(row => {
+                        row.classList.toggle('hidden', target !== 'all' && row.dataset.series !== target);
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
