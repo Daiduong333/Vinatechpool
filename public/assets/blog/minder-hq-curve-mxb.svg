@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340">
+  <rect width="560" height="340" rx="16" fill="#f8fafc"/>
+  <!-- Gridlines -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="68" y1="50" x2="520" y2="50"/>
+    <line x1="68" y1="98" x2="520" y2="98"/>
+    <line x1="68" y1="146" x2="520" y2="146"/>
+    <line x1="68" y1="194" x2="520" y2="194"/>
+    <line x1="68" y1="242" x2="520" y2="242"/>
+    <line x1="158" y1="36" x2="158" y2="278"/>
+    <line x1="248" y1="36" x2="248" y2="278"/>
+    <line x1="338" y1="36" x2="338" y2="278"/>
+    <line x1="428" y1="36" x2="428" y2="278"/>
+  </g>
+  <!-- Axes -->
+  <line x1="68" y1="278" x2="525" y2="278" stroke="#0f172a" stroke-width="2.5"/>
+  <line x1="68" y1="30" x2="68" y2="278" stroke="#0f172a" stroke-width="2.5"/>
+
+  <!-- Axis Labels -->
+  <text x="16" y="34" fill="#0f172a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">H (m)</text>
+  <text x="42" y="54" fill="#475569" font-family="Arial, sans-serif" font-size="12">24</text>
+  <text x="42" y="102" fill="#475569" font-family="Arial, sans-serif" font-size="12">18</text>
+  <text x="42" y="150" fill="#475569" font-family="Arial, sans-serif" font-size="12">12</text>
+  <text x="38" y="232" fill="#dc2626" font-family="Arial, sans-serif" font-size="13" font-weight="bold">6m</text>
+  <text x="48" y="282" fill="#475569" font-family="Arial, sans-serif" font-size="12">0</text>
+
+  <text x="64" y="298" fill="#475569" font-family="Arial, sans-serif" font-size="12">0</text>
+  <text x="150" y="298" fill="#475569" font-family="Arial, sans-serif" font-size="12">10</text>
+  <text x="240" y="298" fill="#475569" font-family="Arial, sans-serif" font-size="12">20</text>
+  <text x="330" y="298" fill="#475569" font-family="Arial, sans-serif" font-size="12">30</text>
+  <text x="420" y="298" fill="#475569" font-family="Arial, sans-serif" font-size="12">36</text>
+  <text x="478" y="298" fill="#0f172a" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Q (m³/h)</text>
+
+  <!-- 4 Smooth Curves -->
+  <path d="M68 62 Q270 76 440 245" fill="none" stroke="#0c4a6e" stroke-width="3.5"/>
+  <path d="M68 92 Q235 108 370 252" fill="none" stroke="#0284c7" stroke-width="3.5"/>
+  <path d="M68 122 Q208 138 325 256" fill="none" stroke="#0ea5e9" stroke-width="3.5"/>
+  <path d="M68 158 Q182 174 275 262" fill="none" stroke="#38bdf8" stroke-width="3.5"/>
+
+  <!-- Model Labels -->
+  <text x="405" y="155" fill="#0c4a6e" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MXB300</text>
+  <text x="335" y="176" fill="#0284c7" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MXB200</text>
+  <text x="275" y="198" fill="#0369a1" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MXB150</text>
+  <text x="208" y="214" fill="#0284c7" font-family="Arial, sans-serif" font-size="13" font-weight="bold">MXB100</text>
+
+  <!-- Working Point Line H = 6m -->
+  <line x1="68" y1="228" x2="430" y2="228" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,4"/>
+  <circle cx="214" cy="228" r="5.5" fill="#dc2626"/>
+  <circle cx="262" cy="228" r="5.5" fill="#dc2626"/>
+  <circle cx="303" cy="228" r="5.5" fill="#dc2626"/>
+  <circle cx="372" cy="228" r="5.5" fill="#dc2626"/>
+
+  <text x="280" y="325" text-anchor="middle" fill="#dc2626" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold">Mốc H = 6m: 16.2 | 21.6 | 26.1 | 33.8 m³/h</text>
+</svg>
