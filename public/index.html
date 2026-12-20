@@ -2,6 +2,7 @@
 <html lang="vi" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VINATECH POOL | Tư Vấn Thiết Kế, Thi Công Hồ Bơi Trọn Gói & Thiết Bị Chính Hãng</title>
     <meta name="description" content="Vinatech POOL - Chuyên gia tư vấn thiết kế 3D, thi công xây dựng hồ bơi trọn gói và cung cấp thiết bị hồ bơi chính hãng Pentair, Emaux, Hayward, AstralPool. Bảo hành kết cấu 10 năm.">
@@ -2089,7 +2090,7 @@
             }
 
             if (INTEGRATION_CONFIG.QUOTE_API_URL.includes('THAY_BANG_ID_DEPLOYMENT_CUA_BAN')) {
-                showQuoteError('Chưa cấu hình QUOTE_API_URL của Google Apps Script. Vui lòng deploy Code.gs và dán URL vào INTEGRATION_CONFIG.');
+                showQuoteError('Không thể gửi yêu cầu lúc này. Quý khách vui lòng gọi trực tiếp 0934.238.218 hoặc 0983.065.874.');
                 return;
             }
 
@@ -2107,7 +2108,7 @@
                 pageUrl: window.location.href,
                 consent: true,
                 consentAt: new Date().toISOString(),
-                consentVersion: '2026-12-18'
+                consentVersion: '2026-12-20'
 
             };
 
@@ -2121,7 +2122,9 @@
 
                 const result = await response.json();
                 if (!response.ok || !result.success) {
-                    throw new Error(result.message || 'Không thể gửi yêu cầu lúc này.');
+                    const serverErr = new Error(result.message || 'Không thể gửi yêu cầu lúc này.');
+                    serverErr.isServerMessage = true; // thông báo thân thiện do chính hệ thống của VINATECH trả về
+                    throw serverErr;
                 }
 
                 lastSubmittedSummary =
@@ -2135,7 +2138,9 @@
                 this.classList.add('hidden');
                 document.getElementById('quoteSuccessBox').classList.remove('hidden');
             } catch (err) {
-                showQuoteError('Có lỗi kết nối: ' + err.message + '. Quý khách vui lòng gọi trực tiếp 0934.238.218 hoặc 0983.065.874.');
+                // Chỉ hiện nội dung do máy chủ VINATECH chủ động trả về; lỗi kỹ thuật của trình duyệt/mạng thì dùng câu chung.
+                const friendly = (err && err.isServerMessage) ? err.message : 'Không thể gửi yêu cầu lúc này.';
+                showQuoteError(friendly + ' Quý khách vui lòng thử lại hoặc gọi trực tiếp 0934.238.218 hoặc 0983.065.874.');
             } finally {
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalBtnHtml;
