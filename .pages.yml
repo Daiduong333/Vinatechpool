@@ -16,7 +16,7 @@ content:
     fields:
       - { name: id, label: "id", type: number, hidden: true }
       - { name: name, label: "Tên sản phẩm", type: string, required: true }
-      - { name: category, label: "Danh mục", type: select, required: true, options: { values: [{ value: pump, label: "Máy bơm lọc" }, { value: filter, label: "Bình lọc cát" }] } }
+      - { name: category, label: "Danh mục", type: select, required: true, options: { values: [{ value: pump, label: "Máy bơm bể bơi" }, { value: filter, label: "Bình lọc bể bơi" }, { value: chemical, label: "Hóa chất bể bơi" }, { value: cleaning, label: "Thiết bị vệ sinh bể bơi" }, { value: light, label: "Đèn bể bơi" }, { value: ladder, label: "Thang bể bơi" }, { value: heater, label: "Máy cấp nhiệt bể bơi" }, { value: controller, label: "Bảng điều khiển hóa chất bể bơi" }, { value: toy, label: "Đồ chơi bể bơi" }, { value: purifier, label: "Máy lọc nước bể bơi thông minh" }, { value: blower, label: "Máy thổi khí bể bơi" }, { value: rescue, label: "Thiết bị cứu hộ bể bơi" }, { value: accessory, label: "Thiết bị phụ trợ bể bơi" }] } }
       - { name: categoryName, label: "categoryName", type: string, hidden: true }
       - { name: brand, label: "Thương hiệu", type: string }
       - { name: image, label: "Ảnh", type: image }

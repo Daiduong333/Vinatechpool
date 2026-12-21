@@ -431,12 +431,19 @@
                 <button data-filter="all" class="product-filter-btn active shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-ocean-600 text-white shadow-sm transition">
                     Tất cả
                 </button>
-                <button data-filter="pump" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">
-                    Máy bơm lọc
-                </button>
-                <button data-filter="filter" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">
-                    Bình lọc cát
-                </button>
+                    <button data-filter="pump" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Máy bơm bể bơi</button>
+                    <button data-filter="filter" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Bình lọc bể bơi</button>
+                    <button data-filter="chemical" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Hóa chất bể bơi</button>
+                    <button data-filter="cleaning" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Thiết bị vệ sinh bể bơi</button>
+                    <button data-filter="light" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Đèn bể bơi</button>
+                    <button data-filter="ladder" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Thang bể bơi</button>
+                    <button data-filter="heater" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Máy cấp nhiệt bể bơi</button>
+                    <button data-filter="controller" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Bảng điều khiển hóa chất bể bơi</button>
+                    <button data-filter="toy" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Đồ chơi bể bơi</button>
+                    <button data-filter="purifier" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Máy lọc nước bể bơi thông minh</button>
+                    <button data-filter="blower" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Máy thổi khí bể bơi</button>
+                    <button data-filter="rescue" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Thiết bị cứu hộ bể bơi</button>
+                    <button data-filter="accessory" class="product-filter-btn shrink-0 px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white text-slate-700 hover:bg-ocean-50 border border-slate-200 transition">Thiết bị phụ trợ bể bơi</button>
             </div>
 
             <!-- Grid Danh sách sản phẩm (2 cột gọn gàng trên Mobile, 3 cột trên Desktop) -->
@@ -1036,7 +1043,7 @@
             const grid = document.getElementById('productGrid');
             const filtered = filter === 'all' ? productsData : productsData.filter(p => p.category === filter);
 
-            grid.innerHTML = filtered.map(item => `
+            grid.innerHTML = !filtered.length ? '<p class="col-span-full text-center text-slate-500 py-8">Sản phẩm đang được cập nhật. Vui lòng gọi 0934.238.218 để được tư vấn.</p>' : filtered.map(item => `
                 <div data-product-id="${item.id}" class="product-card cursor-pointer bg-white rounded-xl sm:rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-xl transition duration-300 flex flex-col group">
                     <div class="relative h-32 sm:h-56 overflow-hidden ${item.fit === 'contain' ? 'bg-white' : 'bg-slate-100'}">
                         <img src="${item.image}" loading="lazy" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${item.name}" class="w-full h-full ${item.fit === 'contain' ? 'object-contain p-2 sm:p-4' : 'object-cover'} group-hover:scale-105 transition duration-500">
@@ -1713,7 +1720,7 @@
         window.addEventListener('DOMContentLoaded', async () => {
             [productsData, projectsData, blogData] = await Promise.all(['products', 'projects', 'posts'].map(loadList));
             projectsData = projectsData.map(p => ({ ...p, gallery: p.gallery?.length ? p.gallery : [p.image].filter(Boolean) }));
-            const names = { pump: 'Máy bơm lọc', filter: 'Bình lọc cát', resort: 'Hồ bơi Resort & Sinh thái', villa: 'Hồ bơi Villa & Nghỉ dưỡng', design3d: 'Phối cảnh Thiết kế 3D' };
+            const names = { pump: 'Máy bơm bể bơi', filter: 'Bình lọc bể bơi', chemical: 'Hóa chất bể bơi', cleaning: 'Thiết bị vệ sinh bể bơi', light: 'Đèn bể bơi', ladder: 'Thang bể bơi', heater: 'Máy cấp nhiệt bể bơi', controller: 'Bảng điều khiển hóa chất bể bơi', toy: 'Đồ chơi bể bơi', purifier: 'Máy lọc nước bể bơi thông minh', blower: 'Máy thổi khí bể bơi', rescue: 'Thiết bị cứu hộ bể bơi', accessory: 'Thiết bị phụ trợ bể bơi', resort: 'Hồ bơi Resort & Sinh thái', villa: 'Hồ bơi Villa & Nghỉ dưỡng', design3d: 'Phối cảnh Thiết kế 3D' };
             [...productsData, ...projectsData].forEach(x => x.categoryName = names[x.category] || x.categoryName || '');
             allProjectPhotos = buildPhotos();
             renderProducts('all');
