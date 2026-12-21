@@ -1,0 +1,66 @@
+media:
+  input: public/assets
+  output: /assets
+  rename: safe
+  categories: [image]
+content:
+  - name: products
+    label: "Sản phẩm"
+    type: file
+    path: public/data/products.json
+    format: json
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{fields.name}"
+    fields:
+      - { name: id, label: "id", type: number, hidden: true }
+      - { name: name, label: "Tên sản phẩm", type: string, required: true }
+      - { name: category, label: "Danh mục", type: select, required: true, options: { values: [{ value: pump, label: "Máy bơm lọc" }, { value: filter, label: "Bình lọc cát" }] } }
+      - { name: categoryName, label: "categoryName", type: string, hidden: true }
+      - { name: brand, label: "Thương hiệu", type: string }
+      - { name: image, label: "Ảnh", type: image }
+      - { name: fit, label: "Kiểu hiển thị ảnh", type: select, required: true, options: { values: [{ value: contain, label: "Vừa khung" }, { value: cover, label: "Lấp đầy khung" }] } }
+      - { name: specs, label: "Thông số", type: string }
+      - { name: price, label: "Giá", type: string }
+      - { name: desc, label: "Mô tả", type: text }
+      - { name: blogId, label: "Số ID bài viết liên quan", type: number }
+  - name: projects
+    label: "Công trình"
+    type: file
+    path: public/data/projects.json
+    format: json
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{fields.title}"
+    fields:
+      - { name: id, label: "id", type: number, hidden: true }
+      - { name: title, label: "Tên công trình", type: string, required: true }
+      - { name: category, label: "Loại", type: select, required: true, options: { values: [{ value: resort, label: "Resort & Sinh thái" }, { value: villa, label: "Villa & Nghỉ dưỡng" }, { value: design3d, label: "Phối cảnh 3D" }] } }
+      - { name: categoryName, label: "categoryName", type: string, hidden: true }
+      - { name: location, label: "Địa điểm", type: string }
+      - { name: area, label: "Quy mô", type: string }
+      - { name: tech, label: "Vật liệu, công nghệ", type: string }
+      - { name: image, label: "Ảnh đại diện", type: image }
+      - { name: gallery, label: "Thư viện ảnh", type: image, list: true }
+      - { name: summary, label: "Giới thiệu", type: text }
+  - name: posts
+    label: "Bài viết"
+    type: file
+    path: public/data/posts.json
+    format: json
+    list:
+      collapsible:
+        collapsed: true
+        summary: "{fields.title}"
+    fields:
+      - { name: id, label: "id", type: number, hidden: true }
+      - { name: title, label: "Tiêu đề", type: string, required: true }
+      - { name: category, label: "Chuyên mục", type: select, required: true, options: { values: [{ value: salt, label: "Điện phân muối" }, { value: filter, label: "Bình lọc" }, { value: pump, label: "Máy bơm" }, { value: guide, label: "Kỹ thuật & Vận hành" }] } }
+      - { name: tag, label: "Nhãn hiển thị", type: string }
+      - { name: date, label: "Ngày đăng (ngày/tháng/năm)", type: string, required: true, pattern: '^\d{2}/\d{2}/\d{4}$' }
+      - { name: image, label: "Ảnh bìa", type: image }
+      - { name: excerpt, label: "Tóm tắt", type: text }
+      - { name: content, label: "Nội dung", type: rich-text, options: { format: html, html: { keep: [div] } } }
+      - { name: pillarUrl, label: "Link trang cẩm nang riêng (nếu có)", type: string }

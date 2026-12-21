@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "category": "resort",
+    "categoryName": "Hồ bơi Resort & Sinh thái",
+    "title": "Pandora Beach Mũi Né Retreat",
+    "location": "Mũi Né, Phan Thiết, Bình Thuận",
+    "area": "Hồ bơi resort hướng biển",
+    "tech": "Gạch Mosaic xanh ngọc + Sàn gỗ ngoài trời + Đèn LED âm nước RGB",
+    "image": "/assets/projects/pandora-beach-mui-ne-retreat-1.jpg",
+    "gallery": [
+      "/assets/projects/pandora-beach-mui-ne-retreat-1.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-2.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-3.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-4.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-6.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-7.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-8.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-9.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-10.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-11.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-12.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-13.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-14.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-15.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-16.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-17.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-18.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-19.jpg",
+      "/assets/projects/pandora-beach-mui-ne-retreat-20.jpg"
+    ],
+    "summary": "Tổ hợp hồ bơi nghỉ dưỡng hướng biển tại Pandora Beach Mũi Né Retreat, kết hợp bậc cấp, khu tắm nắng sàn gỗ và hệ thống đèn LED âm nước đổi màu nổi bật ban đêm."
+  },
+  {
+    "id": 2,
+    "category": "resort",
+    "categoryName": "Hồ bơi Resort & Sinh thái",
+    "title": "Le Palmier Long An Boutique Resort",
+    "location": "Long An",
+    "area": "Hồ bơi sinh thái đa phân khu",
+    "tech": "Bậc thang bán nguyệt + Bo viền đá sỏi tự nhiên + Lọc tuần hoàn",
+    "image": "/assets/projects/le-palmier-long-an-boutique-resort-1.jpg",
+    "gallery": [
+      "/assets/projects/le-palmier-long-an-boutique-resort-1.jpg",
+      "/assets/projects/le-palmier-long-an-boutique-resort-2.jpg",
+      "/assets/projects/le-palmier-long-an-boutique-resort-3.jpg",
+      "/assets/projects/le-palmier-long-an-boutique-resort-4.jpg",
+      "/assets/projects/le-palmier-long-an-boutique-resort-5.jpg",
+      "/assets/projects/le-palmier-long-an-boutique-resort-6.jpg",
+      "/assets/projects/le-palmier-long-an-boutique-resort-7.jpg",
+      "/assets/projects/le-palmier-long-an-boutique-resort-8.jpg",
+      "/assets/projects/le-palmier-long-an-boutique-resort-9.jpg"
+    ],
+    "summary": "Hồ bơi sinh thái đường nét uốn lượn mềm mại tại Le Palmier Long An Boutique Resort, thiết kế phân vùng nông - sâu an toàn hài hòa cùng không gian vườn nhiệt đới."
+  },
+  {
+    "id": 3,
+    "category": "villa",
+    "categoryName": "Hồ bơi Villa & Nghỉ dưỡng",
+    "title": "Pandora Sand Hill Mũi Né Resort",
+    "location": "Mũi Né, Phan Thiết, Bình Thuận",
+    "area": "Hồ bơi tràn viền cảnh quan",
+    "tech": "Hệ lọc tuần hoàn + Gạch Mosaic + Mương tràn vô cực",
+    "image": "/assets/projects/pandora-sand-hill-mui-ne resort-1.jpg",
+    "gallery": [
+      "/assets/projects/pandora-sand-hill-mui-ne resort-1.jpg",
+      "/assets/projects/pandora-sand-hill-mui-ne resort-2.jpg",
+      "/assets/projects/pandora-sand-hill-mui-ne resort-3.jpg",
+      "/assets/projects/pandora-sand-hill-mui-ne resort-4.jpg",
+      "/assets/projects/pandora-sand-hill-mui-ne resort-5.jpg"
+    ],
+    "summary": "Hồ bơi tràn viền kết hợp sỏi cảnh quan tại Pandora Sand Hill Mũi Né Resort, ôm trọn khuôn viên villa xanh mát và tầm nhìn thoáng rộng."
+  },
+  {
+    "id": 4,
+    "category": "design3d",
+    "categoryName": "Phối cảnh Thiết kế 3D",
+    "title": "Phối Cảnh Thiết Kế 3D Biệt Thự Hiện Đại",
+    "location": "Hồ sơ thiết kế VINATECH POOL",
+    "area": "Hồ bơi chữ nhật tràn viền biệt thự",
+    "tech": "Dựng phối cảnh 3D + Bản vẽ kết cấu & MEP đồng bộ kiến trúc",
+    "image": "/assets/projects/phoi-canh-3d-1.jpg",
+    "gallery": [
+      "/assets/projects/phoi-canh-3d-1.jpg",
+      "/assets/projects/phoi-canh-3d-2.jpg",
+      "/assets/projects/phoi-canh-3d-3.jpg"
+    ],
+    "summary": "Thiết kế hồ bơi hiện đại gắn liền hiên nhà biệt thự 2 tầng, tối ưu lối dạo sân vườn, khu tắm nắng và tầm nhìn thoáng từ phòng khách."
+  }
+]
