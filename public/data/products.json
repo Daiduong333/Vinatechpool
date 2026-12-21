@@ -48,5 +48,14 @@
     "price": "Liên hệ báo giá",
     "desc": "Bình lọc cát Minder Classic vỏ sợi thủy tinh 2 lớp quấn chéo chống UV, ống nhánh Windmill 0.3mm tương thích cát silica & thủy tinh AFM, van đa cổng 6 chiều 1.5\" / 2.0\" / 2.5\", tuổi thọ 5–10 năm.",
     "blogId": 5
+  },
+  {
+    "name": "Bình Lọc Cát Emaux V series",
+    "category": "filter",
+    "brand": "Emaux",
+    "image": "/assets/binh-loc-emaux-v-series.png",
+    "fit": "contain",
+    "specs": "V500-V1400",
+    "desc": "Bình lọc cát dành cho hồ bơi gia đình và hồ bơi công cộng. Công suất phù hợp mọi kích thước hồ bơi."
   }
 ]
