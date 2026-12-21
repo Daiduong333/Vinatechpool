@@ -1,22 +1,22 @@
 [
   {
     "id": 1,
+    "name": "Máy Bơm Lọc Tuần Hoàn Hồ Bơi Emaux",
     "category": "pump",
     "categoryName": "Máy bơm lọc",
     "brand": "EMAUX",
-    "name": "Máy Bơm Lọc Tuần Hoàn Hồ Bơi Emaux",
     "image": "/assets/products/may-bom-emaux.webp",
     "fit": "contain",
     "specs": "Đa dạng công suất 1HP - 3HP | Điện áp: 220V/380V | Rọ lọc rác lớn",
     "price": "Liên hệ báo giá",
-    "desc": "Máy bơm lọc tuần hoàn chính hãng Emaux, tích hợp giỏ lọc rác dung tích lớn, nắp kính trong suốt dễ kiểm tra và vận hành bền bỉ."
+    "desc": "Máy bơm lọc tuần hoàn chính hãng Emaux, tích hợp giỏ lọc rác dung tích lớn, nắp kính trong suốt dễ kiểm tra và vận hành bền bỉ. vinatech cung cấp chính hãng"
   },
   {
     "id": 2,
+    "name": "Máy Bơm Lọc Hồ Bơi Kripsol Chính Hãng",
     "category": "pump",
     "categoryName": "Máy bơm lọc",
     "brand": "KRIPSOL",
-    "name": "Máy Bơm Lọc Hồ Bơi Kripsol Chính Hãng",
     "image": "/assets/products/may-bom-kripsol.webp",
     "fit": "contain",
     "specs": "Công suất tùy chọn theo thể tích hồ | Chống ăn mòn hóa chất & nước muối",
@@ -25,28 +25,28 @@
   },
   {
     "id": 3,
+    "name": "Máy Bơm Hồ Bơi Minder (MXB, MXB ECO, MVP, MRB, MTX)",
     "category": "pump",
     "categoryName": "Máy bơm lọc",
     "brand": "MINDER",
-    "name": "Máy Bơm Hồ Bơi Minder (MXB, MXB ECO, MVP, MRB, MTX)",
     "image": "/assets/products/may-bom-minder.webp",
     "fit": "contain",
     "specs": "0.5HP – 15HP | Lưu lượng tới 110 m³/h | Tự mồi 2m | IP55 & Bảo hành 2 năm",
     "price": "Liên hệ báo giá",
-    "blogId": 7,
-    "desc": "Đầy đủ các dòng máy bơm Minder chính hãng: MXB siêu êm 61–69 dB, MXB ECO biến tốc PumpSafe chống chạy khô, MVP gia đình 1.5\", MRB mặt bích thương mại và MTX chịu nước biển tới 15HP."
+    "desc": "Đầy đủ các dòng máy bơm Minder chính hãng: MXB siêu êm 61–69 dB, MXB ECO biến tốc PumpSafe chống chạy khô, MVP gia đình 1.5\", MRB mặt bích thương mại và MTX chịu nước biển tới 15HP.",
+    "blogId": 7
   },
   {
     "id": 4,
+    "name": "Bình Lọc Cát Minder Classic Dòng M (Van Đỉnh) & MS (Van Hông)",
     "category": "filter",
     "categoryName": "Bình lọc cát",
     "brand": "MINDER",
-    "name": "Bình Lọc Cát Minder Classic Dòng M (Van Đỉnh) & MS (Van Hông)",
     "image": "/assets/products/binh-loc-minder.webp",
     "fit": "contain",
     "specs": "Ø350 – Ø1400 mm | Lưu lượng 5 – 62 m³/h | Ống nhánh Windmill 0.3mm | Áp làm việc 2.5 bar",
     "price": "Liên hệ báo giá",
-    "blogId": 5,
-    "desc": "Bình lọc cát Minder Classic vỏ sợi thủy tinh 2 lớp quấn chéo chống UV, ống nhánh Windmill 0.3mm tương thích cát silica & thủy tinh AFM, van đa cổng 6 chiều 1.5\" / 2.0\" / 2.5\", tuổi thọ 5–10 năm."
+    "desc": "Bình lọc cát Minder Classic vỏ sợi thủy tinh 2 lớp quấn chéo chống UV, ống nhánh Windmill 0.3mm tương thích cát silica & thủy tinh AFM, van đa cổng 6 chiều 1.5\" / 2.0\" / 2.5\", tuổi thọ 5–10 năm.",
+    "blogId": 5
   }
 ]
