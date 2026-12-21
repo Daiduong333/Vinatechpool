@@ -1,0 +1,13 @@
+---
+pagination:
+  data: posts
+  size: 1
+  alias: post
+permalink: "bai-viet/{{ post.slug }}.html"
+layout: base.njk
+---
+<h1>{{ post.title }}</h1>
+<p>Đăng ngày {{ post.date }}</p>
+{% if post.image %}<img src="{{ post.image }}" alt="{{ post.title }}">{% endif %}
+{{ post.content | safe }}
+{% if post.pillarUrl %}<p><a href="{{ post.pillarUrl }}">Xem cẩm nang đầy đủ</a></p>{% endif %}

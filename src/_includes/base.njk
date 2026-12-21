@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title or post.title }} | VINATECH POOL</title>
+  <meta name="description" content="{{ post.excerpt or 'Tin tức và cẩm nang hồ bơi từ VINATECH POOL' }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="stylesheet" href="/assets/css/fonts.css">
+  <style>
+    body{font-family:Inter,sans-serif;max-width:760px;margin:auto;padding:1rem;line-height:1.7;color:#1e293b}
+    a{color:#0369a1} img{max-width:100%;height:auto}
+    table{display:block;overflow-x:auto;border-collapse:collapse} td,th{border:1px solid #cbd5e1;padding:.5rem}
+  </style>
+</head>
+<body>
+  <nav><a href="/">Trang chủ</a> · <a href="/bai-viet/">Bài viết</a> · <a href="tel:0934238218">0934.238.218</a></nav>
+  <main>{{ content | safe }}</main>
+</body>
+</html>

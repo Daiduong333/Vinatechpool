@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://vinatechpool.com/sitemap.xml
+
+Sitemap: https://vinatechpool.com/sitemap-bai-viet.xml
