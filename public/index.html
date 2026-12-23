@@ -929,19 +929,19 @@
         };
 
         const PRODUCT_CATEGORY_ORDER = [
-            ['pump', 'Máy bơm bể bơi'],
-            ['filter', 'Bình lọc bể bơi'],
-            ['chemical', 'Hóa chất bể bơi'],
-            ['cleaning', 'Thiết bị vệ sinh bể bơi'],
-            ['light', 'Đèn bể bơi'],
-            ['ladder', 'Thang bể bơi'],
-            ['heater', 'Máy cấp nhiệt bể bơi'],
-            ['controller', 'Bảng điều khiển hóa chất bể bơi'],
-            ['toy', 'Đồ chơi bể bơi'],
-            ['purifier', 'Máy lọc nước bể bơi thông minh'],
-            ['blower', 'Máy thổi khí bể bơi'],
-            ['rescue', 'Thiết bị cứu hộ bể bơi'],
-            ['accessory', 'Thiết bị phụ trợ bể bơi']
+            ['pump', 'Máy bơm hồ bơi'],
+            ['filter', 'Bình lọc hồ bơi'],
+            ['chemical', 'Hóa chất hồ bơi'],
+            ['cleaning', 'Thiết bị vệ sinh hồ bơi'],
+            ['light', 'Đèn hồ bơi'],
+            ['ladder', 'Thang hồ bơi'],
+            ['heater', 'Máy cấp nhiệt hồ bơi'],
+            ['controller', 'Bảng điều khiển hóa chất hồ bơi'],
+            ['salt', 'Bộ điện phân muối hồ bơi'],
+            ['purifier', 'Máy lọc nước hồ bơi thông minh'],
+            ['blower', 'Máy thổi khí hồ bơi'],
+            ['rescue', 'Thiết bị cứu hộ hồ bơi'],
+            ['accessory', 'Thiết bị phụ trợ hồ bơi']
         ];
 
         const ARROW_SVG = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>';
@@ -1783,12 +1783,12 @@
             [productsData, projectsData, blogData] = await Promise.all(['products', 'projects', 'posts'].map(loadList));
             projectsData = projectsData.map(p => ({ ...p, gallery: p.gallery?.length ? p.gallery : [p.image].filter(Boolean) }));
             const names = {
-                pump: 'Máy bơm bể bơi', filter: 'Bình lọc bể bơi', chemical: 'Hóa chất bể bơi',
-                cleaning: 'Thiết bị vệ sinh bể bơi', light: 'Đèn bể bơi', ladder: 'Thang bể bơi',
-                heater: 'Máy cấp nhiệt bể bơi', controller: 'Bảng điều khiển hóa chất bể bơi',
-                toy: 'Đồ chơi bể bơi', purifier: 'Máy lọc nước bể bơi thông minh',
-                blower: 'Máy thổi khí bể bơi', rescue: 'Thiết bị cứu hộ bể bơi',
-                accessory: 'Thiết bị phụ trợ bể bơi', resort: 'Resort & sinh thái',
+                pump: 'Máy bơm hồ bơi', filter: 'Bình lọc hồ bơi', chemical: 'Hóa chất hồ bơi',
+                cleaning: 'Thiết bị vệ sinh hồ bơi', light: 'Đèn hồ bơi', ladder: 'Thang hồ bơi',
+                heater: 'Máy cấp nhiệt hồ bơi', controller: 'Bảng điều khiển hóa chất hồ bơi',
+                salt: 'Bộ điện phân muối hồ bơi', purifier: 'Máy lọc nước hồ bơi thông minh',
+                blower: 'Máy thổi khí hồ bơi', rescue: 'Thiết bị cứu hộ hồ bơi',
+                accessory: 'Thiết bị phụ trợ hồ bơi', resort: 'Resort & sinh thái',
                 villa: 'Villa & nghỉ dưỡng', design3d: 'Phối cảnh 3D'
             };
             [...productsData, ...projectsData].forEach(x => { x.categoryName = names[x.category] || x.categoryName || ''; });
