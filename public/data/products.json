@@ -1,19 +1,19 @@
 [
   {
     "id": 1,
-    "name": "Máy bơm lọc tuần hoàn hồ bơi Emaux",
+    "name": "Máy Bơm Lọc Tuần Hoàn Hồ Bơi Emaux",
     "category": "pump",
     "categoryName": "Máy bơm lọc",
     "brand": "EMAUX",
     "image": "/assets/products/may-bom-emaux.webp",
     "fit": "contain",
-    "specs": "Đa dạng công suất 1HP – 3HP | Điện áp 220V/380V | Rọ lọc rác lớn",
+    "specs": "Đa dạng công suất 1HP - 3HP | Điện áp: 220V/380V | Rọ lọc rác lớn",
     "price": "Liên hệ báo giá",
-    "desc": "Máy bơm lọc tuần hoàn chính hãng Emaux, tích hợp giỏ lọc rác dung tích lớn, nắp kính trong suốt dễ kiểm tra và vận hành bền bỉ."
+    "desc": "Máy bơm lọc tuần hoàn chính hãng Emaux, tích hợp giỏ lọc rác dung tích lớn, nắp kính trong suốt dễ kiểm tra và vận hành bền bỉ. "
   },
   {
     "id": 2,
-    "name": "Máy bơm lọc hồ bơi Kripsol chính hãng",
+    "name": "Máy Bơm Lọc Hồ Bơi Kripsol Chính Hãng",
     "category": "pump",
     "categoryName": "Máy bơm lọc",
     "brand": "KRIPSOL",
@@ -21,24 +21,24 @@
     "fit": "contain",
     "specs": "Công suất tùy chọn theo thể tích hồ | Chống ăn mòn hóa chất & nước muối",
     "price": "Liên hệ báo giá",
-    "desc": "Dòng máy bơm hồ bơi Kripsol tiêu chuẩn châu Âu, lưu lượng ổn định, chịu nhiệt tốt và dễ bảo trì định kỳ."
+    "desc": "Dòng máy bơm hồ bơi Kripsol tiêu chuẩn Châu Âu, lưu lượng ổn định, chịu nhiệt tốt và dễ dàng bảo trì định kỳ."
   },
   {
     "id": 3,
-    "name": "Máy bơm hồ bơi Minder (MXB, MXB ECO, MVP, MRB, MTX)",
+    "name": "Máy Bơm Hồ Bơi Minder (MXB, MXB ECO, MVP, MRB, MTX)",
     "category": "pump",
     "categoryName": "Máy bơm lọc",
     "brand": "MINDER",
     "image": "/assets/products/may-bom-minder.webp",
     "fit": "contain",
-    "specs": "0.5HP – 15HP | Lưu lượng tới 110 m³/h | Tự mồi 2m | IP55 & bảo hành 2 năm",
+    "specs": "0.5HP – 15HP | Lưu lượng tới 110 m³/h | Tự mồi 2m | IP55 & Bảo hành 2 năm",
     "price": "Liên hệ báo giá",
     "desc": "Đầy đủ các dòng máy bơm Minder chính hãng: MXB siêu êm 61–69 dB, MXB ECO biến tốc PumpSafe chống chạy khô, MVP gia đình 1.5\", MRB mặt bích thương mại và MTX chịu nước biển tới 15HP.",
     "blogId": 7
   },
   {
     "id": 4,
-    "name": "Bình lọc cát Minder Classic dòng M (van đỉnh) & MS (van hông)",
+    "name": "Bình Lọc Cát Minder Classic Dòng M (Van Đỉnh) & MS (Van Hông)",
     "category": "filter",
     "categoryName": "Bình lọc cát",
     "brand": "MINDER",
@@ -50,15 +50,13 @@
     "blogId": 5
   },
   {
-    "id": 5,
-    "name": "Bình lọc cát Emaux V series",
+    "name": "Bình Lọc Cát Emaux V series",
     "category": "filter",
-    "categoryName": "Bình lọc cát",
-    "brand": "EMAUX",
+    "brand": "Emaux",
     "image": "/assets/binh-loc-emaux-v-series.png",
     "fit": "contain",
-    "specs": "Dòng V500 – V1400 | Van đỉnh 6 chiều | Phù hợp hồ bơi gia đình & công cộng",
+    "specs": "Model: V350 – V1400 Công suất lọc : 4.32m3/h – 51.6m3/h Đường kính: D355mm – D1200mm Chiều cao: 726 mm – 1780 mm Đường ống kết nối : 1.5 Inch/50mm – 2.5 Inch/75mm",
     "price": "Liên hệ báo giá",
-    "desc": "Bình lọc cát dành cho hồ bơi gia đình và hồ bơi công cộng. Công suất phù hợp nhiều quy mô hồ bơi."
+    "desc": "Bình lọc cát V series dành cho hồ bơi gia đình và hồ bơi công cộng. Công suất phù hợp mọi kích thước hồ bơi. Bình lọc cát V series được làm từ chất liệu cao cấp, dễ dàng sử dụng, bảo trì  đảm bảo độ bền và hiệu quả lọc vượt trội, loại bỏ hoàn toàn các tạp chất, vi khuẩn, mang đến bể bơi luôn trong xanh và sạch sẽ. "
   }
 ]
