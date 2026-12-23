@@ -6,8 +6,44 @@ pagination:
 permalink: "bai-viet/{{ post.slug }}.html"
 layout: base.njk
 ---
-<h1>{{ post.title }}</h1>
-<p>Đăng ngày {{ post.date }}</p>
-{% if post.image %}<img src="{{ post.image }}" alt="{{ post.title }}">{% endif %}
-{{ post.content | safe }}
-{% if post.pillarUrl %}<p><a href="{{ post.pillarUrl }}">Xem cẩm nang đầy đủ</a></p>{% endif %}
+<div class="vt-article-wrap">
+  <nav class="vt-breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Trang chủ</a>
+    <span>/</span>
+    <a href="/bai-viet/">Bài viết</a>
+    <span>/</span>
+    <span>{{ post.tag }}</span>
+  </nav>
+
+  <article class="vt-article-card">
+    <div class="vt-post-meta" style="margin-bottom:12px">
+      <span>{{ post.tag }}</span>
+      <span>Cập nhật {{ post.date }}</span>
+    </div>
+
+    <h1 class="vt-page-title" style="font-size:clamp(24px, 3vw, 32px)">{{ post.title }}</h1>
+    {% if post.excerpt %}<p class="vt-page-sub" style="margin-bottom:20px">{{ post.excerpt }}</p>{% endif %}
+
+    {% if post.image %}
+    {% set isContain = ('/assets/products/' in post.image) %}
+    <div class="vt-article-media{% if isContain %} is-contain{% endif %}">
+      <img src="{{ post.image }}" alt="{{ post.title }}" decoding="async">
+    </div>
+    {% endif %}
+
+    <div class="vt-prose">
+      {{ post.content | safe }}
+    </div>
+
+    <div class="vt-article-cta">
+      <div>
+        <div style="font-weight:500; color:var(--ink-primary); margin-bottom:2px">Cần kỹ sư tính chọn thiết bị theo thể tích hồ?</div>
+        <div style="font-size:13px; color:var(--ink-secondary)">Liên hệ hotline <a href="tel:0934238218" class="mono" style="color:var(--accent); font-weight:500">0934.238.218</a> hoặc dùng bảng dự toán sơ bộ.</div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px">
+        {% if post.pillarUrl %}<a href="{{ post.pillarUrl }}" class="vt-btn vt-btn-secondary vt-btn-sm">Mở cẩm nang đầy đủ →</a>{% endif %}
+        <a href="/#bang-gia-du-toan" class="vt-btn vt-btn-primary vt-btn-sm">Dự toán chi phí</a>
+      </div>
+    </div>
+  </article>
+</div>

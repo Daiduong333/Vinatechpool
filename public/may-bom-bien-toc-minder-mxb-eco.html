@@ -28,7 +28,7 @@
      "@type": "ListItem",
      "position": 1,
      "name": "Trang chủ",
-     "item": "https://vinatechpool.com/index.html"
+     "item": "https://vinatechpool.com/"
     },
     {
      "@type": "ListItem",
@@ -67,57 +67,50 @@
     <link rel="icon" type="image/webp" href="./assets/brand/favicon.webp">
     <link rel="stylesheet" href="./assets/css/fonts.css">
     <link rel="stylesheet" href="./assets/css/tailwind.css">
-    <link rel="stylesheet" href="./assets/vendor/fontawesome/css/all.min.css">
-<style>
-        .skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:#0369a1;color:#fff;padding:.75rem 1rem;border-radius:0 0 .5rem 0;font-weight:600}
-        .skip-link:focus{left:0}
-        a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #0369a1;outline-offset:2px}
-        footer a:focus-visible,footer button:focus-visible,.bg-ocean-900 a:focus-visible{outline-color:#7dd3fc}
-        @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto!important}}
-    </style>
+    <link rel="stylesheet" href="./assets/css/inner.css">
+
 </head>
-<body class="bg-slate-50 text-charcoal antialiased selection:bg-ocean-600 selection:text-white">
+<body class="inner-page bg-slate-50 text-charcoal antialiased selection:bg-ocean-600 selection:text-white">
     <a href="#main" class="skip-link">Bỏ qua đến nội dung chính</a>
 
     <!-- HEADER -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
-        <div class="bg-ocean-900 text-white text-xs py-2 hidden md:block">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
-                <div class="flex items-center space-x-6">
-                    <span><i class="fa-solid fa-certificate text-sky-400 mr-1.5"></i>Chuyên gia Thiết kế, Thi công &amp; Thiết bị Hồ bơi</span>
-                    <span><i class="fa-solid fa-shield-halved text-sky-400 mr-1.5"></i>Cung cấp thiết bị chính hãng, có CO/CQ</span>
+        <header class="vt-header">
+        <div class="vt-container vt-header-inner">
+            <a href="./index.html" class="vt-brand" aria-label="VINATECH POOL Trang chủ">
+                <img src="./assets/brand/logo-vinatech.png" alt="Logo VINATECH" class="vt-brand-logo">
+                <span class="vt-brand-wordmark">VINATECH POOL</span>
+            </a>
+
+            <nav aria-label="Điều hướng mục lục">
+                <ul class="vt-nav">
+                    <li><a href="./may-bom-ho-boi-minder-dong-mxb.html">1. MXB (Chủ lực)</a></li><li><a href="./may-bom-bien-toc-minder-mxb-eco.html">2. MXB Eco</a></li><li><a href="./may-bom-ho-boi-minder-dong-mvp-supa-cyclone.html">3. Dòng MVP</a></li><li><a href="./may-bom-ho-boi-thuong-mai-minder-mrb-monsoon.html">4. Dòng MRB</a></li><li><a href="./may-bom-ho-boi-cong-suat-lon-minder-mtx-tornato.html">5. MTX &amp; So sánh</a></li><li><a href="./huong-dan-doc-bieu-do-cot-ap-luu-luong-chon-bom-mxb.html">6. Đọc biểu đồ H–Q</a></li><li><a href="./cam-nang-binh-loc-minder.html">← Bình lọc Minder</a></li>
+                </ul>
+            </nav>
+
+            <div class="vt-header-actions">
+                <div class="vt-header-phones">
+                    <a href="tel:0934238218" class="vt-header-phone">0934.238.218</a>
+                    <a href="tel:0983065874" class="vt-header-phone vt-header-phone--sub">0983.065.874</a>
                 </div>
-                <div class="flex items-center space-x-5">
-                    <a href="mailto:info@vinatechpool.com" class="hover:text-sky-300 transition"><i class="fa-regular fa-envelope mr-1.5"></i>info@vinatechpool.com</a>
-                    <span class="text-slate-400">|</span>
-                    <a href="tel:0934238218" class="font-semibold text-sky-300 hover:text-white transition"><i class="fa-solid fa-phone-volume mr-1.5"></i>Hotline: 0934.238.218</a>
-                    <span class="text-slate-500">/</span>
-                    <a href="tel:0983065874" class="font-semibold text-sky-300 hover:text-white transition">0983.065.874</a>
-                </div>
+                <a href="./index.html#bang-gia-du-toan" class="vt-btn vt-btn-primary vt-btn-sm">Dự toán</a>
+                <button type="button" id="vtMenuBtn" class="vt-menu-toggle" aria-expanded="false" aria-controls="vtMobileDrawer" aria-label="Mở menu">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+                </button>
             </div>
         </div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
-            <a href="./index.html" class="flex items-center space-x-2.5 sm:space-x-3 shrink-0 group">
-                <img src="./assets/brand/logo-vinatech.png" alt="Logo VINATECH POOL" class="h-9 sm:h-11 w-auto object-contain group-hover:scale-105 transition">
-                <div>
-                    <span class="font-heading font-extrabold text-lg sm:text-2xl tracking-tight text-[#0066B3] block leading-none">VINATECH</span>
-                    <span class="text-[10px] sm:text-[11px] font-medium tracking-wide text-[#B45309] block mt-0.5">Nâng cao giá trị cuộc sống</span>
-                </div>
-            </a>
-            <nav class="hidden lg:flex items-center space-x-4 text-xs font-semibold text-slate-700">
-                <a href="./may-bom-ho-boi-minder-dong-mxb.html" class="hover:text-ocean-600 transition">1. MXB (Chủ lực)</a>
-                <a href="./may-bom-bien-toc-minder-mxb-eco.html" class="hover:text-ocean-600 transition">2. MXB Eco</a>
-                <a href="./may-bom-ho-boi-minder-dong-mvp-supa-cyclone.html" class="hover:text-ocean-600 transition">3. Dòng MVP</a>
-                <a href="./may-bom-ho-boi-thuong-mai-minder-mrb-monsoon.html" class="hover:text-ocean-600 transition">4. Dòng MRB</a>
-                <a href="./may-bom-ho-boi-cong-suat-lon-minder-mtx-tornato.html" class="hover:text-ocean-600 transition">5. MTX &amp; So sánh</a>
-                <a href="./huong-dan-doc-bieu-do-cot-ap-luu-luong-chon-bom-mxb.html" class="text-ocean-700 hover:text-ocean-800 transition">6. Đọc biểu đồ H–Q</a>
-                <a href="./cam-nang-binh-loc-minder.html" class="px-2.5 py-1 rounded-lg bg-ocean-50 text-ocean-700 hover:bg-ocean-100 transition">← Bình lọc Minder</a>
-            </nav>
-            <a href="tel:0934238218" class="bg-ocean-600 hover:bg-ocean-700 text-white font-semibold text-xs sm:text-sm px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl shadow transition shrink-0">
-                <i class="fa-solid fa-phone mr-1.5"></i>0934.238.218
-            </a>
-        </div>
     </header>
+
+    <div id="vtMobileDrawer" class="vt-mobile-drawer" aria-hidden="true">
+        <ul class="vt-drawer-links">
+            <li><a href="./index.html">Trang chủ</a></li><li><a href="./may-bom-ho-boi-minder-dong-mxb.html">1. MXB (Chủ lực)</a></li><li><a href="./may-bom-bien-toc-minder-mxb-eco.html">2. MXB Eco</a></li><li><a href="./may-bom-ho-boi-minder-dong-mvp-supa-cyclone.html">3. Dòng MVP</a></li><li><a href="./may-bom-ho-boi-thuong-mai-minder-mrb-monsoon.html">4. Dòng MRB</a></li><li><a href="./may-bom-ho-boi-cong-suat-lon-minder-mtx-tornato.html">5. MTX &amp; So sánh</a></li><li><a href="./huong-dan-doc-bieu-do-cot-ap-luu-luong-chon-bom-mxb.html">6. Đọc biểu đồ H–Q</a></li><li><a href="./cam-nang-binh-loc-minder.html">← Bình lọc Minder</a></li><li><a href="/bai-viet/">Tất cả bài viết</a></li>
+        </ul>
+        <div class="vt-drawer-meta">
+            <a href="tel:0934238218" class="mono">Hotline 1: 0934.238.218</a>
+            <a href="tel:0983065874" class="mono">Hotline 2: 0983.065.874</a>
+            <a href="mailto:info@vinatechpool.com">info@vinatechpool.com</a>
+        </div>
+        <a href="./index.html#bang-gia-du-toan" class="vt-btn vt-btn-primary" style="width:100%">Dự toán &amp; báo giá</a>
+    </div>
 
     <main id="main" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-6">
 <nav aria-label="Breadcrumb" class="text-xs text-slate-600"><a href="./index.html">Trang chủ</a> / <a href="./cam-nang-may-bom-minder.html">Máy bơm Minder</a> / Bơm Biến Tốc Dòng MXB Eco (Minderspeed Eco) – Cảm Biến PumpSafe & Lịch Trình 7 Ngày</nav>
@@ -207,49 +200,108 @@
 </main>
 
     <!-- FOOTER ĐỒNG BỘ VINATECH POOL -->
-    <footer class="bg-slate-900 text-slate-300 pt-12 pb-10 border-t border-slate-800">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pb-8 border-b border-slate-800">
+        <footer class="site-footer">
+        <div class="vt-container">
+            <div class="footer-grid">
                 <div>
-                    <div class="inline-flex items-center space-x-2.5 bg-white px-4 py-2 rounded-2xl shadow mb-4">
-                        <img src="./assets/brand/logo-vinatech.png" alt="Logo VINATECH POOL" class="h-9 w-auto object-contain">
-                        <div>
-                            <span class="font-heading font-extrabold text-lg tracking-tight text-[#0066B3] block leading-none">VINATECH</span>
-                            <span class="text-[10px] font-medium text-[#B45309] block mt-0.5">Nâng cao giá trị cuộc sống</span>
-                        </div>
-                    </div>
-                    <div class="font-heading font-bold text-white text-sm leading-snug mb-1.5">
-                        CÔNG TY CỔ PHẦN THƯƠNG MẠI KỸ THUẬT VÀ XÂY DỰNG VINATECH
-                    </div>
-                    <div class="inline-flex items-center px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-sky-300 text-xs font-semibold mb-3">
-                        <i class="fa-solid fa-file-invoice mr-1.5 text-sky-400"></i>MST: 0316534061
-                    </div>
-                    <p class="text-sm text-slate-400 leading-relaxed mb-4">
-                        Chuyên tư vấn thiết kế, thi công hồ bơi trọn gói và cung cấp thiết bị công nghệ hồ bơi chính hãng Minder, Emaux, Kripsol, Pentair, AstralPool.
-                    </p>
-                    <div class="flex flex-wrap gap-2.5">
-                        <a href="https://www.facebook.com/vinateco.vn" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-ocean-600 text-white text-xs font-semibold transition"><i class="fa-brands fa-facebook-f mr-1.5"></i>Facebook</a>
-                        <a href="https://www.tiktok.com/@daiduongpool" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-ocean-600 text-white text-xs font-semibold transition"><i class="fa-brands fa-tiktok mr-1.5"></i>TikTok</a>
-                        <a href="https://zalo.me/0934238218" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition"><i class="fa-solid fa-comments mr-1.5"></i>Zalo 24/7</a>
+                    <p class="footer-wordmark">VINATECH POOL</p>
+                    <p class="footer-company">Công ty Cổ phần Thương mại Kỹ thuật và Xây dựng VINATECH</p>
+                    <span class="footer-mst">MST: 0316534061</span>
+                    <p class="footer-desc">Tư vấn thiết kế, thi công hồ bơi trọn gói và cung cấp thiết bị công nghệ bể bơi chính hãng.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/vinateco.vn" target="_blank" rel="noopener noreferrer">Facebook</a>
+                        <a href="https://www.tiktok.com/@daiduongpool" target="_blank" rel="noopener noreferrer">TikTok</a>
                     </div>
                 </div>
+
                 <div>
-                    <h3 class="font-heading font-bold text-white text-base mb-4">Liên Hệ Tư Vấn Kỹ Thuật &amp; Báo Giá</h3>
-                    <ul class="space-y-3 text-sm">
-                        <li class="flex items-start"><i class="fa-solid fa-location-dot text-sky-400 mt-1 mr-2.5 shrink-0"></i><span>Trụ sở: 403/52/36/15 Trần Thị Năm, phường Trung Mỹ Tây, TP. Hồ Chí Minh</span></li>
-                        <li class="flex items-start"><i class="fa-solid fa-phone text-sky-400 mt-1 mr-2.5 shrink-0"></i><span>Hotline: <a href="tel:0934238218" class="font-bold text-white hover:text-sky-400">0934.238.218</a> &bull; <a href="tel:0983065874" class="font-bold text-white hover:text-sky-400">0983.065.874</a></span></li>
-                        <li class="flex items-center"><i class="fa-solid fa-envelope text-sky-400 mr-2.5 shrink-0"></i><span><a href="mailto:info@vinatechpool.com" class="hover:text-sky-400">info@vinatechpool.com</a> | <a href="mailto:daiduong333@gmail.com" class="hover:text-sky-400">daiduong333@gmail.com</a></span></li>
-                        <li class="flex items-center"><i class="fa-solid fa-clock text-sky-400 mr-2.5 shrink-0"></i><span>Thứ 2 - Chủ Nhật: 08:00 - 20:00</span></li>
+                    <h4 class="footer-col-title">Dịch vụ trọng tâm</h4>
+                    <ul class="footer-links">
+                        <li><a href="./index.html#tu-van-thiet-ke">Thiết kế hồ bơi 3D</a></li>
+                        <li><a href="./index.html#thi-cong-tron-goi">Thi công trọn gói</a></li>
+                        <li><a href="./index.html#thi-cong-tron-goi">Hồ bơi vô cực, sân thượng</a></li>
+                        <li><a href="./index.html#cung-cap-thiet-bi">Hệ thống lọc thông minh</a></li>
+                        <li><a href="./index.html#cung-cap-thiet-bi">Bảo trì &amp; xử lý nước</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Cẩm nang thiết bị</h4>
+                    <ul class="footer-links">
+                        <li><a href="./cam-nang-binh-loc-minder.html">Bình lọc cát Minder</a></li>
+                        <li><a href="./cam-nang-may-bom-minder.html">Máy bơm hồ bơi Minder</a></li>
+                        <li><a href="./gioi-thieu-dien-phan-muoi-emaux-ssc.html">Điện phân muối Emaux SSC</a></li>
+                        <li><a href="/bai-viet/">Tất cả bài viết</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Liên hệ tư vấn</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Trụ sở: 403/52/36/15 Trần Thị Năm, phường Trung Mỹ Tây, TP. Hồ Chí Minh</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span class="mono">
+                                <a href="tel:0934238218" style="display:block">0934.238.218</a>
+                                <a href="tel:0983065874" style="display:block">0983.065.874</a>
+                            </span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                            <span>
+                                <a href="mailto:info@vinatechpool.com" style="display:block">info@vinatechpool.com</a>
+                                <a href="mailto:daiduong333@gmail.com" style="display:block; color:var(--ink-on-dark-muted); font-size:13px">daiduong333@gmail.com</a>
+                            </span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <span class="tabular">Thứ 2 – Chủ nhật: 08:00 – 20:00</span>
+                        </li>
                     </ul>
                 </div>
             </div>
-            <nav aria-label="Chính sách và điều khoản" class="flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm pb-4 mb-4 border-b border-slate-800"><a href="./chinh-sach-bao-mat.html" class="text-slate-300 hover:text-sky-300 underline-offset-2 hover:underline">Chính sách bảo mật</a><a href="./dieu-khoan-su-dung.html" class="text-slate-300 hover:text-sky-300 underline-offset-2 hover:underline">Điều khoản sử dụng</a><a href="./chinh-sach-cookie.html" class="text-slate-300 hover:text-sky-300 underline-offset-2 hover:underline">Chính sách cookie</a><a href="./chinh-sach-bao-hanh-thanh-toan.html" class="text-slate-300 hover:text-sky-300 underline-offset-2 hover:underline">Bảo hành, thanh toán & hoàn cọc</a></nav>
-            <div class="pt-2 text-center sm:flex sm:justify-between text-xs text-slate-400">
-                <p>© 2026 CÔNG TY CỔ PHẦN THƯƠNG MẠI KỸ THUẬT VÀ XÂY DỰNG VINATECH (MST: 0316534061). Bảo lưu mọi quyền.</p>
-                <p class="mt-1 sm:mt-0"><a href="./index.html" class="hover:text-sky-400">← Quay lại trang chủ VINATECH POOL</a></p>
+
+            <div class="footer-bottom">
+                <p style="margin:0">© 2026 Công ty Cổ phần Thương mại Kỹ thuật và Xây dựng VINATECH (MST: 0316534061). Bảo lưu mọi quyền.</p>
+                <nav aria-label="Chính sách và điều khoản" class="footer-legal">
+                    <a href="./chinh-sach-bao-mat.html">Chính sách bảo mật</a>
+                    <a href="./dieu-khoan-su-dung.html">Điều khoản sử dụng</a>
+                    <a href="./chinh-sach-cookie.html">Chính sách cookie</a>
+                    <a href="./chinh-sach-bao-hanh-thanh-toan.html">Bảo hành, thanh toán &amp; hoàn cọc</a>
+                </nav>
             </div>
         </div>
     </footer>
+
+    <div class="mobile-dock" aria-label="Liên hệ nhanh">
+        <a href="tel:0934238218" class="vt-btn vt-btn-secondary">Gọi ngay</a>
+        <a href="https://zalo.me/0934238218" target="_blank" rel="noopener noreferrer" class="vt-btn vt-btn-secondary">Chat Zalo</a>
+        <a href="./index.html#bang-gia-du-toan" class="vt-btn vt-btn-primary">Dự toán</a>
+    </div>
+
+    <script>
+      (function () {
+        var btn = document.getElementById('vtMenuBtn');
+        var drawer = document.getElementById('vtMobileDrawer');
+        if (!btn || !drawer) return;
+        function closeDrawer() {
+          drawer.classList.remove('open');
+          drawer.setAttribute('aria-hidden', 'true');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+        btn.addEventListener('click', function () {
+          var open = !drawer.classList.contains('open');
+          drawer.classList.toggle('open', open);
+          drawer.setAttribute('aria-hidden', String(!open));
+          btn.setAttribute('aria-expanded', String(open));
+        });
+        drawer.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', closeDrawer); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDrawer(); });
+      })();
+    </script>
 
 </body>
 </html>

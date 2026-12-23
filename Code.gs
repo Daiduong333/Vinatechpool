@@ -14,7 +14,7 @@ const CONFIG = {
   SHEET_NAME: 'KhachHangBaoGia',
 
   // 2. EMAIL THÔNG BÁO (Ngăn cách nhiều email bằng dấu phẩy)
-  ADMIN_EMAILS: 'info@vinateco.vn, daiduong333@gmail.com',
+  ADMIN_EMAILS: 'info@vinatechpool.com, daiduong333@gmail.com',
   EMAIL_SUBJECT_PREFIX: '[VINATECH POOL] Yêu cầu báo giá mới từ',
 
   // 3. TELEGRAM BOT (Lấy token từ @BotFather, chat_id từ @userinfobot hoặc getUpdates)

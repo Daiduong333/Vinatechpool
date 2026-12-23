@@ -2,22 +2,229 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ title or post.title }} | VINATECH POOL</title>
-  <meta name="description" content="{{ post.excerpt or 'Tin tức và cẩm nang hồ bơi từ VINATECH POOL' }}">
+  <meta name="description" content="{{ post.excerpt or 'Tin tức kỹ thuật, cẩm nang chọn thiết bị lọc và kinh nghiệm xây dựng hồ bơi từ VINATECH POOL.' }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta property="og:type" content="{% if post %}article{% else %}website{% endif %}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="VINATECH POOL">
+  <meta property="og:title" content="{{ title or post.title }} | VINATECH POOL">
+  <meta property="og:description" content="{{ post.excerpt or 'Tin tức kỹ thuật, cẩm nang chọn thiết bị lọc và kinh nghiệm xây dựng hồ bơi từ VINATECH POOL.' }}">
+  <meta property="og:image" content="{{ site.url }}{{ post.image or '/assets/hero/hero-pool-desktop.jpg' }}">
+  <link rel="icon" type="image/webp" href="/assets/brand/favicon.webp">
   <link rel="stylesheet" href="/assets/css/fonts.css">
-  <style>
-    body{font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;max-width:760px;margin:auto;padding:24px 20px;line-height:1.7;color:#1c1917;background:#f7f5f0}
-    nav{padding-bottom:16px;margin-bottom:24px;border-bottom:1px solid rgba(28,25,23,.09);font-size:14px}
-    a{color:#0e5a78;text-decoration:none} a:hover{text-decoration:underline}
-    h1,h2,h3{font-weight:500;letter-spacing:-.015em;line-height:1.25}
-    img{max-width:100%;height:auto;border-radius:8px}
-    table{display:block;overflow-x:auto;border-collapse:collapse;font-size:14px} td,th{border:1px solid rgba(28,25,23,.14);padding:8px 12px}
-  </style>
+  <link rel="stylesheet" href="/assets/css/inner.css">
+  {% if post %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "{{ site.url }}/" },
+          { "@type": "ListItem", "position": 2, "name": "Bài viết", "item": "{{ site.url }}/bai-viet/" },
+          { "@type": "ListItem", "position": 3, "name": {{ post.title | dump | safe }} }
+        ]
+      },
+      {
+        "@type": "TechArticle",
+        "headline": {{ post.title | dump | safe }},
+        "description": {{ (post.excerpt or post.title) | dump | safe }},
+        "image": "{{ site.url }}{{ post.image or '/assets/hero/hero-pool-desktop.jpg' }}",
+        "url": "{{ site.url }}{{ page.url }}",
+        "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+        "author": { "@type": "Organization", "name": "VINATECH POOL", "url": "{{ site.url }}/" },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CÔNG TY CỔ PHẦN THƯƠNG MẠI KỸ THUẬT VÀ XÂY DỰNG VINATECH",
+          "url": "{{ site.url }}/",
+          "logo": { "@type": "ImageObject", "url": "{{ site.url }}/assets/brand/logo-vinatech.png" }
+        }
+      }
+    ]
+  }
+  </script>
+  {% else %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "{{ site.url }}/" },
+          { "@type": "ListItem", "position": 2, "name": "Tin tức & cẩm nang hồ bơi", "item": "{{ site.url }}/bai-viet/" }
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "name": "Tin tức và tài liệu kỹ thuật hồ bơi | VINATECH POOL",
+        "url": "{{ site.url }}/bai-viet/",
+        "publisher": { "@type": "Organization", "name": "VINATECH POOL", "url": "{{ site.url }}/" }
+      }
+    ]
+  }
+  </script>
+  {% endif %}
 </head>
-<body>
-  <nav><a href="/">Trang chủ</a> · <a href="/bai-viet/">Bài viết</a> · <a href="tel:0934238218">0934.238.218</a></nav>
-  <main>{{ content | safe }}</main>
+<body class="inner-page">
+  <a href="#main" class="skip-link">Bỏ qua đến nội dung chính</a>
+
+  <header class="vt-header">
+    <div class="vt-container vt-header-inner">
+      <a href="/" class="vt-brand" aria-label="VINATECH POOL Trang chủ">
+        <img src="/assets/brand/logo-vinatech.png" alt="Logo VINATECH" class="vt-brand-logo">
+        <span class="vt-brand-wordmark">VINATECH POOL</span>
+      </a>
+
+      <nav aria-label="Điều hướng chính">
+        <ul class="vt-nav">
+          <li><a href="/">Trang chủ</a></li>
+          <li><a href="/#dich-vu">Dịch vụ</a></li>
+          <li><a href="/#san-pham">Thiết bị</a></li>
+          <li><a href="/#cong-trinh">Công trình</a></li>
+          <li><a href="/#bang-gia-du-toan">Dự toán</a></li>
+          <li><a href="/bai-viet/" aria-current="page">Cẩm nang</a></li>
+        </ul>
+      </nav>
+
+      <div class="vt-header-actions">
+        <div class="vt-header-phones">
+          <a href="tel:0934238218" class="vt-header-phone">0934.238.218</a>
+          <a href="tel:0983065874" class="vt-header-phone vt-header-phone--sub">0983.065.874</a>
+        </div>
+        <a href="/#bang-gia-du-toan" class="vt-btn vt-btn-primary vt-btn-sm">Nhận báo giá</a>
+        <button type="button" id="vtMenuBtn" class="vt-menu-toggle" aria-expanded="false" aria-controls="vtMobileDrawer" aria-label="Mở menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="vtMobileDrawer" class="vt-mobile-drawer" aria-hidden="true">
+    <ul class="vt-drawer-links">
+      <li><a href="/">Trang chủ</a></li>
+      <li><a href="/#dich-vu">Dịch vụ thiết kế &amp; thi công</a></li>
+      <li><a href="/#san-pham">Danh mục thiết bị</a></li>
+      <li><a href="/#cong-trinh">Công trình thực tế</a></li>
+      <li><a href="/#bang-gia-du-toan">Dự toán chi phí</a></li>
+      <li><a href="/bai-viet/">Tin tức &amp; cẩm nang</a></li>
+    </ul>
+    <div class="vt-drawer-meta">
+      <a href="tel:0934238218" class="mono">Hotline 1: 0934.238.218</a>
+      <a href="tel:0983065874" class="mono">Hotline 2: 0983.065.874</a>
+      <a href="mailto:info@vinatechpool.com">info@vinatechpool.com</a>
+    </div>
+    <a href="/#bang-gia-du-toan" class="vt-btn vt-btn-primary" style="width:100%">Dự toán &amp; báo giá</a>
+  </div>
+
+  <main id="main">{{ content | safe }}</main>
+
+  <footer class="site-footer">
+    <div class="vt-container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-wordmark">VINATECH POOL</p>
+          <p class="footer-company">Công ty Cổ phần Thương mại Kỹ thuật và Xây dựng VINATECH</p>
+          <span class="footer-mst">MST: 0316534061</span>
+          <p class="footer-desc">Tư vấn thiết kế, thi công hồ bơi trọn gói và cung cấp thiết bị công nghệ bể bơi chính hãng.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/vinateco.vn" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.tiktok.com/@daiduongpool" target="_blank" rel="noopener noreferrer">TikTok</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Dịch vụ trọng tâm</h4>
+          <ul class="footer-links">
+            <li><a href="/#tu-van-thiet-ke">Thiết kế hồ bơi 3D</a></li>
+            <li><a href="/#thi-cong-tron-goi">Thi công trọn gói</a></li>
+            <li><a href="/#thi-cong-tron-goi">Hồ bơi vô cực, sân thượng</a></li>
+            <li><a href="/#cung-cap-thiet-bi">Hệ thống lọc thông minh</a></li>
+            <li><a href="/#cung-cap-thiet-bi">Bảo trì &amp; xử lý nước</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Cẩm nang thiết bị</h4>
+          <ul class="footer-links">
+            <li><a href="/cam-nang-binh-loc-minder.html">Bình lọc cát Minder</a></li>
+            <li><a href="/cam-nang-may-bom-minder.html">Máy bơm hồ bơi Minder</a></li>
+            <li><a href="/gioi-thieu-dien-phan-muoi-emaux-ssc.html">Điện phân muối Emaux SSC</a></li>
+            <li><a href="/bai-viet/">Tất cả bài viết</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Liên hệ tư vấn</h4>
+          <ul class="footer-contact">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Trụ sở: 403/52/36/15 Trần Thị Năm, phường Trung Mỹ Tây, TP. Hồ Chí Minh</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span class="mono">
+                <a href="tel:0934238218" style="display:block">0934.238.218</a>
+                <a href="tel:0983065874" style="display:block">0983.065.874</a>
+              </span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>
+                <a href="mailto:info@vinatechpool.com" style="display:block">info@vinatechpool.com</a>
+                <a href="mailto:daiduong333@gmail.com" style="display:block; color:var(--ink-on-dark-muted); font-size:13px">daiduong333@gmail.com</a>
+              </span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span class="tabular">Thứ 2 – Chủ nhật: 08:00 – 20:00</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin:0">© 2026 Công ty Cổ phần Thương mại Kỹ thuật và Xây dựng VINATECH (MST: 0316534061). Bảo lưu mọi quyền.</p>
+        <nav aria-label="Chính sách và điều khoản" class="footer-legal">
+          <a href="/chinh-sach-bao-mat.html">Chính sách bảo mật</a>
+          <a href="/dieu-khoan-su-dung.html">Điều khoản sử dụng</a>
+          <a href="/chinh-sach-cookie.html">Chính sách cookie</a>
+          <a href="/chinh-sach-bao-hanh-thanh-toan.html">Bảo hành, thanh toán &amp; hoàn cọc</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock" aria-label="Liên hệ nhanh">
+    <a href="tel:0934238218" class="vt-btn vt-btn-secondary">Gọi ngay</a>
+    <a href="https://zalo.me/0934238218" target="_blank" rel="noopener noreferrer" class="vt-btn vt-btn-secondary">Chat Zalo</a>
+    <a href="/#bang-gia-du-toan" class="vt-btn vt-btn-primary">Dự toán</a>
+  </div>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('vtMenuBtn');
+      var drawer = document.getElementById('vtMobileDrawer');
+      if (!btn || !drawer) return;
+      btn.addEventListener('click', function () {
+        var open = !drawer.classList.contains('open');
+        drawer.classList.toggle('open', open);
+        drawer.setAttribute('aria-hidden', String(!open));
+        btn.setAttribute('aria-expanded', String(open));
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && drawer.classList.contains('open')) {
+          drawer.classList.remove('open');
+          drawer.setAttribute('aria-hidden', 'true');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

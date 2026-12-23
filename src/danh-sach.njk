@@ -1,9 +1,91 @@
 ---
 permalink: bai-viet/index.html
 layout: base.njk
-title: Tin tức & Cẩm nang
+title: Tin tức & cẩm nang hồ bơi
 ---
-<h1>Tin tức & Cẩm nang hồ bơi</h1>
-<ul>
-{% for p in posts %}<li><a href="/bai-viet/{{ p.slug }}">{{ p.title }}</a></li>
-{% endfor %}</ul>
+<section class="vt-page-hero">
+  <div class="vt-container">
+    <nav class="vt-breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Trang chủ</a>
+      <span>/</span>
+      <span>Cẩm nang &amp; bài viết</span>
+    </nav>
+    <h1 class="vt-page-title">Tin tức và tài liệu kỹ thuật hồ bơi</h1>
+    <p class="vt-page-sub">Tổng hợp cẩm nang thiết bị Minder, điện phân muối Emaux SSC chính hãng, biểu đồ cột áp – lưu lượng H–Q và hướng dẫn vận hành phòng máy.</p>
+  </div>
+</section>
+
+<section class="vt-section">
+  <div class="vt-container">
+    <div class="vt-guides-grid">
+      <a href="/cam-nang-binh-loc-minder.html" class="vt-guide-card">
+        <span class="vt-guide-tag">Cẩm nang toàn tập · 5 chuyên đề</span>
+        <h2 class="vt-guide-title">Bình lọc cát Minder Classic (dòng M, MS &amp; ống nhánh Windmill 0.3mm)</h2>
+        <span class="vt-guide-cta">Tra cứu 36 model &amp; bảng phối ghép →</span>
+      </a>
+      <a href="/cam-nang-may-bom-minder.html" class="vt-guide-card">
+        <span class="vt-guide-tag">Cẩm nang toàn tập · 6 chuyên đề</span>
+        <h2 class="vt-guide-title">Máy bơm hồ bơi Minder (MXB, MXB Eco, MVP, MRB, MTX &amp; biểu đồ H–Q)</h2>
+        <span class="vt-guide-cta">Xem biểu đồ H–Q &amp; chọn công suất →</span>
+      </a>
+      <a href="/gioi-thieu-dien-phan-muoi-emaux-ssc.html" class="vt-guide-card">
+        <span class="vt-guide-tag">Giới thiệu · Emaux SSC Series</span>
+        <h2 class="vt-guide-title">Thiết bị điện phân muối Emaux SSC (phân biệt SSC-E, SSC-T, SSC-TLT)</h2>
+        <span class="vt-guide-cta">Tra cứu 8 model 15–45 g/giờ →</span>
+      </a>
+      <a href="/huong-dan-su-dung-dien-phan-muoi-emaux-ssc.html" class="vt-guide-card">
+        <span class="vt-guide-tag">Hướng dẫn chi tiết · EMSW16030450</span>
+        <h2 class="vt-guide-title">Lắp đặt, đấu dây, cài hẹn giờ &amp; sửa lỗi điện phân muối Emaux SSC</h2>
+        <span class="vt-guide-cta">Xem sơ đồ dây &amp; bảng lỗi 12.1 →</span>
+      </a>
+    </div>
+
+    <div class="vt-filter-tabs" role="group" aria-label="Lọc chuyên mục bài viết">
+      <button type="button" class="vt-filter-tab active" data-cat="all" aria-pressed="true">Tất cả ({{ posts.length }})</button>
+      <button type="button" class="vt-filter-tab" data-cat="filter" aria-pressed="false">Bình lọc Minder</button>
+      <button type="button" class="vt-filter-tab" data-cat="pump" aria-pressed="false">Máy bơm Minder</button>
+      <button type="button" class="vt-filter-tab" data-cat="salt" aria-pressed="false">Điện phân muối Emaux</button>
+      <button type="button" class="vt-filter-tab" data-cat="guide" aria-pressed="false">Kỹ thuật &amp; vận hành</button>
+    </div>
+
+    <div class="vt-posts-grid" id="vtPostsGrid">
+      {% for p in posts %}
+      {% set isContain = (p.image and ('/assets/products/' in p.image)) %}
+      <a href="/bai-viet/{{ p.slug }}.html" class="vt-post-card" data-category="{{ p.category }}">
+        {% if p.image %}
+        <div class="vt-post-thumb{% if isContain %} is-contain{% endif %}">
+          <img src="{{ p.image }}" alt="{{ p.title }}" loading="lazy" decoding="async">
+        </div>
+        {% endif %}
+        <div class="vt-post-meta">
+          <span>{{ p.tag }}</span>
+          <span>{{ p.date }}</span>
+        </div>
+        <h2 class="vt-post-title">{{ p.title }}</h2>
+        {% if p.excerpt %}<p class="vt-post-excerpt">{{ p.excerpt }}</p>{% endif %}
+        <span class="vt-post-cta">Đọc bài viết →</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var tabs = document.querySelectorAll('.vt-filter-tab');
+    var cards = document.querySelectorAll('#vtPostsGrid .vt-post-card');
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var cat = tab.getAttribute('data-cat');
+        tabs.forEach(function (t) {
+          var active = t === tab;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-pressed', String(active));
+        });
+        cards.forEach(function (card) {
+          card.style.display = (cat === 'all' || card.getAttribute('data-category') === cat) ? '' : 'none';
+        });
+      });
+    });
+  })();
+</script>

@@ -27,24 +27,116 @@
         const PLACEHOLDER_IMG = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'><rect width='800' height='500' fill='%23efece6'/><text x='400' y='258' text-anchor='middle' fill='%236b655e' font-family='Inter,Arial,sans-serif' font-weight='500' font-size='28'>VINATECH POOL</text></svg>";
     </script>
 
-    <!-- SEO Schema Markup (LocalBusiness & Service) -->
+    <!-- SEO Schema Markup (LocalBusiness, WebSite & Core Products) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "HomeAndConstructionBusiness",
-      "name": "VINATECH POOL",
-      "legalName": "CÔNG TY CỔ PHẦN THƯƠNG MẠI KỸ THUẬT VÀ XÂY DỰNG VINATECH",
-      "taxID": "0316534061",
-      "description": "Tư vấn thiết kế, thi công xây dựng trọn gói hồ bơi và cung cấp thiết bị công nghệ hồ bơi cao cấp.",
-      "telephone": ["+84-934-238-218", "+84-983-065-874"],
-      "email": "info@vinatechpool.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "403/52/36/15 Trần Thị Năm, phường Trung Mỹ Tây",
-        "addressLocality": "TP. Hồ Chí Minh",
-        "addressCountry": "VN"
-      },
-      "priceRange": "$$$"
+      "@graph": [
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://vinatechpool.com/#business",
+          "name": "VINATECH POOL",
+          "legalName": "CÔNG TY CỔ PHẦN THƯƠNG MẠI KỸ THUẬT VÀ XÂY DỰNG VINATECH",
+          "taxID": "0316534061",
+          "url": "https://vinatechpool.com/",
+          "logo": "https://vinatechpool.com/assets/brand/logo-vinatech.png",
+          "image": "https://vinatechpool.com/assets/hero/hero-pool-desktop.jpg",
+          "description": "Tư vấn thiết kế 3D, thi công xây dựng trọn gói hồ bơi và cung cấp thiết bị công nghệ hồ bơi chính hãng có CO/CQ.",
+          "telephone": ["+84-934-238-218", "+84-983-065-874"],
+          "email": "info@vinatechpool.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "403/52/36/15 Trần Thị Năm, phường Trung Mỹ Tây",
+            "addressLocality": "TP. Hồ Chí Minh",
+            "addressCountry": "VN"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "08:00",
+            "closes": "20:00"
+          },
+          "sameAs": [
+            "https://www.facebook.com/vinateco.vn",
+            "https://www.tiktok.com/@daiduongpool"
+          ],
+          "priceRange": "$$$"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://vinatechpool.com/#website",
+          "url": "https://vinatechpool.com/",
+          "name": "VINATECH POOL",
+          "inLanguage": "vi-VN",
+          "publisher": { "@id": "https://vinatechpool.com/#business" }
+        },
+        {
+          "@type": "ItemList",
+          "name": "Danh mục thiết bị hồ bơi cốt lõi VINATECH POOL",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@type": "Product",
+                "name": "Máy bơm lọc tuần hoàn hồ bơi Emaux",
+                "brand": { "@type": "Brand", "name": "Emaux" },
+                "image": "https://vinatechpool.com/assets/products/may-bom-emaux.webp",
+                "description": "Máy bơm lọc tuần hoàn chính hãng Emaux công suất 1HP – 3HP, điện áp 220V/380V, giỏ lọc rác dung tích lớn.",
+                "url": "https://vinatechpool.com/#san-pham"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@type": "Product",
+                "name": "Máy bơm lọc hồ bơi Kripsol chính hãng",
+                "brand": { "@type": "Brand", "name": "Kripsol" },
+                "image": "https://vinatechpool.com/assets/products/may-bom-kripsol.webp",
+                "description": "Máy bơm hồ bơi Kripsol tiêu chuẩn châu Âu, chống ăn mòn hóa chất và nước muối.",
+                "url": "https://vinatechpool.com/#san-pham"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "item": {
+                "@type": "Product",
+                "name": "Máy bơm hồ bơi Minder (MXB, MXB ECO, MVP, MRB, MTX)",
+                "brand": { "@type": "Brand", "name": "Minder" },
+                "image": "https://vinatechpool.com/assets/products/may-bom-minder.webp",
+                "description": "Máy bơm hồ bơi Minder chính hãng từ 0.5HP đến 15HP, lưu lượng tới 110 m³/h, chuẩn IP55, bảo hành 2 năm.",
+                "url": "https://vinatechpool.com/cam-nang-may-bom-minder.html"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "item": {
+                "@type": "Product",
+                "name": "Bình lọc cát Minder Classic dòng M (van đỉnh) & MS (van hông)",
+                "brand": { "@type": "Brand", "name": "Minder" },
+                "image": "https://vinatechpool.com/assets/products/binh-loc-minder.webp",
+                "description": "Bình lọc cát Minder Classic Ø350–Ø1400mm, lưu lượng 5–62 m³/h, ống nhánh Windmill 0.3mm, áp làm việc 2.5 bar.",
+                "url": "https://vinatechpool.com/cam-nang-binh-loc-minder.html"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "item": {
+                "@type": "Product",
+                "name": "Bình lọc cát Emaux V series",
+                "brand": { "@type": "Brand", "name": "Emaux" },
+                "image": "https://vinatechpool.com/assets/binh-loc-emaux-v-series.png",
+                "description": "Bình lọc cát Emaux dòng V500–V1400 gắn van đỉnh 6 chiều cho hồ bơi gia đình và công cộng.",
+                "url": "https://vinatechpool.com/#san-pham"
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 </head>
@@ -90,7 +182,10 @@
             </nav>
 
             <div class="header-actions">
-                <a href="tel:0934238218" class="header-phone mono">0934.238.218</a>
+                <div class="header-phones">
+                    <a href="tel:0934238218" class="header-phone">0934.238.218</a>
+                    <a href="tel:0983065874" class="header-phone header-phone--sub">0983.065.874</a>
+                </div>
                 <button type="button" onclick="openQuoteModal('Tư vấn &amp; Báo giá tổng thể')" class="btn btn-primary btn-sm">Nhận báo giá</button>
                 <button type="button" id="mobileMenuBtn" class="menu-toggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Mở menu">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
@@ -161,8 +256,8 @@
                             <span class="metric-label">Thiết bị nhập khẩu có CO/CQ</span>
                         </div>
                         <div class="metric-cell">
-                            <span class="metric-value">10 <span class="metric-unit">năm</span></span>
-                            <span class="metric-label">Bảo hành kết cấu bể bơi</span>
+                            <span class="metric-value">10</span>
+                            <span class="metric-label">Năm bảo hành kết cấu bể bơi</span>
                         </div>
                     </div>
                 </div>
@@ -235,11 +330,11 @@
                             <span class="service-num">03</span>
                             <span class="service-tag">Thiết bị &amp; công nghệ</span>
                         </div>
-                        <div class="service-media service-media--studio">
-                            <img src="./assets/products/may-bom-emaux.webp"
+                        <div class="service-media">
+                            <img src="./assets/projects/le-palmier-long-an-boutique-resort-1.jpg"
                                  loading="lazy"
                                  onerror="this.onerror=null;this.src=PLACEHOLDER_IMG"
-                                 alt="Cung cấp và lắp đặt thiết bị công nghệ hồ bơi">
+                                 alt="Hệ thống lọc tuần hoàn và xử lý nước hồ bơi trong xanh">
                         </div>
                         <h3 class="service-title">Lắp đặt công nghệ lọc và xử lý nước</h3>
                         <p class="service-desc">Cung cấp thiết bị chính hãng Pentair, AstralPool, Hayward, Emaux, Kripsol, Minder, vận hành êm và an toàn.</p>
@@ -266,6 +361,23 @@
                         <h2 class="section-title">Danh mục thiết bị hồ bơi</h2>
                     </div>
                     <div class="section-meta">Emaux · Kripsol · Minder · Pentair · AstralPool <span class="rail-hint">· Vuốt ngang →</span></div>
+                </div>
+
+                <!-- Khối chọn nhanh theo thể tích hồ / lưu lượng -->
+                <div id="quickMatchBox" class="quick-match" aria-label="Chọn nhanh thiết bị theo thể tích hồ hoặc lưu lượng">
+                    <div class="quick-match-head">
+                        <div>
+                            <h3 class="quick-match-title">Chọn nhanh theo thể tích hồ / lưu lượng</h3>
+                            <p class="quick-match-sub">Gợi ý cặp máy bơm + bình lọc cát đồng bộ cỡ ống và tốc độ lọc chuẩn 48 m³/h/m².</p>
+                        </div>
+                        <div class="quick-mode-tabs" role="group" aria-label="Chế độ chọn nhanh">
+                            <button type="button" class="quick-mode-btn active" data-quick-mode="volume" aria-pressed="true">Theo thể tích (m³)</button>
+                            <button type="button" class="quick-mode-btn" data-quick-mode="flow" aria-pressed="false">Theo lưu lượng (m³/h)</button>
+                        </div>
+                    </div>
+
+                    <div id="quickTierList" class="quick-tiers" role="group" aria-label="Chọn mức thể tích hoặc lưu lượng"></div>
+                    <div id="quickMatchResult" class="quick-result" aria-live="polite"></div>
                 </div>
 
                 <div class="filter-row">
@@ -516,31 +628,31 @@
                 <div class="process-grid">
                     <div class="process-step">
                         <span class="process-num">01</span>
-                        <img class="process-illus" src="./assets/process/buoc-1.webp" alt="Khảo sát &amp; tư vấn" width="72" height="72" loading="lazy">
+                        <img class="process-illus" src="./assets/process/buoc-1.webp" alt="Khảo sát &amp; tư vấn" width="72" height="72" decoding="async">
                         <h3 class="process-title">Khảo sát &amp; tư vấn</h3>
                         <p class="process-desc">Đo đạc địa chất, mặt bằng và lắng nghe nhu cầu thẩm mỹ, ngân sách gia chủ.</p>
                     </div>
                     <div class="process-step">
                         <span class="process-num">02</span>
-                        <img class="process-illus" src="./assets/process/buoc-2.webp" alt="Thiết kế 3D &amp; dự toán" width="72" height="72" loading="lazy">
+                        <img class="process-illus" src="./assets/process/buoc-2.webp" alt="Thiết kế 3D &amp; dự toán" width="72" height="72" decoding="async">
                         <h3 class="process-title">Thiết kế 3D &amp; dự toán</h3>
                         <p class="process-desc">Dựng phối cảnh 3D, bản vẽ MEP và lập bảng dự toán chi tiết từng hạng mục.</p>
                     </div>
                     <div class="process-step">
                         <span class="process-num">03</span>
-                        <img class="process-illus" src="./assets/process/buoc-3.webp" alt="Thi công &amp; chống thấm" width="72" height="72" loading="lazy">
+                        <img class="process-illus" src="./assets/process/buoc-3.webp" alt="Thi công &amp; chống thấm" width="72" height="72" decoding="async">
                         <h3 class="process-title">Thi công &amp; chống thấm</h3>
                         <p class="process-desc">Đào đất, gia cố thép, đổ bê tông liền khối, đi ống âm sàn và chống thấm đa lớp.</p>
                     </div>
                     <div class="process-step">
                         <span class="process-num">04</span>
-                        <img class="process-illus" src="./assets/process/buoc-4.webp" alt="Ốp lát &amp; lắp thiết bị" width="72" height="72" loading="lazy">
+                        <img class="process-illus" src="./assets/process/buoc-4.webp" alt="Ốp lát &amp; lắp thiết bị" width="72" height="72" decoding="async">
                         <h3 class="process-title">Ốp lát &amp; lắp thiết bị</h3>
                         <p class="process-desc">Hoàn thiện ốp lát bề mặt bằng gạch hoặc đá, lắp đặt phòng máy và thiết bị phụ trợ.</p>
                     </div>
                     <div class="process-step">
                         <span class="process-num">05</span>
-                        <img class="process-illus" src="./assets/process/buoc-5.webp" alt="Bàn giao &amp; bảo trì" width="72" height="72" loading="lazy">
+                        <img class="process-illus" src="./assets/process/buoc-5.webp" alt="Bàn giao &amp; bảo trì" width="72" height="72" decoding="async">
                         <h3 class="process-title">Bàn giao &amp; bảo trì</h3>
                         <p class="process-desc">Cấp nước, cân bằng pH chuẩn quốc tế, hướng dẫn vận hành và bảo hành 10 năm.</p>
                     </div>
@@ -548,22 +660,19 @@
             </div>
         </section>
 
-        <!-- ==================== THƯ VIỆN ẢNH CÔNG TRÌNH ==================== -->
-        <section id="thu-vien-anh" class="section section-surface">
+        <!-- ==================== THƯ VIỆN ẢNH CÔNG TRÌNH (THU GỌN, MỞ MODAL) ==================== -->
+        <section id="thu-vien-anh" class="section section-surface section-gallery-compact">
             <div class="container">
-                <div class="section-head">
+                <div class="section-head" style="margin-bottom:20px">
                     <div class="section-head-stack">
                         <span class="section-index">06 / Thư viện ảnh</span>
                         <h2 class="section-title">Hình ảnh công trình thực tế</h2>
+                        <p class="section-desc" id="galleryCountMeta">36 ảnh hồ sơ thi công biệt thự, resort và phối cảnh 3D. Mở thư viện để lọc theo dự án và phóng to.</p>
                     </div>
-                    <div id="galleryCountMeta" class="section-meta">Chọn ảnh để xem kích thước lớn</div>
+                    <button id="toggleGalleryBtn" type="button" class="btn btn-secondary">Mở thư viện 36 ảnh</button>
                 </div>
 
-                <div id="projectGalleryGrid" class="gallery-grid"></div>
-
-                <div class="section-center-action">
-                    <button id="toggleGalleryBtn" type="button" class="btn btn-secondary">Xem tất cả ảnh công trình</button>
-                </div>
+                <div id="projectGalleryGrid" class="gallery-compact-strip"></div>
             </div>
         </section>
 
@@ -603,8 +712,8 @@
                     </a>
 
                     <a href="./gioi-thieu-dien-phan-muoi-emaux-ssc.html" class="guide-card">
-                        <div class="guide-thumb">
-                            <img src="./assets/blog/emaux-ssc-so-do-lap-dat.svg" alt="Giới thiệu thiết bị điện phân muối Emaux SSC Series" loading="lazy">
+                        <div class="guide-thumb is-cover-wrap">
+                            <img src="./assets/projects/pandora-beach-mui-ne-retreat-3.jpg" alt="Giới thiệu thiết bị điện phân muối Emaux SSC Series" loading="lazy">
                         </div>
                         <div>
                             <span class="guide-tag">Giới thiệu · Emaux SSC Series</span>
@@ -614,8 +723,8 @@
                     </a>
 
                     <a href="./huong-dan-su-dung-dien-phan-muoi-emaux-ssc.html" class="guide-card">
-                        <div class="guide-thumb">
-                            <img src="./assets/blog/emaux-ssc-bang-dieu-khien.jpg" alt="Hướng dẫn sử dụng máy điện phân muối Emaux SSC" loading="lazy">
+                        <div class="guide-thumb is-cover-wrap">
+                            <img src="./assets/projects/pandora-beach-mui-ne-retreat-4.jpg" alt="Hướng dẫn sử dụng máy điện phân muối Emaux SSC" loading="lazy">
                         </div>
                         <div>
                             <span class="guide-tag">Hướng dẫn chi tiết · EMSW16030450</span>
@@ -993,7 +1102,7 @@
                         <div class="project-foot">
                             <span>${proj.area}</span>
                             <button type="button" class="text-action">
-                                <span>Xem hồ sơ &amp; ${proj.gallery.length} ảnh</span>
+                                <span>Xem ${proj.gallery.length} ảnh</span>
                                 ${ARROW_SVG}
                             </button>
                         </div>
@@ -1023,26 +1132,172 @@
             const galleryGrid = document.getElementById('projectGalleryGrid');
             const toggleBtn = document.getElementById('toggleGalleryBtn');
             const meta = document.getElementById('galleryCountMeta');
-            const initialCount = window.innerWidth < 720 ? 6 : 8;
-            const visiblePhotos = showAllGallery ? allProjectPhotos : allProjectPhotos.slice(0, initialCount);
+            const previewPhotos = allProjectPhotos.slice(0, 4);
 
-            meta.textContent = `Chọn ảnh để xem kích thước lớn · ${allProjectPhotos.length} ảnh hồ sơ`;
+            meta.textContent = `${allProjectPhotos.length} ảnh hồ sơ thi công biệt thự, resort và phối cảnh 3D. Bấm ảnh để phóng to hoặc mở toàn bộ thư viện.`;
 
-            galleryGrid.innerHTML = visiblePhotos.map(photo => `
+            galleryGrid.innerHTML = previewPhotos.map(photo => `
                 <button type="button" onclick="openGalleryLightbox(${photo.index})" class="gallery-item">
-                    <img src="${photo.src}" loading="lazy" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${photo.label}">
+                    <img src="${photo.src}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${photo.label}">
                     <span class="gallery-caption">${photo.projectTitle}</span>
                 </button>
             `).join('');
 
-            toggleBtn.textContent = showAllGallery
-                ? 'Thu gọn thư viện ảnh'
-                : `Xem tất cả ${allProjectPhotos.length} ảnh công trình`;
+            toggleBtn.textContent = `Mở thư viện ${allProjectPhotos.length} ảnh`;
         }
 
-        document.getElementById('toggleGalleryBtn').addEventListener('click', () => {
-            showAllGallery = !showAllGallery;
-            renderProjectGallery();
+        function openGalleryModal(projectFilter = 'all') {
+            currentLightboxIndex = -1;
+            const titles = [...new Set(allProjectPhotos.map(p => p.projectTitle))];
+            const list = projectFilter === 'all' ? allProjectPhotos : allProjectPhotos.filter(p => p.projectTitle === projectFilter);
+            const filtersHtml = [
+                `<button type="button" data-gfilter="all" class="filter-tab${projectFilter === 'all' ? ' active' : ''}">Tất cả (${allProjectPhotos.length})</button>`,
+                ...titles.map(t => {
+                    const cnt = allProjectPhotos.filter(p => p.projectTitle === t).length;
+                    return `<button type="button" data-gfilter="${t.replace(/"/g, '&quot;')}" class="filter-tab${projectFilter === t ? ' active' : ''}">${t} (${cnt})</button>`;
+                })
+            ].join('');
+
+            document.getElementById('detailModalContent').innerHTML = `
+                <div class="detail-meta">Thư viện công trình thực tế · ${list.length} ảnh</div>
+                <h3 class="modal-title">Hồ sơ ảnh thi công VINATECH POOL</h3>
+                <div class="gallery-modal-filters">${filtersHtml}</div>
+                <div class="gallery-modal-grid">
+                    ${list.map(photo => `
+                        <button type="button" onclick="openGalleryLightbox(${photo.index})" class="gallery-item">
+                            <img src="${photo.src}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${photo.label}">
+                            <span class="gallery-caption">${photo.projectTitle}</span>
+                        </button>
+                    `).join('')}
+                </div>
+            `;
+
+            document.querySelectorAll('#detailModalContent [data-gfilter]').forEach(btn => {
+                btn.addEventListener('click', () => openGalleryModal(btn.dataset.gfilter));
+            });
+            showDetailModal();
+        }
+
+        document.getElementById('toggleGalleryBtn').addEventListener('click', () => openGalleryModal('all'));
+
+        // QUICK POOL VOLUME / FLOW-RATE EQUIPMENT SELECTOR
+        const QUICK_MATCH_TIERS = [
+            {
+                id: 'small',
+                volumeLabel: '30 – 50 m³',
+                flowLabel: '8 – 12 m³/h',
+                scope: 'Hồ gia đình',
+                pump: 'Minder MVP075 / MVP100 (0.75 – 1.0 HP)',
+                pumpUrl: './may-bom-ho-boi-minder-dong-mvp-supa-cyclone.html',
+                filter: 'Minder Classic M18 / MS18 (Ø450) hoặc M21 / MS21 (Ø550)',
+                filterUrl: './cam-nang-binh-loc-minder.html#bai-1',
+                pipe: 'Ống 1.5" (50mm) · Lưu lượng 8 – 12 m³/h'
+            },
+            {
+                id: 'villa',
+                volumeLabel: '50 – 85 m³',
+                flowLabel: '16 – 22 m³/h',
+                scope: 'Hồ biệt thự',
+                pump: 'Minder MXB100 / MXB150 / MXB150-E (1.0 – 1.5 HP)',
+                pumpUrl: './may-bom-ho-boi-minder-dong-mxb.html',
+                filter: 'Minder Classic M25 / MS25 (Ø650) hoặc M28B / MS28B (Ø700)',
+                filterUrl: './cam-nang-binh-loc-minder.html#bai-1',
+                pipe: 'Ống 1.5" – 2.0" (50 – 63mm) · Lưu lượng 16 – 22 m³/h'
+            },
+            {
+                id: 'large',
+                volumeLabel: '90 – 150 m³',
+                flowLabel: '25 – 30 m³/h',
+                scope: 'Biệt thự lớn / boutique',
+                pump: 'Minder MXB200 / MXB300 / MXB300-E (2.0 – 3.0 HP)',
+                pumpUrl: './may-bom-bien-toc-minder-mxb-eco.html',
+                filter: 'Minder Classic M32 / MS32 (Ø800) hoặc M36 / MS36 (Ø900)',
+                filterUrl: './cam-nang-binh-loc-minder.html#bai-2',
+                pipe: 'Ống 2.0" (63mm) · Lưu lượng 25 – 30 m³/h'
+            },
+            {
+                id: 'commercial',
+                volumeLabel: '> 200 m³',
+                flowLabel: '50 – 110 m³/h',
+                scope: 'Resort / thương mại',
+                pump: 'Minder MRB400–750 / MTX750–1500 (4.0 – 15 HP)',
+                pumpUrl: './may-bom-ho-boi-thuong-mai-minder-mrb-monsoon.html',
+                filter: 'Minder Classic M44B–M56B / MS44B–MS56B (Ø1100 – Ø1400)',
+                filterUrl: './cam-nang-binh-loc-minder.html#bai-2',
+                pipe: 'Ống 2.5" – 3.0" (75 – 90mm) · Lưu lượng 50 – 110 m³/h'
+            }
+        ];
+
+        let quickMatchMode = 'volume';
+        let quickMatchSelectedId = 'villa';
+
+        function renderQuickMatch() {
+            const listEl = document.getElementById('quickTierList');
+            const resEl = document.getElementById('quickMatchResult');
+            if (!listEl || !resEl) return;
+
+            listEl.innerHTML = QUICK_MATCH_TIERS.map(t => {
+                const isActive = t.id === quickMatchSelectedId;
+                const main = quickMatchMode === 'volume' ? t.volumeLabel : t.flowLabel;
+                const meta = quickMatchMode === 'volume' ? `${t.scope} · ${t.flowLabel}` : `${t.scope} · ${t.volumeLabel}`;
+                return `
+                    <button type="button" data-tier-id="${t.id}" class="quick-tier-btn${isActive ? ' active' : ''}" aria-pressed="${isActive}">
+                        <span class="quick-tier-main">${main}</span>
+                        <span class="quick-tier-meta">${meta}</span>
+                    </button>`;
+            }).join('');
+
+            const cur = QUICK_MATCH_TIERS.find(t => t.id === quickMatchSelectedId) || QUICK_MATCH_TIERS[1];
+            resEl.innerHTML = `
+                <div class="quick-result-grid">
+                    <div>
+                        <span class="quick-spec-label">Máy bơm gợi ý</span>
+                        <span class="quick-spec-val">${cur.pump}</span>
+                    </div>
+                    <div>
+                        <span class="quick-spec-label">Bình lọc cát gợi ý</span>
+                        <span class="quick-spec-val">${cur.filter}</span>
+                    </div>
+                    <div>
+                        <span class="quick-spec-label">Cỡ ống &amp; lưu lượng chuẩn</span>
+                        <span class="quick-spec-val">${cur.pipe}</span>
+                    </div>
+                </div>
+                <div class="quick-result-actions">
+                    <div class="quick-result-links">
+                        <a href="${cur.pumpUrl}">Xem thông số máy bơm →</a>
+                        <a href="${cur.filterUrl}">Xem bảng bình lọc →</a>
+                    </div>
+                    <button type="button" id="quickMatchQuoteBtn" class="btn btn-primary btn-sm">Nhận báo giá bộ này</button>
+                </div>
+            `;
+
+            listEl.querySelectorAll('.quick-tier-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    quickMatchSelectedId = btn.dataset.tierId;
+                    renderQuickMatch();
+                });
+            });
+
+            document.getElementById('quickMatchQuoteBtn').addEventListener('click', () => {
+                openQuoteModal(`Báo giá bộ lọc cho hồ ${cur.volumeLabel} (${cur.flowLabel})`);
+                document.getElementById('leadNote').value =
+                    `Chọn nhanh thiết bị theo ${quickMatchMode === 'volume' ? 'thể tích hồ' : 'lưu lượng lọc'}: ` +
+                    `Quy mô ${cur.scope} (${cur.volumeLabel} | ${cur.flowLabel}) | ` +
+                    `Bơm gợi ý: ${cur.pump} | Bình lọc gợi ý: ${cur.filter} | ${cur.pipe}.`;
+            });
+        }
+
+        document.querySelectorAll('[data-quick-mode]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                quickMatchMode = btn.dataset.quickMode;
+                document.querySelectorAll('[data-quick-mode]').forEach(b => {
+                    const active = b === btn;
+                    b.classList.toggle('active', active);
+                    b.setAttribute('aria-pressed', String(active));
+                });
+                renderQuickMatch();
+            });
         });
 
         function openGalleryLightbox(index) {
@@ -1547,6 +1802,7 @@
 
             renderProductFilters();
             renderProducts('all');
+            renderQuickMatch();
             renderProjects('all');
             renderProjectGallery();
             renderBlogs();
