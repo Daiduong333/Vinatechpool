@@ -78,5 +78,15 @@
     "specs": "Clo 70% Clorine 70% Niclon 70",
     "price": "Liên hệ báo giá",
     "desc": "Clo 70% là hóa chất khử trùng hồ bơi hiệu quả và nhanh chóng. Với ưu điểm dễ sử dụng, chi phí thấp nhưng đem lại hiệu quả cao, Clo dạng bột của hãng Niclon từ Nhật Bản luôn là sự lựa chọn tin dùng của người dùng hồ bơi."
+  },
+  {
+    "name": "Đèn Hồ Bơi",
+    "category": "light",
+    "brand": "DK Led",
+    "image": "/assets/den-ho-boi.png",
+    "fit": "contain",
+    "specs": "Đèn hồ bơi công suất 12-36V Điện áp 12/24V",
+    "price": "Liên hệ báo giá",
+    "desc": "Đèn hồ bơi Vinatech cung cấp là loại đèn âm nước chuyên dụng cho hồ bơi. Với đặc tính chống nước, chịu hóa chất vô cùng bền bỉ. Sử dụng điện áp thấp an toàn tuyệt đối. Với mẫu mã, màu sắc đa dạng, phù hợp với nhiều nhu cầu sử dụng ngoài công năng thắp sáng hồ bơi."
   }
 ]
