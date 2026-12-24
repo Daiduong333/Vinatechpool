@@ -1051,13 +1051,8 @@
                 return;
             }
 
-            // Avoid orphan grid gap on 6-col desktop layout when count % 3 === 2 (e.g. 5 items: 3 + 2 wide)
-            const makeLastTwoWide = filtered.length >= 2 && filtered.length % 3 === 2;
-
-            grid.innerHTML = filtered.map((item, idx) => {
-                const isWide = makeLastTwoWide && idx >= filtered.length - 2;
-                return `
-                <article data-product-id="${item.id}" class="product-card${isWide ? ' product-card--wide' : ''}">
+            grid.innerHTML = filtered.map(item => `
+                <article data-product-id="${item.id}" class="product-card">
                     <div class="product-stage">
                         <img src="${item.image}" decoding="async" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${item.name}" class="${item.fit === 'contain' ? '' : 'is-cover'}">
                     </div>
@@ -1069,15 +1064,14 @@
                         <h3 class="product-name">${item.name}</h3>
                         <p class="product-specs">${item.specs || item.desc}</p>
                         <div class="product-footer">
-                            <span class="product-price">${item.price}</span>
+                            <span class="product-detail-hint">Xem chi tiết</span>
                             <button type="button" data-quote-product-id="${item.id}" class="quote-product-btn product-link">
                                 <span>Nhận báo giá</span>
                                 ${ARROW_SVG}
                             </button>
                         </div>
                     </div>
-                </article>`;
-            }).join('');
+                </article>`).join('');
         }
 
         document.getElementById('dich-vu').addEventListener('click', (e) => {
