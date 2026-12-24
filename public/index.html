@@ -943,9 +943,30 @@
         const ARROW_SVG = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>';
 
         let productsData = [];
+        let featuredProductsData = [];
         let projectsData = [];
         let allProjectPhotos = [];
         let blogData = [];
+
+        function pickRandomOnePerCategory(list) {
+            const byCat = new Map();
+            for (const p of list) {
+                if (!byCat.has(p.category)) byCat.set(p.category, []);
+                byCat.get(p.category).push(p);
+            }
+            const orderedKeys = [
+                ...PRODUCT_CATEGORY_ORDER.map(([k]) => k),
+                ...[...byCat.keys()].filter(k => !PRODUCT_CATEGORY_ORDER.some(([ok]) => ok === k))
+            ];
+            const picked = [];
+            for (const key of orderedKeys) {
+                const items = byCat.get(key);
+                if (items && items.length) {
+                    picked.push(items[Math.floor(Math.random() * items.length)]);
+                }
+            }
+            return picked;
+        }
 
         // Interleave first photos across projects so the initial 8-photo grid shows diverse work
         const buildPhotos = () => {
@@ -987,7 +1008,7 @@
             const emptyCats = PRODUCT_CATEGORY_ORDER.filter(([key]) => !counts[key]);
 
             filterWrap.innerHTML = [
-                `<button type="button" data-filter="all" class="product-filter-btn filter-tab active" aria-pressed="true">Tất cả (${productsData.length})</button>`,
+                `<button type="button" data-filter="all" class="product-filter-btn filter-tab active" aria-pressed="true">Tất cả (${featuredProductsData.length})</button>`,
                 ...activeCats.map(([key, label]) =>
                     `<button type="button" data-filter="${key}" class="product-filter-btn filter-tab" aria-pressed="false">${label} (${counts[key]})</button>`
                 )
@@ -1023,7 +1044,7 @@
 
         function renderProducts(filter = 'all') {
             const grid = document.getElementById('productGrid');
-            const filtered = filter === 'all' ? productsData : productsData.filter(p => p.category === filter);
+            const filtered = filter === 'all' ? featuredProductsData : productsData.filter(p => p.category === filter);
 
             if (!filtered.length) {
                 grid.innerHTML = '<p class="empty-state">Sản phẩm đang được cập nhật. Vui lòng gọi <a href="tel:0934238218" class="mono" style="color:var(--accent)">0934.238.218</a> để được tư vấn.</p>';
@@ -1787,6 +1808,7 @@
             };
             [...productsData, ...projectsData].forEach(x => { x.categoryName = names[x.category] || x.categoryName || ''; });
             allProjectPhotos = buildPhotos();
+            featuredProductsData = pickRandomOnePerCategory(productsData);
 
             // Update "Tất cả" button label on projects with actual photo count
             const allProjBtn = document.querySelector('.project-filter-btn[data-category="all"]');
