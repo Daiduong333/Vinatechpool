@@ -120,5 +120,15 @@
     "specs": "Đá tự nhiên kích thước 30x60x2cm",
     "price": "Liên hệ báo giá",
     "desc": "Đá sọc dưa tự nhiên là một trong những lựa chọn hoàn thiện cho hồ bơi có tính thẩm mỹ cao, đem lại sự sang trọng; bền bỉ và dễ dàng vệ sinh\nVới đặc tính bề mặt nhẵn bóng dễ vệ sinh; Vân đá tự nhiên, nhiều sắc độ từ trắng tới xanh đen"
+  },
+  {
+    "name": "Gạch Mosaic gốm",
+    "category": "tiling",
+    "brand": "Vinatech",
+    "image": "/assets/mosaic-gom.png",
+    "fit": "contain",
+    "specs": "Gạch mosaic gốm men rạn. Kích thước viên 48x48x6mm, vỉ 300x300mm ",
+    "price": "Liên hệ báo giá",
+    "desc": "Gạch mosaic gốm là sự lựa chọn tinh tế cho hồ bơi gia đình và resort. \nMàu sắc phong phú, sang trọng\nDễ dàng thi công, độ bền cao\n"
   }
 ]
