@@ -88,5 +88,16 @@
     "specs": "Đèn hồ bơi công suất 12-36V Điện áp 12/24V",
     "price": "Liên hệ báo giá",
     "desc": "Đèn hồ bơi Vinatech cung cấp là loại đèn âm nước chuyên dụng cho hồ bơi. Với đặc tính chống nước, chịu hóa chất vô cùng bền bỉ. Sử dụng điện áp thấp an toàn tuyệt đối. Với mẫu mã, màu sắc đa dạng, phù hợp với nhiều nhu cầu sử dụng ngoài công năng thắp sáng hồ bơi."
+  },
+  {
+    "name": "Bộ vệ sinh hồ bơi",
+    "category": "accessory",
+    "brand": "PSP",
+    "image": "/assets/bo-ve-sinh-ho-boi.png",
+    "fit": "contain",
+    "specs": "Chất liệu nhựa ABS, Hợp kim nhôm",
+    "price": "Liên hệ báo giá",
+    "desc": "Bộ thiết bị/dụng cụ vệ sinh hồ bơi là bộ sản phẩm không thể thiếu với bất kỳ hồ bơi nào bên cạnh Bình lọc hồ bơi và Máy bơm hồ bơi. Thiết bị vệ sinh được thiết để kết nối thuận tiện và dễ dàng với mọi hệ thống xử lý nước hồ bơi. Chất liệu nhựa ABS và hợp kim nhôm vô cùng bền bỉ, chịu được hóa chất và tia cực tím từ ánh sáng mặt trời.\nVinatech cung cấp tất cả các thiết bị vệ sinh hồ bơi chuyên dụng, với nhiều mẫu mã phù hợp tất cả kích thước hồ bơi.",
+    "blogId": 3
   }
 ]
