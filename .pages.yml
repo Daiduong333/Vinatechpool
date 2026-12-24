@@ -16,7 +16,7 @@ content:
     fields:
       - { name: id, label: "id", type: number, hidden: true }
       - { name: name, label: "Tên sản phẩm", type: string, required: true }
-      - { name: category, label: "Danh mục", type: select, required: true, options: { values: [{ value: pump, label: "Máy bơm hồ bơi" }, { value: filter, label: "Bình lọc hồ bơi" }, { value: chemical, label: "Hóa chất hồ bơi" }, { value: cleaning, label: "Thiết bị vệ sinh hồ bơi" }, { value: light, label: "Đèn hồ bơi" }, { value: ladder, label: "Thang hồ bơi" }, { value: heater, label: "Máy cấp nhiệt hồ bơi" }, { value: controller, label: "Bảng điều khiển hóa chất hồ bơi" }, { value: salt, label: "Bộ điện phân muối hồ bơi" }, { value: purifier, label: "Máy lọc nước hồ bơi thông minh" }, { value: blower, label: "Máy thổi khí hồ bơi" }, { value: rescue, label: "Thiết bị cứu hộ hồ bơi" }, { value: accessory, label: "Thiết bị phụ trợ hồ bơi" }] } }
+      - { name: category, label: "Danh mục", type: select, required: true, options: { values: [{ value: pump, label: "Máy bơm hồ bơi" }, { value: filter, label: "Bình Lọc Hồ bơi" }, { value: chemical, label: "Hóa chất hồ bơi" }, { value: cleaning, label: "Thiết bị vệ sinh hồ bơi" }, { value: salt, label: "Thiết bị khử trùng hồ bơi" }, { value: accessory, label: "Thiết bị phụ trợ hồ bơi" }, { value: waterproofing, label: "Chống thấm hồ bơi" }, { value: tiling, label: "Vật liệu ốp lát hồ bơi" }, { value: other, label: "Sản phẩm hồ bơi khác" }] } }
       - { name: categoryName, label: "categoryName", type: string, hidden: true }
       - { name: brand, label: "Thương hiệu", type: string }
       - { name: image, label: "Ảnh", type: image }
