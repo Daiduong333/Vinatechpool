@@ -5,7 +5,7 @@
     "category": "guide",
     "tag": "Kỹ thuật & vận hành",
     "date": "25/12/2026",
-    "image": "/assets/projects/pandora-beach-mui-ne-retreat-1.jpg",
+    "image": "/assets/van-hanh-tay-van.png",
     "excerpt": "Hướng dẫn trực quan đường đi của nước qua máy bơm, bình lọc cát, lõi lọc, 6 chế độ tay van đa cổng và hố ga xả bỏ kèm mô hình tương tác.",
     "content": "<p class=\"mb-4\">Hệ thống lọc tuần hoàn hút nước liên tục từ hồ qua <strong>giỏ lọc rác máy bơm</strong>, đẩy qua <strong>bình lọc cát thạch anh / thủy tinh AFM</strong> và trả nước sạch về hồ tạo vòng tuần hoàn khép kín.</p><ul class=\"list-disc pl-5 space-y-1.5 mb-4\"><li><strong>6 chế độ tay van đa cổng:</strong> <code>Filter</code> (lọc hằng ngày), <code>Backwash</code> (rửa ngược khi áp tăng +0.3–0.5 bar), <code>Rinse</code> (rửa xuôi 20–30 giây), <code>Waste</code> (xả bỏ trực tiếp), <code>Recirculate</code> (tuần hoàn) và <code>Closed</code> (đóng khóa van).</li><li><strong>Nguyên tắc an toàn:</strong> Luôn tắt nguồn máy bơm trước khi ấn và xoay tay van.</li></ul>",
     "pillarUrl": "./nguyen-ly-he-thong-loc-ho-boi.html"
