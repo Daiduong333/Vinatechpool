@@ -1,5 +1,30 @@
 [
   {
+    "id": 5,
+    "category": "villa",
+    "categoryName": "Hồ bơi Villa & Nghỉ dưỡng",
+    "title": "Hồ bơi gia đình anh Thịnh - Long Thành",
+    "location": "Long Thành, Đồng Nai",
+    "area": "10 × 3m · Hồ bơi gia đình & thác nước 2 tầng",
+    "tech": "Bê tông liền khối + Gạch Mosaic xanh dương + Sàn gỗ + Thác nước đá chẻ",
+    "image": "/assets/projects/ho-boi-anh-thinh-long-thanh-12-ban-giao.jpg",
+    "gallery": [
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-1-khao-sat.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-2-phoi-canh-3d.png",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-3-dao-dat-lot-day.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-4-xay-gach-dan-thep.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-5-cop-pha.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-6-do-be-tong.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-7-op-mosaic.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-8-lap-thiet-bi.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-9-thac-nuoc.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-10-van-hanh-thac.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-11-chay-thu.jpg",
+      "/assets/projects/ho-boi-anh-thinh-long-thanh-12-ban-giao.jpg"
+    ],
+    "summary": "Công trình hồ bơi gia đình anh Thịnh (10 × 3m) tại Long Thành do Vinatech Pool thực hiện trọn gói từ khảo sát mặt bằng, dựng phối cảnh thiết kế 3D, thi công phần thô bê tông liền khối, ốp gạch Mosaic xanh dương, lắp đặt hệ lọc tuần hoàn và tường thác nước 2 tầng đến vận hành bàn giao."
+  },
+  {
     "id": 1,
     "category": "resort",
     "categoryName": "Hồ bơi Resort & Sinh thái",
