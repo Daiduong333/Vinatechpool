@@ -57,7 +57,7 @@ content:
     fields:
       - { name: id, label: "id", type: number, hidden: true }
       - { name: title, label: "Tiêu đề", type: string, required: true }
-      - { name: category, label: "Chuyên mục", type: select, required: true, options: { values: [{ value: salt, label: "Điện phân muối" }, { value: filter, label: "Bình lọc" }, { value: pump, label: "Máy bơm" }, { value: guide, label: "Kỹ thuật & Vận hành" }] } }
+      - { name: category, label: "Chuyên mục", type: select, required: true, options: { values: [{ value: salt, label: "Khử trùng & Điện phân" }, { value: cleaning, label: "Thiết bị vệ sinh" }, { value: filter, label: "Bình lọc" }, { value: pump, label: "Máy bơm" }, { value: guide, label: "Kỹ thuật & Vận hành" }] } }
       - { name: tag, label: "Nhãn hiển thị", type: string }
       - { name: slug, label: "Đường dẫn (để trống sẽ tự tạo từ tiêu đề)", type: string }
       - { name: date, label: "Ngày đăng (ngày/tháng/năm)", type: string, required: true, pattern: '^\d{2}/\d{2}/\d{4}$' }
