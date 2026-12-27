@@ -916,6 +916,13 @@ body.inner-page textarea:focus-visible {
   object-fit: cover;
 }
 
+.vt-prose .grid img[src$=".svg"],
+.vt-prose .grid img[src*="/assets/products/"] {
+  object-fit: contain;
+  background: #ffffff;
+  border: 1px solid var(--hairline);
+}
+
 .vt-article-cta {
   margin-top: 32px;
   padding: 20px 24px;
