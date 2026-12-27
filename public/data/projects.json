@@ -1,5 +1,27 @@
 [
   {
+    "id": 7,
+    "category": "resort",
+    "categoryName": "Hồ bơi Resort & Sinh thái",
+    "title": "Hồ Bơi Tuấn Anh - Đồng Xoài",
+    "location": "Đồng Xoài, Bình Phước",
+    "area": "Tổ hợp 2 hồ bơi kinh doanh (Hồ chính & Hồ trẻ em)",
+    "tech": "Cải tạo tổng thể + Mosaic + Cầu trượt + Quầy Counter Bar & Sân gạch chống trơn",
+    "image": "/assets/projects/ho-boi-tuan-anh-dong-xoai-3d-toan-canh.jpg",
+    "gallery": [
+      "/assets/projects/ho-boi-tuan-anh-dong-xoai-hien-trang-1.jpg",
+      "/assets/projects/ho-boi-tuan-anh-dong-xoai-hien-trang-2.jpg",
+      "/assets/projects/ho-boi-tuan-anh-dong-xoai-hien-trang-3.jpg",
+      "/assets/projects/ho-boi-tuan-anh-dong-xoai-3d-toan-canh.jpg",
+      "/assets/projects/ho-boi-tuan-anh-dong-xoai-3d-counter-bar.jpg",
+      "/assets/projects/ho-boi-tuan-anh-dong-xoai-3d-ho-chinh.jpg",
+      "/assets/projects/ho-boi-tuan-anh-dong-xoai-3d-khu-vui-choi.jpg",
+      "/assets/projects/ho-boi-tuan-anh-dong-xoai-3d-nha-mat.jpg",
+      "/assets/projects/ho-boi-tuan-anh-dong-xoai-3d-tong-the.png"
+    ],
+    "summary": "Dự án cải tạo, nâng cấp Hồ Bơi Tuấn Anh tại Đồng Xoài do Vinatech Pool thực hiện theo quy trình chuẩn: khảo sát hiện trạng tổ hợp 2 hồ bơi xuống cấp, trao đổi nhu cầu khai thác, lập dự toán, dựng phối cảnh 3D và thi công hoàn thiện."
+  },
+  {
     "id": 6,
     "category": "resort",
     "categoryName": "Hồ bơi Resort & Sinh thái",
@@ -11,8 +33,6 @@
     "gallery": [
       "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-hien-trang-3.jpg",
       "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-hien-trang-4.jpg",
-      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-bar.png",
-      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-ho.png",
       "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-toan-canh.jpg",
       "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-quay-bar.jpg",
       "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-choi-la.jpg",
