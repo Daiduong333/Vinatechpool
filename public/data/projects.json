@@ -1,5 +1,28 @@
 [
   {
+    "id": 6,
+    "category": "resort",
+    "categoryName": "Hồ bơi Resort & Sinh thái",
+    "title": "Cải tạo hồ bơi chị Thắm - Đồng Xoài (300m²)",
+    "location": "Đồng Xoài, Bình Phước",
+    "area": "300 m² · Cải tạo & nâng cấp tổng thể",
+    "tech": "Khảo sát hiện trạng + Phối cảnh 3D + Chống thấm + Gạch Mosaic + Quầy bar & Chòi lá",
+    "image": "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-toan-canh.jpg",
+    "gallery": [
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-hien-trang-3.jpg",
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-hien-trang-4.jpg",
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-bar.png",
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-ho.png",
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-toan-canh.jpg",
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-quay-bar.jpg",
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-choi-la.jpg",
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-khu-tre-em.jpg",
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-ghe-nam.jpg",
+      "/assets/projects/cai-tao-ho-boi-chi-tham-dong-xoai-3d-tu-tren.jpg"
+    ],
+    "summary": "Dự án cải tạo, sửa chữa hồ bơi diện tích 300 m² của chủ đầu tư chị Thắm tại Đồng Xoài do Vinatech Pool thực hiện theo quy trình chuẩn: khảo sát hiện trạng, thu thập nhu cầu, lập phương án & dự toán, dựng bản vẽ – phối cảnh 3D và thi công hoàn thiện."
+  },
+  {
     "id": 5,
     "category": "villa",
     "categoryName": "Hồ bơi Villa & Nghỉ dưỡng",
