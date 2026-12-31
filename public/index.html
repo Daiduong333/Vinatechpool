@@ -1920,6 +1920,19 @@
             renderProjectGallery();
             renderBlogs();
             calculatePoolCost();
+
+            const centerFeaturedService = () => {
+                const rail = document.querySelector('.services-grid');
+                const featured = document.getElementById('thi-cong-tron-goi');
+                if (!rail || !featured || rail.scrollWidth <= rail.clientWidth) return;
+                const railRect = rail.getBoundingClientRect();
+                const cardRect = featured.getBoundingClientRect();
+                rail.scrollLeft += (cardRect.left - railRect.left) - (railRect.width - cardRect.width) / 2;
+            };
+            requestAnimationFrame(centerFeaturedService);
+            matchMedia('(max-width: 720px)').addEventListener('change', (e) => {
+                if (e.matches) requestAnimationFrame(centerFeaturedService);
+            });
         });
     </script>
 </body>

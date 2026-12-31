@@ -3265,11 +3265,17 @@ input[type="range"]::-moz-range-thumb {
     display: none;
   }
 
+  .services-grid {
+    padding: 2px max(16px, calc(50% - min(40vw, 156px))) 8px;
+    scroll-padding-inline: 0;
+  }
+
   .service-card {
-    flex: 0 0 84vw;
-    max-width: 320px;
+    flex: 0 0 80vw;
+    max-width: 312px;
     min-height: 290px;
-    scroll-snap-align: start;
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
   }
 
   .service-top {
