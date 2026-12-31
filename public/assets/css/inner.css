@@ -1,32 +1,32 @@
 /* ==========================================================================
-   VINATECH POOL — Shared Inner Pages & Articles Design System (Unslop)
+   VINATECH POOL — Shared Inner Pages & Articles Design System (Sky Mist)
    Unifies /bai-viet/, technical guides, product specs & legal pages with home.css
-   Warm limestone (#f7f5f0) + dark architectural ink (#141a1e) + pool teal (#0e5a78)
+   Airy sky-blue (#f1f7fc) + serene ocean blue (#2478b5) + deep blue (#164468)
    ========================================================================== */
 
 :root {
-  --bg: #f7f5f0;
+  --bg: #f1f7fc;
   --surface: #ffffff;
-  --surface-subtle: #efece6;
-  --surface-well: #f3f0ea;
-  --surface-dark: #141a1e;
-  --surface-dark-raised: #1d252b;
+  --surface-subtle: #e4eff8;
+  --surface-well: #e9f3fb;
+  --surface-dark: #164468;
+  --surface-dark-raised: #1d5580;
 
-  --ink-primary: #1c1917;
-  --ink-secondary: #57534e;
-  --ink-muted: #6b655e;
-  --ink-on-dark: #f4f2ed;
-  --ink-on-dark-secondary: #c2bdb5;
-  --ink-on-dark-muted: #a09b92;
+  --ink-primary: #102436;
+  --ink-secondary: #435c73;
+  --ink-muted: #5c758c;
+  --ink-on-dark: #f4f9fd;
+  --ink-on-dark-secondary: #d2e4f3;
+  --ink-on-dark-muted: #a6c4dd;
 
-  --hairline: rgba(28, 25, 23, 0.09);
-  --hairline-strong: rgba(28, 25, 23, 0.16);
-  --hairline-dark: rgba(244, 242, 237, 0.12);
+  --hairline: rgba(16, 48, 78, 0.10);
+  --hairline-strong: rgba(16, 48, 78, 0.18);
+  --hairline-dark: rgba(244, 249, 253, 0.18);
 
-  --accent: #0e5a78;
-  --accent-hover: #0a465e;
-  --accent-soft: rgba(14, 90, 120, 0.08);
-  --accent-on-dark: #7dd3fc;
+  --accent: #2478b5;
+  --accent-hover: #1b6093;
+  --accent-soft: rgba(36, 120, 181, 0.10);
+  --accent-on-dark: #a6dcff;
 
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-heading: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -183,7 +183,7 @@ body.inner-page textarea:focus-visible {
   top: 0;
   z-index: 40;
   height: var(--header-h);
-  background-color: rgba(247, 245, 240, 0.94);
+  background-color: rgba(241, 247, 252, 0.94);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--hairline);
 }
@@ -365,10 +365,10 @@ body.inner-page textarea:focus-visible {
 }
 
 /* ==========================================================================
-   UNIFIED FOOTER (Matches home.css #141a1e)
+   UNIFIED FOOTER (Matches home.css Sky Mist deep ocean blue)
    ========================================================================== */
 .site-footer {
-  background-color: var(--surface-dark);
+  background: linear-gradient(180deg, #164468 0%, #113552 100%);
   color: var(--ink-on-dark-secondary);
   padding: 64px 0 36px;
 }
@@ -1112,7 +1112,7 @@ body.inner-page main article > div:first-child span.bg-sky-100 {
 body.inner-page main article > div:first-child span.bg-ocean-600 {
   color: var(--accent) !important;
   background: var(--accent-soft) !important;
-  border-color: rgba(14, 90, 120, 0.18) !important;
+  border-color: rgba(36, 120, 181, 0.22) !important;
 }
 
 body.inner-page main .text-ocean-600,
