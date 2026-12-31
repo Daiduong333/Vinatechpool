@@ -467,7 +467,7 @@ select:focus-visible,
 .hero {
   position: relative;
   background-color: #dbeaf4;
-  overflow: hidden;
+  overflow: clip;
 }
 
 .hero-stage {
@@ -478,11 +478,13 @@ select:focus-visible,
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  view-timeline-name: --hero-stage;
+  view-timeline-axis: block;
 }
 
 .hero-media {
   position: absolute;
-  inset: 0;
+  inset: -10% 0;
   overflow: hidden;
 }
 
@@ -493,6 +495,60 @@ select:focus-visible,
   object-fit: cover;
   object-position: center 62%;
   filter: brightness(1.05) saturate(1.14) contrast(1.03);
+  transform: scale(1.04);
+  transform-origin: center 55%;
+}
+
+@keyframes heroAutoBreath {
+  0% {
+    transform: scale(1.04) translate3d(-1.4%, -0.9%, 0);
+  }
+  100% {
+    transform: scale(1.12) translate3d(1.4%, 0.9%, 0);
+  }
+}
+
+@keyframes heroScrollMedia {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 18%, 0);
+  }
+}
+
+@keyframes heroScrollTop {
+  from {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+  to {
+    transform: translate3d(0, -28px, 0);
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-media img {
+    animation: heroAutoBreath 14s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+
+  @supports ((animation-timeline: view()) and (animation-range: entry)) {
+    .hero-media {
+      animation: heroScrollMedia linear both;
+      animation-timeline: --hero-stage;
+      animation-range: exit-crossing 0% exit 100%;
+      will-change: transform;
+    }
+
+    .hero-top {
+      animation: heroScrollTop linear both;
+      animation-timeline: --hero-stage;
+      animation-range: exit-crossing 0% exit 85%;
+      will-change: transform, opacity;
+    }
+  }
 }
 
 .hero-top {
@@ -2251,7 +2307,7 @@ input[type="range"]::-moz-range-thumb {
 }
 
 .modal-dialog--wide {
-  max-width: 780px;
+  max-width: 880px;
   padding: 0;
 }
 
@@ -2487,6 +2543,352 @@ input[type="range"]::-moz-range-thumb {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
+}
+
+/* Story-Swipe Project Album (openProjectDetail) */
+.story-card {
+  margin: -24px -28px -28px;
+  background: var(--surface);
+}
+
+.story-stage {
+  position: relative;
+  background: var(--surface-dark);
+}
+
+.story-progress {
+  position: absolute;
+  inset: 12px 58px auto 14px;
+  z-index: 4;
+  display: flex;
+  gap: 4px;
+}
+
+.story-seg {
+  flex: 1 1 0;
+  height: 3.5px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.36);
+  cursor: pointer;
+  transition: background-color var(--t-fast) var(--ease);
+}
+
+.story-seg.is-done {
+  background: #ffffff;
+}
+
+.story-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.story-track::-webkit-scrollbar {
+  display: none;
+}
+
+.story-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  height: 430px;
+  cursor: zoom-in;
+  position: relative;
+  background: var(--surface-dark);
+}
+
+.story-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.story-arrows {
+  position: absolute;
+  inset: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.story-nav {
+  pointer-events: auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  background: rgba(16, 42, 66, 0.58);
+  color: #ffffff;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: background-color var(--t-fast) var(--ease), border-color var(--t-fast) var(--ease);
+}
+
+.story-nav:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.story-counter {
+  position: absolute;
+  right: 14px;
+  bottom: 24px;
+  z-index: 3;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(16, 42, 66, 0.72);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+.story-sheet {
+  position: relative;
+  z-index: 4;
+  margin-top: -14px;
+  padding: 14px 26px 26px;
+  background: var(--surface);
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+.story-handle {
+  width: 38px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--hairline-strong);
+  margin: 0 auto 12px;
+}
+
+.story-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 14px;
+}
+
+.story-pill {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.story-summary {
+  margin: 0 0 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+.story-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Editorial Magazine Lookbook Gallery (openGalleryModal) */
+.lookbook-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.lookbook-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--hairline);
+}
+
+.lookbook-group-title {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.lookbook-group-meta {
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+.lookbook-story-btn {
+  border: 0;
+  background: transparent;
+  padding: 4px 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.lookbook-story-btn:hover {
+  text-decoration: underline;
+}
+
+.lookbook-masonry {
+  columns: 3 190px;
+  column-gap: 10px;
+}
+
+.lookbook-mitem {
+  width: 100%;
+  break-inside: avoid;
+  margin-block-end: 10px;
+  border-radius: var(--radius-control);
+  overflow: hidden;
+  border: 1px solid var(--hairline);
+  background: var(--surface-well);
+  padding: 0;
+  display: block;
+  cursor: zoom-in;
+}
+
+.lookbook-mitem img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: cover;
+  transition: transform 240ms var(--ease);
+}
+
+.lookbook-mitem:hover img {
+  transform: scale(1.03);
+}
+
+@supports (grid-template-rows: masonry) {
+  .lookbook-masonry {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    grid-template-rows: masonry;
+    gap: 10px;
+    columns: unset;
+  }
+
+  .lookbook-mitem {
+    margin-block-end: 0;
+  }
+}
+
+.lookbook-hero {
+  position: relative;
+  height: 270px;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background: var(--surface-dark);
+}
+
+.lookbook-hero img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lookbook-hero-cap {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(16, 46, 72, 0.78), transparent);
+  color: #ffffff;
+}
+
+.lookbook-hero-eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-on-dark);
+}
+
+.lookbook-hero-title {
+  margin: 4px 0 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.lookbook-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--radius-control);
+  background: var(--surface-well);
+  border: 1px solid var(--hairline);
+}
+
+.lookbook-bar-info {
+  font-size: 13px;
+  color: var(--ink-secondary);
+  max-width: 520px;
+}
+
+.lookbook-bar-info strong {
+  color: var(--ink-primary);
+}
+
+.lookbook-bar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.lookbook-bento {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.lookbook-tile {
+  border-radius: var(--radius-control);
+  overflow: hidden;
+  border: 1px solid var(--hairline);
+  background: var(--surface-well);
+  padding: 0;
+  aspect-ratio: 4 / 3;
+  cursor: zoom-in;
+}
+
+.lookbook-tile.is-wide {
+  grid-column: span 2;
+  aspect-ratio: 16 / 9;
+}
+
+.lookbook-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 240ms var(--ease);
+}
+
+.lookbook-tile:hover img {
+  transform: scale(1.03);
 }
 
 .lightbox-stage {
@@ -3151,6 +3553,48 @@ input[type="range"]::-moz-range-thumb {
   .detail-info-grid,
   .success-actions {
     grid-template-columns: 1fr;
+  }
+
+  .detail-modal-inner {
+    padding: 18px 16px 20px;
+  }
+
+  .story-card {
+    margin: -18px -16px -20px;
+  }
+
+  .story-slide {
+    height: 310px;
+  }
+
+  .story-sheet {
+    padding: 12px 16px 20px;
+  }
+
+  .story-actions .btn {
+    width: 100%;
+  }
+
+  .lookbook-hero {
+    height: 200px;
+  }
+
+  .lookbook-hero-title {
+    font-size: 17px;
+  }
+
+  .lookbook-masonry {
+    columns: 2;
+    column-gap: 8px;
+  }
+
+  .lookbook-mitem {
+    margin-block-end: 8px;
+  }
+
+  .lookbook-bento {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
   }
 
   .mobile-dock {

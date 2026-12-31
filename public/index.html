@@ -1144,32 +1144,92 @@
 
         function openGalleryModal(projectFilter = 'all') {
             currentLightboxIndex = -1;
-            const titles = [...new Set(allProjectPhotos.map(p => p.projectTitle))];
-            const list = projectFilter === 'all' ? allProjectPhotos : allProjectPhotos.filter(p => p.projectTitle === projectFilter);
+            activeStoryControl = null;
+            const photoIdxBySrc = new Map(allProjectPhotos.map(p => [p.src, p.index]));
             const filtersHtml = [
                 `<button type="button" data-gfilter="all" class="filter-tab${projectFilter === 'all' ? ' active' : ''}">Tất cả (${allProjectPhotos.length})</button>`,
-                ...titles.map(t => {
-                    const cnt = allProjectPhotos.filter(p => p.projectTitle === t).length;
-                    return `<button type="button" data-gfilter="${t.replace(/"/g, '&quot;')}" class="filter-tab${projectFilter === t ? ' active' : ''}">${t} (${cnt})</button>`;
+                ...projectsData.map(proj => {
+                    const cnt = (proj.gallery || []).length;
+                    const shortTitle = proj.title.split(' - ')[0];
+                    return `<button type="button" data-gfilter="${proj.id}" class="filter-tab${String(projectFilter) === String(proj.id) ? ' active' : ''}">${shortTitle} (${cnt})</button>`;
                 })
             ].join('');
 
+            let bodyHtml = '';
+            if (projectFilter === 'all') {
+                bodyHtml = projectsData.map(proj => {
+                    const photos = proj.gallery || [proj.image];
+                    return `
+                        <section class="lookbook-group">
+                            <div class="lookbook-group-head">
+                                <div>
+                                    <h4 class="lookbook-group-title">${proj.title}</h4>
+                                    <span class="lookbook-group-meta">${proj.location} · ${photos.length} ảnh</span>
+                                </div>
+                                <button type="button" class="lookbook-story-btn" data-open-story="${proj.id}">Xem Story →</button>
+                            </div>
+                            <div class="lookbook-masonry">
+                                ${photos.map((src, i) => {
+                                    const gIdx = photoIdxBySrc.get(src) ?? 0;
+                                    return `
+                                        <button type="button" onclick="openGalleryLightbox(${gIdx})" class="lookbook-mitem">
+                                            <img src="${src}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${proj.title} - ảnh ${i + 1}">
+                                        </button>
+                                    `;
+                                }).join('')}
+                            </div>
+                        </section>
+                    `;
+                }).join('');
+            } else {
+                const proj = projectsData.find(p => String(p.id) === String(projectFilter)) || projectsData[0];
+                const photos = proj.gallery || [proj.image];
+                bodyHtml = `
+                    <div class="lookbook-hero">
+                        <img src="${proj.image}" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${proj.title}">
+                        <div class="lookbook-hero-cap">
+                            <span class="lookbook-hero-eyebrow">${proj.categoryName} · ${proj.location}</span>
+                            <h4 class="lookbook-hero-title">${proj.title}</h4>
+                        </div>
+                    </div>
+                    <div class="lookbook-bar">
+                        <div class="lookbook-bar-info"><strong>${proj.area}</strong> · ${proj.tech}</div>
+                        <div class="lookbook-bar-actions">
+                            <button type="button" class="btn btn-secondary btn-sm" data-open-story="${proj.id}">Xem Story</button>
+                            <button type="button" class="btn btn-primary btn-sm" data-lookbook-quote="${proj.title.replace(/"/g, '&quot;')}">Tư vấn mẫu này</button>
+                        </div>
+                    </div>
+                    <div class="lookbook-bento">
+                        ${photos.map((src, i) => {
+                            const gIdx = photoIdxBySrc.get(src) ?? 0;
+                            return `
+                                <button type="button" onclick="openGalleryLightbox(${gIdx})" class="lookbook-tile${i % 5 === 0 ? ' is-wide' : ''}">
+                                    <img src="${src}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${proj.title} - ảnh ${i + 1}">
+                                </button>
+                            `;
+                        }).join('')}
+                    </div>
+                `;
+            }
+
             document.getElementById('detailModalContent').innerHTML = `
-                <div class="detail-meta">Thư viện công trình thực tế · ${list.length} ảnh</div>
+                <div class="detail-meta">Lookbook công trình thực tế · ${allProjectPhotos.length} ảnh</div>
                 <h3 class="modal-title">Hồ sơ ảnh thi công VINATECH POOL</h3>
                 <div class="gallery-modal-filters">${filtersHtml}</div>
-                <div class="gallery-modal-grid">
-                    ${list.map(photo => `
-                        <button type="button" onclick="openGalleryLightbox(${photo.index})" class="gallery-item">
-                            <img src="${photo.src}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${photo.label}">
-                            <span class="gallery-caption">${photo.projectTitle}</span>
-                        </button>
-                    `).join('')}
-                </div>
+                <div class="lookbook-wrap">${bodyHtml}</div>
             `;
 
             document.querySelectorAll('#detailModalContent [data-gfilter]').forEach(btn => {
                 btn.addEventListener('click', () => openGalleryModal(btn.dataset.gfilter));
+            });
+            document.querySelectorAll('#detailModalContent [data-open-story]').forEach(btn => {
+                btn.addEventListener('click', () => openProjectDetail(Number(btn.dataset.openStory)));
+            });
+            document.querySelectorAll('#detailModalContent [data-lookbook-quote]').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    closeModal('detailModal');
+                    openQuoteModal('Tư vấn mẫu hồ bơi tương tự: ' + btn.dataset.lookbookQuote);
+                });
             });
             showDetailModal();
         }
@@ -1297,6 +1357,7 @@
         });
 
         function openGalleryLightbox(index) {
+            activeStoryControl = null;
             currentLightboxIndex = (index + allProjectPhotos.length) % allProjectPhotos.length;
             const photo = allProjectPhotos[currentLightboxIndex];
             document.getElementById('detailModalContent').innerHTML = `
@@ -1307,7 +1368,10 @@
                 </div>
                 <div class="lightbox-nav">
                     <button type="button" onclick="openGalleryLightbox(${currentLightboxIndex - 1})" class="btn btn-secondary btn-sm">← Ảnh trước</button>
-                    <button type="button" id="lightboxQuoteBtn" class="btn btn-primary btn-sm">Tư vấn mẫu này</button>
+                    <div style="display:flex; flex-wrap:wrap; gap:8px">
+                        <button type="button" onclick="openGalleryModal('all')" class="btn btn-secondary btn-sm">Lookbook</button>
+                        <button type="button" id="lightboxQuoteBtn" class="btn btn-primary btn-sm">Tư vấn mẫu này</button>
+                    </div>
                     <button type="button" onclick="openGalleryLightbox(${currentLightboxIndex + 1})" class="btn btn-secondary btn-sm">Ảnh sau →</button>
                 </div>
             `;
@@ -1628,52 +1692,102 @@
             showDetailModal();
         }
 
+        let activeStoryControl = null;
+
         function openProjectDetail(id) {
             currentLightboxIndex = -1;
             const proj = projectsData.find(p => p.id === id);
             if (!proj) return;
             const gallery = proj.gallery || [proj.image];
-            const thumbsHtml = gallery.map((imgSrc, idx) => `
-                <button type="button" data-img-src="${imgSrc}" class="detail-thumb-btn${idx === 0 ? ' is-active' : ''}">
-                    <img src="${imgSrc}" loading="lazy" alt="${proj.title} - ảnh ${idx + 1}">
-                </button>
-            `).join('');
+            let activeIdx = 0;
 
             document.getElementById('detailModalContent').innerHTML = `
-                <div class="detail-meta">${proj.categoryName} · ${gallery.length} ảnh</div>
-                <h3 class="modal-title">${proj.title}</h3>
-                <p class="modal-sub" style="margin-bottom:12px">${proj.location}</p>
-                <div id="projectMainPreviewWrap" style="cursor:zoom-in" title="Bấm để phóng to toàn màn hình">
-                    <img id="projectMainPreview" src="${proj.image}" alt="${proj.title}" class="detail-img detail-img--cover" style="margin-top:0">
-                </div>
-                <div class="detail-thumbs">${thumbsHtml}</div>
-                <div class="detail-info-grid">
-                    <div>
-                        <span class="detail-info-label">Quy mô công trình</span>
-                        <span>${proj.area}</span>
+                <div class="story-card">
+                    <div class="story-stage">
+                        <div class="story-progress" role="tablist" aria-label="Tiến độ ảnh công trình">
+                            ${gallery.map((_, idx) => `<button type="button" class="story-seg${idx === 0 ? ' is-done' : ''}" data-story-idx="${idx}" aria-label="Ảnh ${idx + 1}"></button>`).join('')}
+                        </div>
+                        <div class="story-track" id="storyTrack">
+                            ${gallery.map((imgSrc, idx) => `
+                                <div class="story-slide" data-slide-src="${imgSrc}" title="Bấm để phóng to">
+                                    <img src="${imgSrc}" loading="${idx < 2 ? 'eager' : 'lazy'}" decoding="async" onerror="this.onerror=null;this.src=PLACEHOLDER_IMG" alt="${proj.title} - ảnh ${idx + 1}">
+                                </div>
+                            `).join('')}
+                        </div>
+                        ${gallery.length > 1 ? `
+                            <div class="story-arrows">
+                                <button type="button" class="story-nav" id="storyPrev" aria-label="Ảnh trước">‹</button>
+                                <button type="button" class="story-nav" id="storyNext" aria-label="Ảnh sau">›</button>
+                            </div>
+                        ` : ''}
+                        <span class="story-counter" id="storyCounter">1 / ${gallery.length} · Vuốt ngang hoặc bấm phóng to</span>
                     </div>
-                    <div>
-                        <span class="detail-info-label">Công nghệ áp dụng</span>
-                        <span>${proj.tech}</span>
+                    <div class="story-sheet">
+                        <div class="story-handle" aria-hidden="true"></div>
+                        <div class="detail-meta">${proj.categoryName} · ${proj.location}</div>
+                        <h3 class="modal-title" style="padding-right:0">${proj.title}</h3>
+                        <div class="story-pills">
+                            <span class="story-pill">${proj.area}</span>
+                            <span class="story-pill">${proj.tech}</span>
+                            <span class="story-pill">${gallery.length} ảnh thực tế</span>
+                        </div>
+                        <p class="story-summary">${proj.summary}</p>
+                        <div class="story-actions">
+                            <button type="button" id="detailQuoteBtn" class="btn btn-primary" style="flex:1 1 220px">Tư vấn thiết kế công trình tương tự</button>
+                            <button type="button" id="storyToLookbookBtn" class="btn btn-secondary">Xem Lookbook</button>
+                        </div>
                     </div>
                 </div>
-                <p style="font-size:14px; color:var(--ink-secondary); margin:0 0 20px">${proj.summary}</p>
-                <button type="button" id="detailQuoteBtn" class="btn btn-primary" style="width:100%">Tư vấn thiết kế công trình tương tự</button>
             `;
 
-            const mainPreview = document.getElementById('projectMainPreview');
-            document.querySelectorAll('.detail-thumb-btn').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    mainPreview.src = btn.dataset.imgSrc;
-                    document.querySelectorAll('.detail-thumb-btn').forEach(b => b.classList.remove('is-active'));
-                    btn.classList.add('is-active');
+            const track = document.getElementById('storyTrack');
+            const counter = document.getElementById('storyCounter');
+            const segs = Array.from(document.querySelectorAll('.story-seg'));
+
+            function syncIndicator(idx) {
+                activeIdx = Math.max(0, Math.min(gallery.length - 1, idx));
+                segs.forEach((s, i) => s.classList.toggle('is-done', i <= activeIdx));
+                if (counter) counter.textContent = `${activeIdx + 1} / ${gallery.length} · Vuốt ngang hoặc bấm phóng to`;
+            }
+
+            function goTo(idx) {
+                const next = (idx + gallery.length) % gallery.length;
+                syncIndicator(next);
+                track.scrollTo({ left: next * track.clientWidth, behavior: 'smooth' });
+            }
+
+            activeStoryControl = {
+                prev: () => goTo(activeIdx - 1),
+                next: () => goTo(activeIdx + 1)
+            };
+
+            const prevBtn = document.getElementById('storyPrev');
+            const nextBtn = document.getElementById('storyNext');
+            if (prevBtn) prevBtn.addEventListener('click', () => goTo(activeIdx - 1));
+            if (nextBtn) nextBtn.addEventListener('click', () => goTo(activeIdx + 1));
+
+            segs.forEach(seg => {
+                seg.addEventListener('click', () => goTo(Number(seg.dataset.storyIdx)));
+            });
+
+            let scrollTimer;
+            track.addEventListener('scroll', () => {
+                clearTimeout(scrollTimer);
+                scrollTimer = setTimeout(() => {
+                    if (!track.clientWidth) return;
+                    const idx = Math.round(track.scrollLeft / track.clientWidth);
+                    if (idx !== activeIdx) syncIndicator(idx);
+                }, 70);
+            }, { passive: true });
+
+            document.querySelectorAll('.story-slide').forEach(slide => {
+                slide.addEventListener('click', () => {
+                    const foundIdx = allProjectPhotos.findIndex(p => p.src === slide.dataset.slideSrc);
+                    if (foundIdx >= 0) openGalleryLightbox(foundIdx);
                 });
             });
-            document.getElementById('projectMainPreviewWrap').addEventListener('click', () => {
-                const currentSrc = mainPreview.getAttribute('src');
-                const foundIdx = allProjectPhotos.findIndex(p => p.src === currentSrc);
-                if (foundIdx >= 0) openGalleryLightbox(foundIdx);
-            });
+
+            document.getElementById('storyToLookbookBtn').addEventListener('click', () => openGalleryModal(proj.id));
             document.getElementById('detailQuoteBtn').addEventListener('click', () => {
                 closeModal('detailModal');
                 openQuoteModal('Tư vấn mẫu hồ bơi tương tự: ' + proj.title);
@@ -1734,6 +1848,7 @@
         window.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 currentLightboxIndex = -1;
+                activeStoryControl = null;
                 closeModal('quoteModal');
                 closeModal('detailModal');
                 closeMobileMenu();
@@ -1742,6 +1857,9 @@
             if (detailModalOpen && currentLightboxIndex >= 0) {
                 if (e.key === 'ArrowLeft') openGalleryLightbox(currentLightboxIndex - 1);
                 if (e.key === 'ArrowRight') openGalleryLightbox(currentLightboxIndex + 1);
+            } else if (detailModalOpen && activeStoryControl) {
+                if (e.key === 'ArrowLeft') activeStoryControl.prev();
+                if (e.key === 'ArrowRight') activeStoryControl.next();
             }
         });
 
