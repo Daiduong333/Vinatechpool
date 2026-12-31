@@ -140,5 +140,85 @@
     "specs": "Cảm biến Clo tự do - Cảm biến pH - Tự động châm hóa chất",
     "price": "Liên hệ báo giá",
     "desc": "HYDROSMART™ (MD4000) là hệ thống quản lý nước hồ bơi thông minh của Minder Water Industries, ứng dụng công nghệ phân tích nước công nghiệp để giám sát liên tục pH, Clo tự do và nhiệt độ theo thời gian thực.\nVận hành thân thiện: Giao diện trực quan, phù hợp cho cả người không chuyên; xác định và hiển thị ngay chỉ số hiện tại có đạt chuẩn chất lượng nước hồ bơi hay không.\nTự động châm hóa chất: Tự động kích hoạt hệ thống định lượng hoặc ghép đôi với bơm định lượng / máy tạo clo MINDER Chlor khi chỉ số nằm ngoài khoảng cài đặt.\nPhần cứng ổn định: Màn hình cảm ứng IPS 7\" có đèn nền LED, sử dụng chipset SAMSUNG cho phản hồi nhạy và mượt.\nĐầu dò công nghiệp chính xác cao: Đọc ổn định ngay cả khi dòng chảy tốc độ cao.\nVinatech cung cấp lắp đặt và Bảo hành chính hãng 1 năm."
+  },
+  {
+    "name": "Ống mềm vệ sinh hồ bơi",
+    "category": "cleaning",
+    "brand": "Emaux",
+    "image": "/assets/ong-mem-ve-sinh-ho-boi.jpg",
+    "fit": "contain",
+    "specs": "Chất liệu nhựa ABS Chiều dài từ 9m-15m-25m-30m",
+    "price": "Liên hệ báo giá",
+    "desc": "Ống mềm hút vệ sinh hồ bơi dùng để kết nối với bàn hút và sào nhôm vệ sinh hồ bơi. Kết nối tiêu chuẩn, tương thích tất cả thiết bị vệ sinh khác. Chiều dài đa dạng từ 9m-30m. Ống mềm vệ sinh hồ bơi do Vinatech cung cấp có các lựa chọn 1 lớp để tiết kiệm chi phí hoặc 2 lớp để tối đa độ bền sử dụng."
+  },
+  {
+    "name": "Sào nhôm hồ bơi",
+    "category": "cleaning",
+    "brand": "SPS",
+    "image": "/assets/sao-nhom-ho-boi.png",
+    "fit": "contain",
+    "specs": "Chất liệu hợp kim nhôm Chiều dài 5m-7m-9m",
+    "price": "Liên hệ báo giá",
+    "desc": "Sao nhôm dùng để liên kết với các thiết bị vệ sinh và cứu hộ hồ bơi như: Vợt rác, bàn hút vệ sinh, bàn chải, móc cứu hộ. Sào nhôm có khớp kết nối để dễ dàng tháo lắp với các thiết bị vệ sinh hồ bơi tiêu chuẩn. Hợp kim nhôm bền bỉ, chịu hóa chất và thời tiết thay đổi. Thiết kế thay đổi chiều dài linh hoạt bằng khóa xoay thông minh giúp dễ dàng sử dụng với mọi kích thước hồ bơi."
+  },
+  {
+    "name": "Bàn hút vệ sinh hồ bơi 8 bánh xe",
+    "category": "cleaning",
+    "brand": "SPS",
+    "image": "/assets/ban-hut-day-ho-boi-8-banh-can-inox.jpg",
+    "fit": "contain",
+    "specs": "Chất liệu nhựa/hợp kim và inox. Chiều rộng 33cm",
+    "price": "Liên hệ báo giá",
+    "desc": "Bàn hút vệ sinh 8 bánh xe được cấu thành từ nhựa ABS và hợp kim bền bỉ. Thiết kế 8 bánh xe thông minh giúp việc hút vệ sinh, xử lý nước hồ bơi thuận tiện và nhanh chóng."
+  },
+  {
+    "name": "Bàn hút vệ sinh hồ bơi nhôm",
+    "category": "cleaning",
+    "brand": "SPS",
+    "image": "/assets/ban-hut-vs-nhom-33cm.jpg",
+    "fit": "contain",
+    "specs": "Hợp kim nhôm 4 bánh xe Rộng 33-45cm",
+    "price": "Liên hệ báo giá",
+    "desc": "Bàn hút vệ sinh hồ bơi chất liệu hợp kim nhôm cao cấp. Độ bền cao và vận hành dễ dàng"
+  },
+  {
+    "name": "Bàn chải vệ sinh hồ bơi",
+    "category": "cleaning",
+    "brand": "SPS",
+    "image": "/assets/ban-chai-ve-sinh-ho-boi.png",
+    "fit": "contain",
+    "specs": "Chất liệu nhựa dẻo",
+    "price": "Liên hệ báo giá",
+    "desc": "Bàn chải vệ sinh hồ bơi dùng để cọ rửa hồ bơi, kết hợp với sào nhôm vệ sinh hồ bơi giúp làm sạch mọi góc cạnh hồ bơi"
+  },
+  {
+    "name": "Thang hồ bơi Inox",
+    "category": "accessory",
+    "brand": "SPS",
+    "image": "/assets/thang-ho-boi.png",
+    "fit": "contain",
+    "specs": "Thang hồ bơi Inox 2 bậc; 3 bậc; 4 bậc",
+    "price": "Liên hệ báo giá",
+    "desc": "Thang hồ bơi inox có nhiều lựa chọn số bậc thang, phù hợp với nhiều chiều sâu hồ bơi. Thang hồ bơi được sản xuất bằng chất liệu inox 304 hoặc 316 cao cấp giúp chịu hóa chất, bền bỉ sử dụng."
+  },
+  {
+    "name": "Van 6 chức năng bình lọc",
+    "category": "other",
+    "brand": "Minder",
+    "image": "/assets/6-way-valve.jpg",
+    "fit": "contain",
+    "specs": "Van 6 chức năng kết nối ống 1.5\" - 2.0\"",
+    "price": "Liên hệ báo giá",
+    "desc": "Van 6 chức năng giúp điều hướng dòng nước hồ bơi qua bình lọc. Van thiết kế thông minh giúp vận hành hồ bơi đơn giản, tiết kiệm công sức.\nXem bài Nguyên Lý Hệ Thống Lọc Hồ Bơi & Tay Van 6 Chức Năng để tìm hiểu kỹ hơn về nguyên lý hoạt động của tay van 6 chức năng"
+  },
+  {
+    "name": "Vợt rác hồ bơi",
+    "category": "cleaning",
+    "brand": "SPS",
+    "image": "/assets/vot-rac-ho-boi.png",
+    "fit": "contain",
+    "specs": "Chất liệu nhựa ABS",
+    "price": "Liên hệ báo giá",
+    "desc": "Vợt rác kết hợp sào nhôm để vớt rác; lá cây trôi nổi trong hồ bơi. xử lý các loại rác lớn mà hệ thống lọc chưa xử lý được. giúp giảm tải cho hệ lọc "
   }
 ]
