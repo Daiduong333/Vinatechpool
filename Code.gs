@@ -63,7 +63,15 @@ function doPost(e) {
       return jsonResponse({ success: false, message: 'Vui lòng nhập đầy đủ họ tên và số điện thoại.' });
     }
 
-    const createdAt = Utilities.formatDate(new Date(), 'Asia/Ho_Chi_Minh', 'dd/MM/yyyy HH:mm:ss');
+    if (data.consent !== true) {
+      return jsonResponse({ success: false, message: 'Vui lòng đồng ý xử lý dữ liệu cá nhân trước khi gửi.' });
+    }
+
+    const now = new Date();
+    const createdAt = Utilities.formatDate(now, 'Asia/Ho_Chi_Minh', 'dd/MM/yyyy HH:mm:ss');
+    const consentAt = sanitizeText(data.consentAt, 40) || now.toISOString();
+    const consentVersion = sanitizeText(data.consentVersion, 30) || '2026-12-20';
+    const consentPurpose = sanitizeText(data.consentPurpose, 80) || 'tu_van_bao_gia';
 
     const lead = {
       createdAt,
@@ -71,7 +79,11 @@ function doPost(e) {
       phone,
       subject,
       note,
-      pageUrl
+      pageUrl,
+      consent: true,
+      consentAt,
+      consentVersion,
+      consentPurpose
     };
 
     // Chạy tuần tự từng kênh (lỗi 1 kênh không làm hỏng các kênh khác)
@@ -109,22 +121,36 @@ function doGet() {
 
 // ==================== 1. LƯU VÀO GOOGLE SHEETS ====================
 function saveToGoogleSheet(lead) {
+  const HEADERS = [
+    'Thời gian',
+    'Trạng thái',
+    'Họ và tên',
+    'Số điện thoại / Zalo',
+    'Nhu cầu quan tâm',
+    'Ghi chú / Thông số dự toán',
+    'Nguồn trang',
+    'Đồng ý (PDPD)',
+    'Thời điểm đồng ý',
+    'Phiên bản chính sách',
+    'Mục đích xử lý'
+  ];
+
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   let sheet = ss.getSheetByName(CONFIG.SHEET_NAME);
 
   if (!sheet) {
     sheet = ss.insertSheet(CONFIG.SHEET_NAME);
-    sheet.appendRow([
-      'Thời gian',
-      'Trạng thái',
-      'Họ và tên',
-      'Số điện thoại / Zalo',
-      'Nhu cầu quan tâm',
-      'Ghi chú / Thông số dự toán',
-      'Nguồn trang'
-    ]);
-    sheet.getRange(1, 1, 1, 7).setFontWeight('bold').setBackground('#0284C7').setFontColor('#FFFFFF');
+    sheet.appendRow(HEADERS);
+    sheet.getRange(1, 1, 1, HEADERS.length).setFontWeight('bold').setBackground('#0284C7').setFontColor('#FFFFFF');
     sheet.setFrozenRows(1);
+  } else if (sheet.getLastColumn() < HEADERS.length) {
+    const startCol = sheet.getLastColumn() + 1;
+    const missing = HEADERS.slice(startCol - 1);
+    sheet.getRange(1, startCol, 1, missing.length)
+      .setValues([missing])
+      .setFontWeight('bold')
+      .setBackground('#0284C7')
+      .setFontColor('#FFFFFF');
   }
 
   // Thêm dấu ' trước số điện thoại để Google Sheets giữ nguyên số 0 ở đầu
@@ -135,7 +161,11 @@ function saveToGoogleSheet(lead) {
     "'" + lead.phone,
     lead.subject,
     lead.note,
-    lead.pageUrl
+    lead.pageUrl,
+    lead.consent ? 'Đã đồng ý' : 'Chưa đồng ý',
+    lead.consentAt,
+    lead.consentVersion,
+    lead.consentPurpose
   ]);
 
   return 'saved';
