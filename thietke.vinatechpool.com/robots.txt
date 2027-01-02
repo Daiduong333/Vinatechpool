@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thietke.vinatechpool.com/sitemap.xml

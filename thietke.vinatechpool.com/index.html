@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thiết Kế Hồ Bơi 3D &amp; Hồ Sơ Kỹ Thuật Chuẩn M&amp;E | VINATECH POOL</title>
+  <meta name="description" content="Dịch vụ tư vấn thiết kế hồ bơi 3D, bản vẽ kết cấu thép, sơ đồ đường ống M&amp;E và phong thủy cho biệt thự, sân thượng, resort. Hoàn 100% phí thiết kế khi thi công trọn gói.">
+  <link rel="canonical" href="https://thietke.vinatechpool.com/">
+  <meta name="keywords" content="thiết kế hồ bơi, thiết kế hồ bơi 3D, bản vẽ kết cấu hồ bơi, thiết kế hồ bơi biệt thự, thiết kế hồ bơi vô cực">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thietke.vinatechpool.com/">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="VINATECH POOL">
+  <meta property="og:title" content="Thiết Kế Hồ Bơi 3D &amp; Hồ Sơ Kỹ Thuật Chuẩn M&amp;E | VINATECH POOL">
+  <meta property="og:description" content="Phối cảnh 3D trực quan, bản vẽ kết cấu thép &amp; sơ đồ ống M&amp;E chuẩn thủy lực. Hoàn 100% phí thiết kế khi thi công trọn gói.">
+  <meta property="og:image" content="https://thietke.vinatechpool.com/assets/projects/phoi-canh-3d-1.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/webp" href="./assets/brand/favicon.webp">
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/css/lp.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "name": "Tư vấn thiết kế hồ bơi 3D và hồ sơ kỹ thuật thi công",
+        "provider": {
+          "@type": "HomeAndConstructionBusiness",
+          "name": "VINATECH POOL",
+          "telephone": "+84-934-238-218",
+          "url": "https://vinatechpool.com/"
+        },
+        "areaServed": "VN",
+        "description": "Thiết kế phối cảnh 3D, bản vẽ kết cấu bê tông cốt thép, sơ đồ đường ống M&E và tư vấn phong thủy hồ bơi gia đình, biệt thự, resort."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://vinatechpool.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Thiết kế hồ bơi", "item": "https://thietke.vinatechpool.com/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Chi phí thiết kế hồ bơi bao nhiêu và có được miễn phí không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Phí thiết kế hồ sơ kỹ thuật đầy đủ từ 150.000 – 250.000 đ/m². Nếu chọn VINATECH POOL thi công trọn gói, quý khách được hoàn/miễn phí 100% chi phí thiết kế."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bộ hồ sơ thiết kế hồ bơi bàn giao gồm những gì?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Gồm phối cảnh 3D ngày/đêm, bản vẽ kiến trúc, kết cấu thép 2 lớp, sơ đồ đi ống M&E phòng máy và bảng bóc tách khối lượng BOQ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Thời gian hoàn thành bản vẽ thiết kế mất bao lâu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Từ 3 – 5 ngày làm việc cho phương án 3D Concept và 5 – 7 ngày cho trọn bộ hồ sơ kỹ thuật thi công."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Bỏ qua đến nội dung chính</a>
+
+  <!-- Minimal Conversion Header -->
+  <header class="lp-header">
+    <div class="container lp-header-inner">
+      <a href="https://vinatechpool.com/" class="lp-brand" aria-label="VINATECH POOL - Trang chủ">
+        <img src="./assets/brand/logo-vinatech.png" alt="VINATECH POOL" width="136" height="34">
+        <span class="lp-brand-tag">Tư vấn &amp; Thiết kế hồ bơi 3D</span>
+      </a>
+      <div class="lp-header-actions">
+        <a href="tel:0934238218" class="lp-hotline tabular" aria-label="Gọi hotline 0934 238 218">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          0934.238.218
+        </a>
+        <a href="https://zalo.me/0934238218" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Zalo</a>
+        <a href="#dang-ky-tu-van" class="btn btn-primary btn-sm">Nhận mẫu 3D</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="lp-hero" aria-label="Thiết kế hồ bơi 3D">
+      <div class="container">
+        <nav class="lp-breadcrumb" aria-label="Breadcrumb">
+          <a href="https://vinatechpool.com/">Trang chủ</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Thiết kế hồ bơi</span>
+        </nav>
+
+        <div class="lp-hero-grid">
+          <div>
+            <span class="lp-eyebrow">Hoàn 100% phí thiết kế khi thi công trọn gói</span>
+            <h1>Thiết kế hồ bơi 3D &amp; hồ sơ kỹ thuật chuẩn thủy lực</h1>
+            <p class="lp-hero-lead">
+              Phối cảnh 3D trực quan, bản vẽ kết cấu thép, sơ đồ đường ống M&amp;E và tư vấn phong thủy cho biệt thự, sân thượng &amp; resort.
+            </p>
+            <ul class="lp-hero-points">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Khảo sát &amp; lên layout 2D/3D nhanh
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Đầy đủ kết cấu thép &amp; ống M&amp;E
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Tối ưu phong thủy &amp; công năng
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Bóc tách BOQ sát chi phí thi công
+              </li>
+            </ul>
+            <div class="lp-hero-actions">
+              <a href="#du-toan-thiet-ke" class="btn btn-primary btn-lg">Tính phí thiết kế ngay</a>
+              <a href="#thu-vien-3d" class="btn btn-dark-outline btn-lg">Xem mẫu phối cảnh 3D</a>
+            </div>
+          </div>
+
+          <div class="lp-hero-media">
+            <img src="./assets/projects/phoi-canh-3d-1.jpg"
+                 alt="Phối cảnh thiết kế hồ bơi 3D biệt thự sân vườn VINATECH POOL"
+                 width="800" height="500" fetchpriority="high">
+            <div class="lp-hero-caption">
+              <span><strong>Phối cảnh 3D biệt thự</strong> · Sân vườn &amp; thác nước</span>
+              <span>Hoàn thiện hồ sơ 5–7 ngày</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="lp-trust" aria-label="Năng lực thiết kế">
+      <div class="container lp-trust-grid">
+        <div class="lp-trust-item">
+          <span class="lp-trust-val tabular">350+</span>
+          <span class="lp-trust-lbl">Bản vẽ hồ bơi thực tế</span>
+        </div>
+        <div class="lp-trust-item">
+          <span class="lp-trust-val tabular">3–7 ngày</span>
+          <span class="lp-trust-lbl">Bàn giao 3D &amp; hồ sơ M&amp;E</span>
+        </div>
+        <div class="lp-trust-item">
+          <span class="lp-trust-val tabular">100%</span>
+          <span class="lp-trust-lbl">Hoàn phí khi thi công trọn gói</span>
+        </div>
+        <div class="lp-trust-item">
+          <span class="lp-trust-val tabular">2D + 3D</span>
+          <span class="lp-trust-lbl">Chuẩn kết cấu &amp; thủy lực</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / 4 LOẠI HÌNH THIẾT KẾ -->
+    <section class="lp-section lp-section--white" aria-labelledby="types-heading">
+      <div class="container" data-tabs-group>
+        <div class="lp-section-head">
+          <span class="lp-kicker">01 / Loại hình thiết kế</span>
+          <h2 id="types-heading">4 Giải pháp kiến trúc &amp; công năng chuyên biệt</h2>
+        </div>
+
+        <div class="lp-tabs" role="tablist" aria-label="Nhóm thiết kế hồ bơi">
+          <button type="button" role="tab" class="lp-tab" aria-selected="true" data-tab-target="tab-tk-giadinh">
+            Gia đình, Vô cực &amp; Sân thượng
+          </button>
+          <button type="button" role="tab" class="lp-tab" aria-selected="false" data-tab-target="tab-tk-resort">
+            Resort, Homestay &amp; Trường học
+          </button>
+        </div>
+
+        <div id="tab-tk-giadinh" role="tabpanel">
+          <div class="lp-grid-2">
+            <div class="lp-card">
+              <span class="lp-badge">Sân vườn &amp; Tràn vô cực</span>
+              <h3>Hồ bơi biệt thự &amp; cảnh quan</h3>
+              <ul class="lp-list">
+                <li><strong>Bố cục:</strong> Tối ưu hướng nắng gió, hợp phong thủy nhà ở</li>
+                <li><strong>Thẩm mỹ:</strong> Máng tràn vô cực, thác nước đá, sàn gỗ</li>
+                <li><strong>Tiện ích:</strong> Ghế nằm thư giãn, bồn sục Jacuzzi âm hồ</li>
+              </ul>
+              <div style="margin-top:auto; padding-top:8px">
+                <button type="button" class="btn btn-primary" onclick="prefillLeadNote('Thiết kế hồ bơi biệt thự / vô cực', 'Tôi cần tư vấn thiết kế hồ bơi gia đình / biệt thự.')">
+                  Nhận tư vấn mẫu biệt thự
+                </button>
+              </div>
+            </div>
+            <div class="lp-card">
+              <span class="lp-badge">Tải trọng &amp; Chống thấm</span>
+              <h3>Hồ bơi sân thượng &amp; nhà phố</h3>
+              <ul class="lp-list">
+                <li><strong>Kết cấu:</strong> Tính toán tải trọng dầm sàn, vách kính cường lực</li>
+                <li><strong>Kỹ thuật:</strong> Bố trí phòng máy gọn, chống rung &amp; chống ồn</li>
+                <li><strong>An toàn:</strong> Độ sâu phân tầng, bậc lên xuống chống trơn</li>
+              </ul>
+              <div style="margin-top:auto; padding-top:8px">
+                <button type="button" class="btn btn-secondary" onclick="prefillLeadNote('Thiết kế hồ bơi sân thượng', 'Tôi cần thiết kế hồ bơi sân thượng / nhà phố.')">
+                  Đặt lịch khảo sát sàn
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-tk-resort" role="tabpanel" class="hidden">
+          <div class="lp-grid-2">
+            <div class="lp-card">
+              <span class="lp-badge">Khai thác du lịch</span>
+              <h3>Hồ bơi Resort &amp; Homestay</h3>
+              <ul class="lp-list">
+                <li><strong>Điểm nhấn:</strong> Quầy bar âm nước, cầu trượt, góc check-in</li>
+                <li><strong>Phân khu:</strong> Hồ người lớn, khu vui chơi trẻ em an toàn</li>
+                <li><strong>Ánh sáng:</strong> Kịch bản đèn LED RGB đổi màu ban đêm</li>
+              </ul>
+              <div style="margin-top:auto; padding-top:8px">
+                <button type="button" class="btn btn-primary" onclick="prefillLeadNote('Thiết kế hồ bơi Resort / Homestay', 'Tôi cần thiết kế hồ bơi kinh doanh resort / homestay.')">
+                  Tư vấn phương án Resort
+                </button>
+              </div>
+            </div>
+            <div class="lp-card">
+              <span class="lp-badge">Chuẩn thể thao</span>
+              <h3>Hồ bơi Trường học &amp; Kinh doanh</h3>
+              <ul class="lp-list">
+                <li><strong>Kích thước:</strong> Chuẩn làn bơi 12.5m – 25m, chia độ sâu rõ ràng</li>
+                <li><strong>Thủy lực:</strong> Tính chu kỳ lọc 4h, bố trí thu đáy &amp; trả nước đều</li>
+                <li><strong>Vận hành:</strong> Phòng máy công nghiệp dễ bảo trì</li>
+              </ul>
+              <div style="margin-top:auto; padding-top:8px">
+                <button type="button" class="btn btn-secondary" onclick="prefillLeadNote('Thiết kế hồ bơi trường học / kinh doanh', 'Tôi cần hồ sơ thiết kế hồ bơi trường học / kinh doanh.')">
+                  Yêu cầu báo giá thiết kế
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / GÓI THIẾT KẾ & BỘ HỒ SƠ BÀN GIAO -->
+    <section id="bang-gia-thiet-ke" class="lp-section lp-section--subtle" aria-labelledby="pkg-heading">
+      <div class="container">
+        <div class="lp-section-head">
+          <span class="lp-kicker">02 / Báo giá &amp; Hồ sơ bàn giao</span>
+          <h2 id="pkg-heading">2 Gói thiết kế hồ bơi chuyên nghiệp</h2>
+        </div>
+
+        <div class="lp-grid-2" style="margin-bottom:32px">
+          <article class="lp-card">
+            <span class="lp-badge">Gói 3D Concept</span>
+            <h3>Ý tưởng kiến trúc &amp; Phối cảnh 3D</h3>
+            <div class="lp-price">120.000 đ <small>/ m² (Tối thiểu 3 triệu)</small></div>
+            <ul class="lp-list">
+              <li>Mặt bằng bố trí 2D công năng &amp; hướng phong thủy</li>
+              <li>Phối cảnh 3D góc nhìn ngày &amp; đêm</li>
+              <li>Gợi ý vật liệu ốp lát &amp; tiểu cảnh</li>
+            </ul>
+            <button type="button" class="btn btn-secondary" style="margin-top:auto" onclick="prefillLeadNote('Đăng ký Gói Thiết kế 3D Concept', 'Tôi quan tâm Gói Thiết kế 3D Concept.')">Chọn gói 3D Concept</button>
+          </article>
+
+          <article class="lp-card lp-card--featured">
+            <span class="lp-badge">Khuyên dùng · Hoàn 100% khi thi công</span>
+            <h3>Full Hồ sơ kỹ thuật thi công</h3>
+            <div class="lp-price">200.000 đ <small>/ m² (Tối thiểu 5 triệu)</small></div>
+            <ul class="lp-list">
+              <li>Toàn bộ phối cảnh 3D ngày &amp; đêm</li>
+              <li>Bản vẽ kết cấu thép sàn, thành bể &amp; chống thấm</li>
+              <li>Sơ đồ đường ống M&amp;E, phòng máy &amp; tủ điện</li>
+              <li>Bảng dự toán khối lượng BOQ chi tiết</li>
+            </ul>
+            <button type="button" class="btn btn-primary" style="margin-top:auto" onclick="prefillLeadNote('Đăng ký Gói Full Hồ sơ kỹ thuật', 'Tôi cần trọn bộ hồ sơ thiết kế kỹ thuật thi công hồ bơi.')">Chọn gói Full hồ sơ</button>
+          </article>
+        </div>
+
+        <div tabindex="0" role="region" aria-labelledby="deliverables-caption" class="table-wrapper">
+          <table class="lp-table">
+            <caption id="deliverables-caption" style="text-align:left; padding:16px 16px 8px; font-weight:700; font-size:16px">
+              Chi tiết hạng mục trong bộ hồ sơ bàn giao
+            </caption>
+            <thead>
+              <tr>
+                <th>Thành phần hồ sơ</th>
+                <th>Nội dung kỹ thuật</th>
+                <th>Định dạng bàn giao</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>1. Phối cảnh 3D</th>
+                <td data-label="Nội dung">Render 3D lòng hồ, gạch Mosaic, thác nước, cảnh quan xung quanh</td>
+                <td data-label="Định dạng">Ảnh 4K + Video mô phỏng (nếu cần)</td>
+              </tr>
+              <tr>
+                <th>2. Kiến trúc &amp; Kết cấu</th>
+                <td data-label="Nội dung">Mặt cắt, cao độ, chi tiết thép 2 lớp, cổ ống chống thấm</td>
+                <td data-label="Định dạng">File PDF + AutoCAD (.dwg)</td>
+              </tr>
+              <tr>
+                <th>3. Thủy lực &amp; Điện nước M&amp;E</th>
+                <td data-label="Nội dung">Sơ đồ đường ống hút/xả, phòng máy, sơ đồ tủ điện ELCB</td>
+                <td data-label="Định dạng">File PDF + AutoCAD (.dwg)</td>
+              </tr>
+              <tr>
+                <th>4. Dự toán BOQ</th>
+                <td data-label="Nội dung">Khối lượng vật tư phần thô, hoàn thiện &amp; cấu hình thiết bị</td>
+                <td data-label="Định dạng">Bảng Excel / PDF minh bạch</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / CÔNG CỤ GỢI Ý KÍCH THƯỚC & PHÍ THIẾT KẾ -->
+    <section id="du-toan-thiet-ke" class="lp-section lp-section--white" aria-labelledby="calc-design-heading">
+      <div class="container">
+        <div class="lp-section-head">
+          <span class="lp-kicker">03 / Dự toán nhanh</span>
+          <h2 id="calc-design-heading">Tính phí thiết kế &amp; gợi ý quy mô hồ</h2>
+        </div>
+
+        <div class="lp-calc-box">
+          <div class="lp-calc-fields">
+            <div class="lp-calc-row">
+              <div class="field" style="margin-bottom:0">
+                <label for="dsLength">Chiều dài dự kiến (m)</label>
+                <input type="number" id="dsLength" value="8" min="3" max="50" step="0.5" inputmode="decimal">
+              </div>
+              <div class="field" style="margin-bottom:0">
+                <label for="dsWidth">Chiều rộng dự kiến (m)</label>
+                <input type="number" id="dsWidth" value="4" min="2" max="25" step="0.5" inputmode="decimal">
+              </div>
+            </div>
+            <div class="lp-calc-row">
+              <div class="field" style="margin-bottom:0">
+                <label for="dsPackage">Gói hồ sơ thiết kế</label>
+                <select id="dsPackage">
+                  <option value="120000">Gói 3D Concept (120.000 đ/m²)</option>
+                  <option value="200000" selected>Gói Full Kỹ thuật thi công (200.000 đ/m²)</option>
+                </select>
+              </div>
+              <div class="field" style="margin-bottom:0">
+                <label for="dsGoal">Dự kiến triển khai</label>
+                <select id="dsGoal">
+                  <option value="turnkey" selected>Thiết kế &amp; Thi công trọn gói (Hoàn 100% phí)</option>
+                  <option value="design_only">Chỉ thuê thiết kế hồ sơ kỹ thuật</option>
+                </select>
+              </div>
+            </div>
+            <p style="margin:0; font-size:13px; color:var(--ink-muted)">
+              * Phí tối thiểu 3.000.000 đ (3D Concept) hoặc 5.000.000 đ (Full kỹ thuật). Hoàn 100% khi ký hợp đồng thi công trọn gói.
+            </p>
+          </div>
+
+          <div class="lp-calc-result">
+            <div>
+              <div style="font-size:13px; color:var(--ink-on-dark-muted); margin-bottom:4px">
+                Diện tích mặt nước: <strong id="dsAreaOut" style="color:#fff" class="tabular">32.0 m²</strong>
+              </div>
+              <div style="font-size:13px; color:var(--ink-on-dark-muted)">Chi phí thiết kế dự kiến:</div>
+              <div id="dsTotalOut" class="lp-calc-total tabular">6.400.000 đ</div>
+            </div>
+            <div class="lp-calc-breakdown">
+              <div class="lp-calc-breakdown-row">
+                <span>Thời gian bàn giao:</span>
+                <strong id="dsTimeOut">5 – 7 ngày</strong>
+              </div>
+              <div class="lp-calc-breakdown-row">
+                <span>Chính sách ưu đãi:</span>
+                <strong id="dsPromoOut" style="color:var(--accent-on-dark)">Hoàn 100% khi thi công</strong>
+              </div>
+            </div>
+            <button type="button" id="dsSendBtn" class="btn btn-primary" style="width:100%">
+              Nhận tư vấn &amp; mẫu 3D cho kích thước này
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / QUY TRÌNH 4 BƯỚC -->
+    <section class="lp-section lp-section--subtle" aria-labelledby="ds-process-heading">
+      <div class="container">
+        <div class="lp-section-head">
+          <span class="lp-kicker">04 / Quy trình thiết kế</span>
+          <h2 id="ds-process-heading">4 Bước từ ý tưởng đến bộ hồ sơ chuẩn thi công</h2>
+        </div>
+        <div class="lp-steps">
+          <article class="lp-step">
+            <span class="lp-step-num">01</span>
+            <h3>Khảo sát &amp; lấy yêu cầu</h3>
+            <p>Đo đạc khu đất, xem hướng nắng gió và chốt ngân sách.</p>
+          </article>
+          <article class="lp-step">
+            <span class="lp-step-num">02</span>
+            <h3>Mặt bằng 2D &amp; Phong thủy</h3>
+            <p>Chốt hình dáng hồ, bậc thang, vị trí phòng máy gọn đẹp.</p>
+          </article>
+          <article class="lp-step">
+            <span class="lp-step-num">03</span>
+            <h3>Dựng phối cảnh 3D</h3>
+            <p>Render góc nhìn thực tế ngày/đêm, chỉnh sửa theo góp ý.</p>
+          </article>
+          <article class="lp-step">
+            <span class="lp-step-num">04</span>
+            <h3>Hồ sơ kỹ thuật &amp; BOQ</h3>
+            <p>Xuất bản vẽ kết cấu thép, ống M&amp;E và bảng dự toán.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / THƯ VIỆN PHỐI CẢNH 3D -->
+    <section id="thu-vien-3d" class="lp-section lp-section--white" aria-labelledby="gallery-3d-heading">
+      <div class="container">
+        <div class="lp-section-head">
+          <span class="lp-kicker">05 / Mẫu thiết kế 3D thực tế</span>
+          <h2 id="gallery-3d-heading">Phối cảnh 3D từ đội ngũ kiến trúc sư VINATECH</h2>
+        </div>
+        <div class="lp-grid-3">
+          <article class="lp-product-card">
+            <div class="lp-project-img">
+              <img src="./assets/projects/phoi-canh-3d-2.jpg" loading="lazy" alt="Phối cảnh 3D hồ bơi biệt thự hiện đại" width="600" height="375">
+            </div>
+            <div class="lp-product-body">
+              <span class="lp-product-brand">Biệt thự hiện đại</span>
+              <h3 class="lp-product-title">Hồ bơi sân vườn 8×4m</h3>
+              <p class="lp-product-specs">Sàn gỗ ngoài trời · Bậc nghỉ thư giãn · LED âm nước.</p>
+            </div>
+          </article>
+          <article class="lp-product-card">
+            <div class="lp-project-img">
+              <img src="./assets/projects/phoi-canh-3d-resort.jpg" loading="lazy" alt="Phối cảnh 3D hồ bơi nghỉ dưỡng resort" width="600" height="375">
+            </div>
+            <div class="lp-product-body">
+              <span class="lp-product-brand">Nghỉ dưỡng · Resort</span>
+              <h3 class="lp-product-title">Hồ bơi tràn viền cảnh quan</h3>
+              <p class="lp-product-specs">Máng tràn vô cực · Khu trẻ em · Chòi nghỉ thư giãn.</p>
+            </div>
+          </article>
+          <article class="lp-product-card">
+            <div class="lp-project-img">
+              <img src="./assets/projects/ho-boi-anh-thinh-long-thanh-2-phoi-canh-3d.png" loading="lazy" alt="Phối cảnh 3D hồ bơi anh Thịnh Long Thành" width="600" height="375">
+            </div>
+            <div class="lp-product-body">
+              <span class="lp-product-brand">Gia đình · Long Thành</span>
+              <h3 class="lp-product-title">Hồ bơi 10×3m &amp; thác nước</h3>
+              <p class="lp-product-specs">Thác nước đá chẻ 2 tầng · Mosaic xanh dương.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / FAQ -->
+    <section class="lp-section lp-section--subtle" aria-labelledby="ds-faq-heading">
+      <div class="container">
+        <div class="lp-section-head">
+          <span class="lp-kicker">06 / Hỏi đáp</span>
+          <h2 id="ds-faq-heading">Câu hỏi thường gặp</h2>
+        </div>
+        <div class="lp-faq">
+          <details open>
+            <summary>Chi phí thiết kế hồ bơi bao nhiêu và có được hoàn lại không?</summary>
+            <div class="lp-faq-body">
+              Gói 3D Concept giá 120.000 đ/m², Full hồ sơ kỹ thuật 200.000 đ/m². <strong>Hoàn 100% phí thiết kế</strong> khi quý khách chọn VINATECH thi công trọn gói.
+            </div>
+          </details>
+          <details>
+            <summary>Tôi tự thuê thợ địa phương xây phần thô thì dùng bản vẽ của VINATECH được không?</summary>
+            <div class="lp-faq-body">
+              Hoàn toàn được. Hồ sơ kỹ thuật ghi rõ kích thước thép, cao độ đặt ống chờ M&amp;E để đội thợ địa phương thi công chính xác, sau đó VINATECH hỗ trợ lắp thiết bị.
+            </div>
+          </details>
+          <details>
+            <summary>Thời gian bàn giao bản vẽ 3D và hồ sơ mất bao lâu?</summary>
+            <div class="lp-faq-body">
+              3D Concept bàn giao trong <strong>3 – 5 ngày</strong>; trọn bộ hồ sơ kỹ thuật thi công trong <strong>5 – 7 ngày</strong>.
+            </div>
+          </details>
+          <details>
+            <summary>Có được chỉnh sửa phương án 3D nếu chưa ưng ý không?</summary>
+            <div class="lp-faq-body">
+              Quý khách được chỉnh sửa phương án 3D đến <strong>3 lần miễn phí</strong> trước khi xuất hồ sơ kỹ thuật chi tiết.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shared Lead Form Section -->
+    <section id="dang-ky-tu-van" class="lp-section lp-section--dark" aria-labelledby="form-section-title">
+      <div class="container lp-form-wrap">
+        <div>
+          <span class="lp-kicker">Tư vấn miễn phí</span>
+          <h2 id="form-section-title" style="margin:0 0 12px; font-size:clamp(24px,3vw,34px); line-height:1.25; color:#fff">
+            Nhận tư vấn layout &amp; mẫu 3D phù hợp khu đất của bạn
+          </h2>
+          <p style="color:var(--ink-on-dark-secondary); margin:0 0 18px">
+            Kiến trúc sư &amp; kỹ sư thủy lực VINATECH POOL tư vấn miễn phí phương án kết cấu, công năng và dự toán sơ bộ trong 24h.
+          </p>
+          <ul class="lp-list" style="color:var(--ink-on-dark-secondary); margin-bottom:24px">
+            <li>Khảo sát mặt bằng &amp; tư vấn phong thủy miễn phí</li>
+            <li>Hồ sơ kết cấu thép &amp; ống M&amp;E chuẩn kỹ thuật</li>
+            <li>Hoàn 100% phí thiết kế khi thi công trọn gói</li>
+          </ul>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; font-size:14px; color:var(--ink-on-dark-muted)">
+            <span>Hoặc gọi trực tiếp:</span>
+            <a href="tel:0934238218" class="btn btn-dark-outline btn-sm tabular">0934.238.218</a>
+            <a href="tel:0983065874" class="btn btn-dark-outline btn-sm tabular">0983.065.874</a>
+          </div>
+        </div>
+
+        <div class="lp-form-card">
+          <h3 style="margin:0 0 6px; font-size:20px">Đăng ký tư vấn thiết kế</h3>
+          <p style="margin:0 0 18px; font-size:13.5px; color:var(--ink-secondary)">Thời gian phản hồi: 08:00 – 20:00 (Thứ 2 – Chủ nhật)</p>
+
+          <form id="lpQuoteForm" novalidate>
+            <div class="hidden" aria-hidden="true">
+              <label for="leadWebsite">Website</label>
+              <input type="text" id="leadWebsite" name="website_url" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field">
+              <label for="leadName">Họ và tên quý khách <span aria-hidden="true">*</span></label>
+              <input type="text" id="leadName" name="name" autocomplete="name" required placeholder="VD: Anh Minh – TP. Thủ Đức">
+            </div>
+
+            <div class="field">
+              <label for="leadPhone">Số điện thoại / Zalo <span aria-hidden="true">*</span></label>
+              <input type="tel" id="leadPhone" name="phone" autocomplete="tel" inputmode="tel" required placeholder="VD: 0909 123 456">
+            </div>
+
+            <div class="field">
+              <label for="leadSubject">Nhu cầu quan tâm</label>
+              <input type="text" id="leadSubject" name="subject" value="Tư vấn &amp; Thiết kế hồ bơi 3D">
+            </div>
+
+            <div class="field">
+              <label for="leadNote">Kích thước khu đất / Loại hình hồ / Địa điểm</label>
+              <textarea id="leadNote" name="note" rows="3" placeholder="VD: Đất sân vườn 8×4m tại Đồng Nai, muốn thiết kế hồ tràn kết hợp thác nước..."></textarea>
+            </div>
+
+            <div class="consent-box">
+              <p>VINATECH sử dụng thông tin bạn nhập <strong>chỉ để liên hệ tư vấn và lập báo giá</strong>. Dữ liệu không chia sẻ cho bên thứ ba. Bạn có thể yêu cầu xóa dữ liệu bất cứ lúc nào qua <a href="mailto:info@vinatechpool.com" style="text-decoration:underline">info@vinatechpool.com</a>.</p>
+              <label class="consent-check">
+                <input type="checkbox" id="leadConsent" name="consent" required>
+                <span>Tôi đồng ý để VINATECH xử lý dữ liệu theo <a href="https://vinatechpool.com/chinh-sach-bao-mat.html" target="_blank" rel="noopener" style="text-decoration:underline">Chính sách bảo mật</a>. <span aria-hidden="true">*</span></span>
+              </label>
+            </div>
+
+            <div id="quoteErrorBox" class="error-box hidden" role="alert" aria-live="polite"></div>
+
+            <button type="submit" id="quoteSubmitBtn" class="btn btn-primary btn-lg" style="width:100%">
+              Gửi yêu cầu tư vấn thiết kế 3D
+            </button>
+          </form>
+
+          <div id="quoteSuccessBox" class="success-box hidden" role="status" aria-live="polite">
+            <h4 style="margin:0 0 8px; font-size:18px">Đã gửi yêu cầu thành công!</h4>
+            <p style="margin:0 0 16px; font-size:14px">Kiến trúc sư VINATECH POOL sẽ liên hệ trong thời gian sớm nhất. Nếu cần trao đổi ngay:</p>
+            <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap">
+              <button type="button" onclick="openLpChat('zalo')" class="btn btn-primary btn-sm">Gửi qua Zalo ngay</button>
+              <button type="button" onclick="openLpChat('messenger')" class="btn btn-secondary btn-sm">Nhắn Messenger</button>
+            </div>
+            <p id="copyToast" class="hidden" style="margin:10px 0 0; font-size:12.5px">Đã sao chép nội dung yêu cầu, bạn chỉ cần dán (Paste) vào khung chat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lp-footer">
+    <div class="container">
+      <div class="lp-footer-grid">
+        <div>
+          <strong style="color:#fff; font-size:15px">CÔNG TY CỔ PHẦN THƯƠNG MẠI KỸ THUẬT VÀ XÂY DỰNG VINATECH</strong>
+          <p style="margin:6px 0 0">Trụ sở: 403/52/36/15 Trần Thị Năm, phường Trung Mỹ Tây, TP. Hồ Chí Minh · MST: 0316534061</p>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:4px">
+          <span>Hotline: <a href="tel:0934238218" class="tabular" style="color:#fff">0934.238.218</a> · <a href="tel:0983065874" class="tabular" style="color:#fff">0983.065.874</a></span>
+          <span>Email: <a href="mailto:info@vinatechpool.com" style="color:#fff">info@vinatechpool.com</a> · Giờ làm việc: 08:00 – 20:00</span>
+        </div>
+      </div>
+      <div class="lp-footer-legal">
+        <a href="https://vinatechpool.com/">Trang chủ</a>
+        <a href="https://thietke.vinatechpool.com/">Thiết kế hồ bơi 3D</a>
+        <a href="https://baogia.vinatechpool.com/">Xây dựng hồ bơi trọn gói</a>
+        <a href="https://thietbi.vinatechpool.com/">Lắp đặt thiết bị hồ bơi</a>
+        <a href="https://vinatechpool.com/chinh-sach-bao-mat.html">Chính sách bảo mật</a>
+        <a href="https://vinatechpool.com/chinh-sach-bao-hanh-thanh-toan.html">Bảo hành &amp; thanh toán</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock" aria-label="Liên hệ nhanh">
+    <a href="tel:0934238218" class="btn btn-secondary btn-sm">Gọi ngay</a>
+    <a href="https://zalo.me/0934238218" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Chat Zalo</a>
+    <a href="#dang-ky-tu-van" class="btn btn-primary btn-sm">Tư vấn 3D</a>
+  </div>
+
+  <script src="./assets/js/lp.js"></script>
+  <script>
+  (function () {
+    const lenEl = document.getElementById('dsLength');
+    const widEl = document.getElementById('dsWidth');
+    const pkgEl = document.getElementById('dsPackage');
+    const goalEl = document.getElementById('dsGoal');
+
+    function updateDesignCalc() {
+      const l = Math.max(2, parseFloat(lenEl.value) || 8);
+      const w = Math.max(2, parseFloat(widEl.value) || 4);
+      const area = l * w;
+      const rate = parseInt(pkgEl.value, 10) || 200000;
+      const minFee = rate === 120000 ? 3000000 : 5000000;
+      const fee = Math.max(minFee, area * rate);
+
+      document.getElementById('dsAreaOut').textContent = area.toFixed(1) + ' m²';
+      document.getElementById('dsTotalOut').textContent = window.formatVND(fee);
+      document.getElementById('dsTimeOut').textContent = rate === 120000 ? '3 – 5 ngày' : '5 – 7 ngày';
+      document.getElementById('dsPromoOut').textContent =
+        goalEl.value === 'turnkey' ? 'Hoàn 100% khi thi công' : 'Bàn giao file CAD + PDF + 3D';
+    }
+
+    [lenEl, widEl, pkgEl, goalEl].forEach((el) => {
+      el?.addEventListener('input', updateDesignCalc);
+      el?.addEventListener('change', updateDesignCalc);
+    });
+
+    document.getElementById('dsSendBtn')?.addEventListener('click', () => {
+      const l = lenEl.value || 8;
+      const w = widEl.value || 4;
+      const pkgTxt = pkgEl.options[pkgEl.selectedIndex].text;
+      const fee = document.getElementById('dsTotalOut').textContent;
+      window.prefillLeadNote(
+        'Tư vấn thiết kế hồ bơi (' + l + 'x' + w + 'm)',
+        'Dự toán từ công cụ:\n- Kích thước: ' + l + 'm × ' + w + 'm\n- Gói: ' + pkgTxt + '\n- Phí thiết kế dự kiến: ' + fee
+      );
+    });
+
+    updateDesignCalc();
+  })();
+  </script>
+</body>
+</html>
