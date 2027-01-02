@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baogia.vinatechpool.com/sitemap.xml
