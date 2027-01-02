@@ -58,7 +58,7 @@
           },
           "sameAs": [
             "https://www.facebook.com/vinateco.vn",
-            "https://www.tiktok.com/@daiduongpool"
+            "https://www.tiktok.com/@vinatechpool"
           ],
           "priceRange": "$$$"
         },
@@ -294,7 +294,7 @@
                         </div>
                     </article>
 
-                    <article id="thi-cong-tron-goi" data-service-quote="Thi công xây dựng hồ bơi trọn gói" class="service-card service-card--featured">
+                    <article id="thi-cong-tron-goi" data-service-url="https://baogia.vinatechpool.com/" class="service-card service-card--featured">
                         <div class="service-media">
                             <img src="./assets/projects/pandora-beach-mui-ne-retreat-1.jpg"
                                  loading="lazy"
@@ -307,14 +307,14 @@
                         <div class="service-waterline">
                             <h3 class="service-title">Thi công xây dựng trọn gói</h3>
                             <p class="service-summary">Bê tông liền khối · Chống thấm 3 lớp Sika/Intoc · Ốp Mosaic hoàn thiện</p>
-                            <button type="button" class="service-cta service-cta--primary">
+                            <a href="https://baogia.vinatechpool.com/" class="service-cta service-cta--primary">
                                 <span>Nhận báo giá thi công</span>
                                 <span aria-hidden="true">→</span>
-                            </button>
+                            </a>
                         </div>
                     </article>
 
-                    <article id="cung-cap-thiet-bi" data-service-quote="Tư vấn giải pháp thiết bị hồ bơi" class="service-card">
+                    <article id="cung-cap-thiet-bi" data-service-url="https://thietbi.vinatechpool.com/" class="service-card">
                         <div class="service-media">
                             <img src="./assets/projects/le-palmier-long-an-boutique-resort-1.jpg"
                                  loading="lazy"
@@ -327,10 +327,10 @@
                         <div class="service-waterline">
                             <h3 class="service-title">Công nghệ lọc &amp; xử lý nước</h3>
                             <p class="service-summary">Pentair, Emaux, Minder chính hãng · Điện phân muối, UV &amp; Heat Pump</p>
-                            <button type="button" class="service-cta">
+                            <a href="https://thietbi.vinatechpool.com/" class="service-cta">
                                 <span>Tư vấn thiết bị</span>
                                 <span aria-hidden="true">→</span>
-                            </button>
+                            </a>
                         </div>
                     </article>
                 </div>
@@ -751,7 +751,7 @@
                     <p class="footer-desc">Tư vấn thiết kế, thi công hồ bơi trọn gói và cung cấp thiết bị công nghệ bể bơi chính hãng.</p>
                     <div class="footer-socials">
                         <a href="https://www.facebook.com/vinateco.vn" target="_blank" rel="noopener noreferrer">Facebook</a>
-                        <a href="https://www.tiktok.com/@daiduongpool" target="_blank" rel="noopener noreferrer">TikTok</a>
+                        <a href="https://www.tiktok.com/@vinatechpool" target="_blank" rel="noopener noreferrer">TikTok</a>
                     </div>
                 </div>
 
@@ -1060,6 +1060,12 @@
         }
 
         document.getElementById('dich-vu').addEventListener('click', (e) => {
+            if (e.target.closest('a[href]')) return;
+            const urlCard = e.target.closest('article[data-service-url]');
+            if (urlCard) {
+                window.location.href = urlCard.dataset.serviceUrl;
+                return;
+            }
             const card = e.target.closest('article[data-service-quote]');
             if (card) openQuoteModal(card.dataset.serviceQuote);
         });
