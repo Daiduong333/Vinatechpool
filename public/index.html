@@ -1455,17 +1455,25 @@
         const calcDepth = document.getElementById('calcDepth');
 
         function formatVND(amount) {
-            return new Intl.NumberFormat('vi-VN').format(Math.round(amount)) + ' đ';
+            const rounded = Math.round(amount / 10000) * 10000;
+            return new Intl.NumberFormat('vi-VN').format(rounded) + ' đ';
         }
 
         function computePoolCost(L, W, D, tileType, techType) {
             const surfaceArea = L * W;
             const volume = surfaceArea * D;
             const wallAndFloorArea = surfaceArea + 2 * (L + W) * D;
-            const roughCost = Math.round(surfaceArea * 3500000);
-            const tileRate = tileType === 'mosaic' ? 950000 : 480000;
+            // Calibrated against 72 real quotes (BG Tổng Hợp.xls): ~2.70M–3.10M/m2 wetted surface
+            const roughCost = Math.round(wallAndFloorArea * 2050000);
+            const tileRate = tileType === 'mosaic' ? 1050000 : 650000;
             const tileCost = Math.round(wallAndFloorArea * tileRate);
-            const equipCost = Math.round(65000000 + (volume * 350000) + (techType === 'salt' ? 32000000 : 0));
+
+            let equipBase = 55000000;
+            if (volume > 35 && volume <= 70) equipBase = 75000000 + (volume - 35) * 600000;
+            else if (volume > 70 && volume <= 200) equipBase = 105000000 + (volume - 70) * 450000;
+            else if (volume > 200) equipBase = 165000000 + (volume - 200) * 400000;
+
+            const equipCost = Math.round(techType === 'salt' ? equipBase * 1.22 : equipBase);
             return { surfaceArea, volume, roughCost, tileCost, equipCost, totalCost: roughCost + tileCost + equipCost };
         }
 

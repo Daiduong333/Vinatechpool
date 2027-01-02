@@ -17,7 +17,8 @@
   }
 
   window.formatVND = function (num) {
-    return new Intl.NumberFormat('vi-VN').format(Math.round(num)) + ' đ';
+    const rounded = Math.round(num / 10000) * 10000;
+    return new Intl.NumberFormat('vi-VN').format(rounded) + ' đ';
   };
 
   window.prefillLeadNote = function (subjectText, noteText) {

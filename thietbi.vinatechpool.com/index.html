@@ -393,6 +393,10 @@
             <span>Điện phân muối:</span>
             <strong id="eqSaltOut" style="text-align:right">—</strong>
           </div>
+          <div class="lp-calc-breakdown-row">
+            <span>Chi phí trọn bộ tham khảo:</span>
+            <strong id="eqCostOut" style="text-align:right; color:var(--accent-on-dark)">—</strong>
+          </div>
         </div>
         <button type="button" id="eqSendBtn" class="btn btn-primary" style="width:100%">
           Nhận báo giá đúng cấu hình này
@@ -749,7 +753,7 @@
     <a href="#dang-ky-tu-van" class="btn btn-primary btn-sm">Báo giá</a>
   </div>
 
-  <script src="./assets/js/lp.js"></script>
+  <script src="./assets/js/lp.js?v=20270102"></script>
   
   <script>
   (function () {
@@ -779,10 +783,16 @@
       saltRec = '50 g/h+ hoặc Hệ châm Clo tự động';
     }
 
+    let equipBase = 55000000;
+    if (vol > 35 && vol <= 70) equipBase = 75000000 + (vol - 35) * 600000;
+    else if (vol > 70 && vol <= 200) equipBase = 105000000 + (vol - 70) * 450000;
+    else if (vol > 200) equipBase = 165000000 + (vol - 200) * 400000;
+
     document.getElementById('eqFlowOut').textContent = flow.toFixed(1) + ' m³/h';
     document.getElementById('eqPumpOut').textContent = pumpRec;
     document.getElementById('eqFilterOut').textContent = filterRec;
     document.getElementById('eqSaltOut').textContent = saltRec;
+    document.getElementById('eqCostOut').textContent = window.formatVND(equipBase * 0.92) + ' – ' + window.formatVND(equipBase * 1.25);
   }
 
   volEl?.addEventListener('input', updateSizing);

@@ -690,7 +690,7 @@
     <a href="#dang-ky-tu-van" class="btn btn-primary btn-sm">Báo giá</a>
   </div>
 
-  <script src="./assets/js/lp.js"></script>
+  <script src="./assets/js/lp.js?v=20270102"></script>
   
   <script>
   (function () {
@@ -706,18 +706,24 @@
     const d = Math.max(0.8, Math.min(3, parseFloat(depEl.value) || 1.4));
     const area = l * w;
     const vol = area * d;
+    const wettedArea = area + 2 * (l + w) * d;
 
-    // Unit prices in VND (reference baseline)
+    // Calibrated against 72 real quotes (BG Tổng Hợp.xls)
     const typeMult = parseFloat(typeEl.value) || 1;
-    const rawRate = 3200000 * typeMult; // Phần thô + chống thấm / m2
-    const finishRates = { standard: 1450000, premium: 2150000, resort: 2950000 };
-    const equipBase = { standard: 52000000, premium: 85000000, resort: 135000000 };
+    const buildRates = { standard: 2700000, premium: 3350000, resort: 4750000 };
+    const equipMult = { standard: 1.0, premium: 1.22, resort: 1.45 };
     const tier = tierEl.value || 'premium';
 
-    const roughCost = area * rawRate;
-    const finishCost = area * finishRates[tier];
-    // Scale equipment slightly with volume above 35m3
-    const equipCost = equipBase[tier] + Math.max(0, vol - 35) * 900000;
+    const buildCost = wettedArea * buildRates[tier] * typeMult;
+    const roughCost = buildCost * 0.67;
+    const finishCost = buildCost * 0.33;
+
+    let equipBase = 55000000;
+    if (vol > 35 && vol <= 70) equipBase = 75000000 + (vol - 35) * 600000;
+    else if (vol > 70 && vol <= 200) equipBase = 105000000 + (vol - 70) * 450000;
+    else if (vol > 200) equipBase = 165000000 + (vol - 200) * 400000;
+
+    const equipCost = equipBase * equipMult[tier];
     const total = roughCost + finishCost + equipCost;
 
     document.getElementById('calcAreaOut').textContent = area.toFixed(1) + ' m² · ' + vol.toFixed(1) + ' m³';
